@@ -88,6 +88,7 @@
     document.documentElement.lang=en?"en":"zh-CN";
     document.title=say("祈年殿图像考据 · 天坛营造记","Visual atlas · Hall of Prayer for Good Harvests");
     $$("[data-z]").forEach(n=>n.textContent=en?n.dataset.e:n.dataset.z);
+    $("#motifs").href = "motifs/index.html?lang=" + (en ? "en" : "zh");
     $("#lang").textContent = en ? "简体中文" : "English";
     $("#search").placeholder=say("搜构件、作者或编号，如斗栱、F127","Search parts, authors or IDs");
     const illustrated = items.filter(r=>r.image).length;

@@ -254,3 +254,4 @@ dialog::backdrop{background:#091b26cc}
 }
 @media(min-width:1191px) and (max-width:1560px){:lang(en) .tabs button{font-size:12px;padding:8px 10px}}
 @media(max-width:395px){:lang(en) .seg button{padding:7px 5px;font-size:11px}:lang(en) .controls label{font-size:11px}}
+.lead .motif-link{display:inline-block;margin:15px 0 0;color:var(--clay);font-size:15px;font-weight:650;line-height:1.5}
