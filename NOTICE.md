@@ -24,6 +24,14 @@
 
 节选和动图中的原创图形与文字沿用 [CC BY 4.0](LICENSE-CONTENT.md)。RightOS 商标、引文等仍由各自权利人保留相应权利。外链正片中的配音和配乐不随仓库授权。
 
+## 祈年殿静帧研究
+
+[材质与光影](docs/daylight/README.md)中的两组对照和隔扇静帧为吴坷麟和《天坛营造记》项目的三维渲染作品。原创图文按 [CC BY 4.0](LICENSE-CONTENT.md) 分享。发布图不含据实物照片提取的题字。参照图仍按[考据图册](docs/atlas/README.md)各自的署名和许可使用。
+
+- [Poly Haven · CC0](https://polyhaven.com/license) 的 [Kloofendal 48d Partly Cloudy](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky) 由 Greg Zaal 制作、Jarod Guest 处理天空，[Kloofendal 28d Misty](https://polyhaven.com/a/kloofendal_28d_misty_puresky) 由 Jenelle van Heerden 拍摄、Greg Zaal 处理。均使用 4K Pure Sky 版。[Fine Grained Wood](https://polyhaven.com/a/fine_grained_wood) 作者为 Rob Tuytel。
+- [ambientCG · CC0](https://docs.ambientcg.com/license/) 的 Marble025、Metal042A、Metal048C、SurfaceImperfections020 用作材质输入。[贴图清单](tools/daylight/maps.json)列明来源、分辨率和校验值。
+- [LookDeck](https://extensions.blender.org/add-ons/pbr-lookdev/)、[Dynamic Sky](https://extensions.blender.org/add-ons/dynamic-sky/) 和 [BeamLab](https://extensions.blender.org/add-ons/beamlab/) 为独立安装的 Blender 扩展，按各自的 GPL-3.0-or-later 许可提供。仓库只含本项目的调用代码，不附扩展、外部贴图或环境原文件。
+
 ## 字体与题字
 
 排印采用小米 [MiSans](https://hyperos.mi.com/font/zh/)。使用字体请阅读[官网说明](https://hyperos.mi.com/font/zh/faq)和随附许可。工程从本机读取字体，仓库没有字体文件。字幕和匾额字形分属不同工序。
