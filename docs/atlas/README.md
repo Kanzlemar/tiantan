@@ -622,10 +622,6 @@ Vmenkov · [VM Temple of Heaven - Hall of Prayer for Good Harvests - stairs 4558
 
 同文左图看匾和外檐，右图看柱网和井口。可对照内外檐的配色。
 
-**[T07 · 故宫博物院刊物 · 藻井比较，页 012](https://kelaocai.github.io/tiantan/?lang=zh#T07) · 1351 × 1780 px · [查出处](https://www.dpm.org.cn/explode/others/208156.html) · [PDF](https://img.dpm.org.cn/Uploads/File/pdf/d2/c4/6b/d2c46b6e421e114a0b175e557043d36c.pdf)**
-
-仅左下小图用于祈年殿。右下是比较对象，不能混用。
-
 **[U00 · 双凤、朱底龙纹与双龙 · 局部](https://kelaocai.github.io/tiantan/?lang=zh#U00) · 1200 × 1600 px · [查出处](https://hanyu-chinaware.blogspot.com/2011/06/el-templo-del-cielo-en-beijing.html)**
 
 2011 年博文中的天坛彩画细部。花叶收势和金线供参考，位置由 E117、C77 另定。
@@ -729,3 +725,7 @@ Attributed to Lai Afong · Cornell University Library, 2527150 · [北京城天�
 **[S09 · 排除 · 圜丘栏板](https://kelaocai.github.io/tiantan/?lang=zh#S09) · 700 × 378 px · [查出处](https://k.sina.cn/article_7062056909_p1a4ee6fcd00100kbsn.html)**
 
 同一图集的第十张已转到圜丘。祈谷坛的上、中、下三层各有不同的出水造型。
+
+**[T07 · 排除 · 皇穹宇与御花园藻井，页 012](https://kelaocai.github.io/tiantan/?lang=zh#T07) · 1351 × 1780 px · [查出处](https://www.dpm.org.cn/explode/others/208156.html) · [PDF](https://img.dpm.org.cn/Uploads/File/pdf/d2/c4/6b/d2c46b6e421e114a0b175e557043d36c.pdf)**
+
+故宫博物院原刊图 1 为北京天坛皇穹宇，图 2 为紫禁城御花园。两图都不能作为祈年殿藻井的依据。祈年殿内景见 T06、I007 和 P17。
