@@ -4,6 +4,8 @@
 
 **[打开交互图册](https://kelaocai.github.io/tiantan/?lang=zh)** · [下载离线版](https://kelaocai.github.io/tiantan/tiantan-atlas.zip) · [数据与校验值](catalog.json)
 
+**[祈年殿纹样考据](https://kelaocai.github.io/tiantan/motifs/?lang=zh)** · [阅读逐条判读和出处](motifs/README.md)
+
 从 [1900 年和 2024 年的正面照](https://kelaocai.github.io/tiantan/?lang=zh#A02+E119)看起，或放大[龙凤出水](https://kelaocai.github.io/tiantan/?lang=zh#F127+F124)和[柱身金纹](https://kelaocai.github.io/tiantan/?lang=zh#I006+I008)。这里有 111 条考据，来自 82 个页面。39 张附图可直接打开，其余条目请到来源页看图。同底片、局部与连拍分开编号，编号数量不能当作独立证据数。
 
 解压后双击 `index.html` 即可离线看图。可按部位、编号或关键词筛选，点两张图的「对照」并排查看。点击可放大，拖动可检查局部。

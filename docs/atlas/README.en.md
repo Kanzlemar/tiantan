@@ -4,6 +4,8 @@
 
 **[Open the interactive atlas](https://kelaocai.github.io/tiantan/?lang=en)** · [Download the offline ZIP](https://kelaocai.github.io/tiantan/tiantan-atlas.zip) · [Data and checksums](catalog.json)
 
+**[Explore the motifs](https://kelaocai.github.io/tiantan/motifs/?lang=en)** · [Read the notes and sources](motifs/README.en.md)
+
 Start with [the hall in 1900 and 2024](https://kelaocai.github.io/tiantan/?lang=en#A02+E119), [carved spouts](https://kelaocai.github.io/tiantan/?lang=en#F127+F124) or [gilded pillars](https://kelaocai.github.io/tiantan/?lang=en#I006+I008). The 111 notes cite 82 source pages. View 39 plates here and follow the other links to their publishers. Different crops, prints and frames in a sequence may share a source.
 
 Unzip the download and open `index.html` offline. Filter by subject, ID or keyword. Pick Compare on two plates, click to zoom and drag to pan.

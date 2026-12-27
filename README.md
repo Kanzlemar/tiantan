@@ -12,6 +12,10 @@
 
 ## 祈年殿图像考据
 
+**[打开祈年殿纹样考据](https://kelaocai.github.io/tiantan/motifs/?lang=zh)** · [GitHub 图文版](docs/atlas/motifs/README.md)
+
+龙在上，还是凤在上？沿着祈年殿往旁边挪一个开间，答案就变了。对照实拍、13 份 SVG 画稿和 30 张建模示例，逐条查阅 87 条判读的出处和推绘依据。
+
 **[在线打开图册](https://kelaocai.github.io/tiantan/?lang=zh)** · [GitHub 图文版](docs/atlas/README.md) · [下载离线版](https://kelaocai.github.io/tiantan/tiantan-atlas.zip)
 
 [把 1900 年和 2024 年放在一起看](https://kelaocai.github.io/tiantan/?lang=zh#A02+E119)，或放大看看[石栏下的龙和凤](https://kelaocai.github.io/tiantan/?lang=zh#F127+F124)。图册按部位整理了 111 条中英考据，39 张图版可放大、并排对照。每条都可回查出处，附图各自标明作者与许可。

@@ -13,6 +13,11 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
+if __package__:
+    from . import atlas_motifs
+else:
+    import atlas_motifs
+
 ROOT = Path(__file__).resolve().parents[1]
 ATLAS = ROOT / "docs" / "atlas"
 WEB = "https://kelaocai.github.io/tiantan/"
@@ -111,6 +116,8 @@ def md(data, language):
         txt("**简体中文** · [English](README.en.md)", "[简体中文](README.md) · **English**"),
         txt(f"**[打开交互图册]({url})** · [下载离线版]({WEB}tiantan-atlas.zip) · [数据与校验值](catalog.json)",
             f"**[Open the interactive atlas]({url})** · [Download the offline ZIP]({WEB}tiantan-atlas.zip) · [Data and checksums](catalog.json)"),
+        txt(f"**[祈年殿纹样考据]({WEB}motifs/?lang=zh)** · [阅读逐条判读和出处](motifs/README.md)",
+            f"**[Explore the motifs]({WEB}motifs/?lang=en)** · [Read the notes and sources](motifs/README.en.md)"),
         txt(f"从 [1900 年和 2024 年的正面照]({url}#A02+E119)看起，或放大[龙凤出水]({url}#F127+F124)和[柱身金纹]({url}#I006+I008)。"
             f"这里有 {total} 条考据，来自 {pages} 个页面。{pictures} 张附图可直接打开，其余条目请到来源页看图。"
             "同底片、局部与连拍分开编号，编号数量不能当作独立证据数。",
@@ -179,6 +186,9 @@ def build(check_only=False):
             + REPO + "\n\n"
             "原创考据文字 / Original notes — CC BY 4.0\n"
             "https://creativecommons.org/licenses/by/4.0/\n\n"
+            "原创纹样画稿与建模示例 / Original drawings and render studies — CC BY 4.0\n"
+            "https://creativecommons.org/licenses/by/4.0/\n"
+            "见 motifs/README.md 和 motifs/README.en.md。 / See the motif guide for credits.\n\n"
             "图版各有许可及署名，见 README.md 与 catalog.json。\n"
             "See README.en.md and catalog.json for image credits, changes and individual terms.\n\n"
             "网页程序 / Reader software\n\n"
@@ -194,6 +204,7 @@ def build(check_only=False):
             path.write_text(text, encoding="utf-8")
     public = list(STATIC + GENERATED)
     public += [f"{folder}/{key}.webp" for key in sorted(images) for folder in ("images", "thumbs")]
+    public += atlas_motifs.build(data, ATLAS / "motifs", check_only, PRIVATE)
     print(len(data["items"]), "records,", len(images), "verified previews")
     return public
 
