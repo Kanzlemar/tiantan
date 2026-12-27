@@ -18,7 +18,7 @@ ATLAS = ROOT / "docs" / "atlas"
 WEB = "https://kelaocai.github.io/tiantan/"
 REPO = "https://github.com/kelaocai/tiantan"
 STATIC = ("atlas.css", "atlas.js", "catalog.json", "index.html", "mark.svg")
-GENERATED = ("records.js", "README.md", "README.en.md")
+GENERATED = ("records.js", "README.md", "README.en.md", "LICENSE.txt")
 ID = re.compile(r"[A-Z]{1,2}[0-9]{2,4}")
 PRIVATE = re.compile(r"(?:/(?:Users|Volumes|private|home)/|file:/{2}|access_token=|[?&](?:signature|token|key|auth)=|\.local/)", re.I)
 
@@ -173,6 +173,17 @@ def build(check_only=False):
         "records.js": "window.QINIAN_ATLAS = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n",
         "README.md": md(data, 0),
         "README.en.md": md(data, 1),
+        "LICENSE.txt": (
+            "Tiantan / 祈年殿图像考据\n"
+            "© 2026 kelaocai and the Tiantan contributors\n"
+            + REPO + "\n\n"
+            "原创考据文字 / Original notes — CC BY 4.0\n"
+            "https://creativecommons.org/licenses/by/4.0/\n\n"
+            "图版各有许可及署名，见 README.md 与 catalog.json。\n"
+            "See README.en.md and catalog.json for image credits, changes and individual terms.\n\n"
+            "网页程序 / Reader software\n\n"
+            + (ROOT / "LICENSE").read_text(encoding="utf-8")
+        ),
     }
     for name, text in generated.items():
         path = ATLAS / name
