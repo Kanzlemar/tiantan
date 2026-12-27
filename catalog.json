@@ -3137,7 +3137,7 @@
    "group": "plate",
    "title": [
     "故宫博物院刊物 · 剖解示意，页 007",
-    "Palace Museum · section, p. 2"
+    "Palace Museum · section, p. 007"
    ],
    "note": [
     "故宫博物院《帝王的国度——天坛祈年殿》图版。用来读屋面、环列与梁架层次，不能直接定尺。",
@@ -3163,7 +3163,7 @@
    "group": "plate",
    "title": [
     "故宫博物院刊物 · 彩绘与殿内，页 011",
-    "Palace Museum · painted work, p. 6"
+    "Palace Museum · painted work, p. 011"
    ],
    "note": [
     "同文左图看匾和外檐，右图看柱网和井口。可对照内外檐的配色。",
@@ -3186,14 +3186,14 @@
   },
   {
    "id": "T07",
-   "group": "plate",
+   "group": "check",
    "title": [
-    "故宫博物院刊物 · 藻井比较，页 012",
-    "Palace Museum · ceilings, p. 7"
+    "排除 · 皇穹宇与御花园藻井，页 012",
+    "Excluded · two other caissons, p. 012"
    ],
    "note": [
-    "仅左下小图用于祈年殿。右下是比较对象，不能混用。",
-    "Only the small lower-left illustration is used for this hall. The right-hand illustration shows a comparison ceiling."
+    "故宫博物院原刊图 1 为北京天坛皇穹宇，图 2 为紫禁城御花园。两图都不能作为祈年殿藻井的依据。祈年殿内景见 T06、I007 和 P17。",
+    "The captions identify figure 1 as the Imperial Vault of Heaven and figure 2 as the Imperial Garden of the Forbidden City. Neither shows the Hall of Prayer for Good Harvests. For its ceiling, see T06, I007 and P17."
    ],
    "date": "",
    "size": [
