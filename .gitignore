@@ -71,3 +71,4 @@ Thumbs.db
 # 图册仅提交带逐图来源、许可和校验值的公开浏览图
 !/docs/atlas/images/*.webp
 !/docs/atlas/thumbs/*.webp
+!/docs/atlas/motifs/studies/*.webp

@@ -5,6 +5,10 @@ https://github.com/kelaocai/tiantan
 原创考据文字 / Original notes — CC BY 4.0
 https://creativecommons.org/licenses/by/4.0/
 
+原创纹样画稿与建模示例 / Original drawings and render studies — CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+见 motifs/README.md 和 motifs/README.en.md。 / See the motif guide for credits.
+
 图版各有许可及署名，见 README.md 与 catalog.json。
 See README.en.md and catalog.json for image credits, changes and individual terms.
 

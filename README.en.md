@@ -10,6 +10,10 @@ What holds up the sweeping eaves of Beijing’s Hall of Prayer for Good Harvests
 
 ## Visual atlas of the Hall of Prayer
 
+**[Explore the motifs](https://kelaocai.github.io/tiantan/motifs/?lang=en)** · [Read on GitHub](docs/atlas/motifs/README.en.md)
+
+Which comes first, the dragons or the phoenixes? Move one bay to the side and the order reverses. Compare photographs, 13 SVG drawings and 30 model studies. Each of the 87 entries explains what can be established and what remains open.
+
 **[Open the interactive atlas](https://kelaocai.github.io/tiantan/?lang=en)** · [Browse on GitHub](docs/atlas/README.en.md) · [Download the offline ZIP](https://kelaocai.github.io/tiantan/tiantan-atlas.zip)
 
 Compare [the hall in 1900 and 2024](https://kelaocai.github.io/tiantan/?lang=en#A02+E119) or zoom in on [the dragon and phoenix spouts](https://kelaocai.github.io/tiantan/?lang=en#F127+F124). Explore 111 bilingual notes by subject, with sources for every entry and 39 credited plates you can view side by side.
