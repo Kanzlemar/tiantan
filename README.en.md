@@ -8,6 +8,12 @@ What holds up the sweeping eaves of Beijing’s Hall of Prayer for Good Harvests
 
 **[Download a 54-second clip](examples/roof.mp4?raw=true)** (720p, 7.9 MB, Chinese subtitles, silent) · [Watch the 11-minute film with sound on X in five parts](https://x.com/kelaocai/status/2134939030064369868)
 
+## Visual atlas of the Hall of Prayer
+
+**[Open the interactive atlas](https://kelaocai.github.io/tiantan/?lang=en)** · [Browse on GitHub](docs/atlas/README.en.md) · [Download the offline ZIP](https://kelaocai.github.io/tiantan/tiantan-atlas.zip)
+
+Compare [the hall in 1900 and 2024](https://kelaocai.github.io/tiantan/?lang=en#A02+E119) or zoom in on [the dragon and phoenix spouts](https://kelaocai.github.io/tiantan/?lang=en#F127+F124). Explore 111 bilingual notes by subject, with sources for every entry and 39 credited plates you can view side by side.
+
 ## Download the 3D models
 
 | Download | Size | What you get |
@@ -26,7 +32,7 @@ The storyboard and guides are available in English and Chinese. The film and its
 
 ## Try it on your computer
 
-[Download the project ZIP](https://github.com/kelaocai/tiantan/archive/refs/heads/feat/tiantan.zip), unzip it and open a terminal in the folder containing `tt.py`. Use Python 3.10–3.12. On Windows, you can use `py` in place of `python3`.
+[Download the project ZIP](https://github.com/kelaocai/tiantan/archive/refs/heads/main.zip), unzip it and open a terminal in the folder containing `tt.py`. Use Python 3.10–3.12. On Windows, you can use `py` in place of `python3`.
 
 ### Open the offline storyboard
 
@@ -54,6 +60,6 @@ Play `renders/workbench.mp4` to see a 10.7-second sequence of the roof boards, d
 
 [Edit subtitles and shots](docs/EDITING.en.md) · [Move the camera in Blender](docs/SCENE.en.md#move-the-camera-in-blender) · [Review the evidence](docs/EVIDENCE.en.md) · [Contribute](CONTRIBUTING.en.md)
 
-The model code, shot files and scripts cover the **10-minute edition with 20 chapters and 91 shots**. The full film, narration audio, music, font files and third-party images are excluded. Some construction sequences are interpretations of historical evidence.
+The model code, shot files and scripts cover the **10-minute edition with 20 chapters and 91 shots**. The full film, narration audio, music, font files and original third-party image files are excluded. Atlas previews carry individual credits and terms. Some construction sequences are interpretations of historical evidence.
 
 Krish Nerkar’s [sagrada-familia](https://github.com/krishnerkar/sagrada-familia) inspired the workflow. [MIT](LICENSE) covers the code and [CC BY 4.0](LICENSE-CONTENT.en.md) covers original artwork and text. [Credits and usage notes](NOTICE.en.md)

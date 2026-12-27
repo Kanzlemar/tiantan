@@ -2,7 +2,7 @@
 
 **简体中文** · [English](EVIDENCE.en.md)
 
-[首页](../README.md) / [按镜查找](SHOTS.md) / [完整目录](SOURCES.md)
+[祈年殿图像考据](atlas/README.md) / [首页](../README.md) / [按镜查找](SHOTS.md) / [完整目录](SOURCES.md)
 
 同一个数字可能指设计值、实测值、修建时采用的旧尺度，也可能出现在后来的象征解释中。各镜的 `shot.json` 记录资料编号和篇章位置，`text.json` 保留用于画面的三行短注。下文说明容易混淆的地方。
 

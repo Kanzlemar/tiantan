@@ -10,6 +10,12 @@
 
 **[下载 54 秒节选](examples/roof.mp4?raw=true)**（720p，7.9 MB，中文字幕，无声） · [在 X 看 11 分钟有声正片（共 5 段）](https://x.com/kelaocai/status/2134939030064369868)
 
+## 祈年殿图像考据
+
+**[在线打开图册](https://kelaocai.github.io/tiantan/?lang=zh)** · [GitHub 图文版](docs/atlas/README.md) · [下载离线版](https://kelaocai.github.io/tiantan/tiantan-atlas.zip)
+
+[把 1900 年和 2024 年放在一起看](https://kelaocai.github.io/tiantan/?lang=zh#A02+E119)，或放大看看[石栏下的龙和凤](https://kelaocai.github.io/tiantan/?lang=zh#F127+F124)。图册按部位整理了 111 条中英考据，39 张图版可放大、并排对照。每条都可回查出处，附图各自标明作者与许可。
+
 ## 直接下载三维模型
 
 | 下载 | 大小 | 适合用途 |
@@ -26,7 +32,7 @@
 
 ## 在电脑上试一试
 
-[下载项目 ZIP](https://github.com/kelaocai/tiantan/archive/refs/heads/feat/tiantan.zip) 并解压。在包含 `tt.py` 的文件夹里打开终端。以下示例使用 Python 3.10–3.12，Windows 上可将 `python3` 换成 `py`。
+[下载项目 ZIP](https://github.com/kelaocai/tiantan/archive/refs/heads/main.zip) 并解压。在包含 `tt.py` 的文件夹里打开终端。以下示例使用 Python 3.10–3.12，Windows 上可将 `python3` 换成 `py`。
 
 ### 打开离线分镜台
 
