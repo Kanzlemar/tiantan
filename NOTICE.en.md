@@ -10,10 +10,11 @@
 |---|---|
 | Python, Objective-C++, Metal, scripts, web code and tests | MIT |
 | Original illustrations and text, model forms, motifs, camera design, colour tables and sample images | CC BY 4.0 |
+| Third-party previews in the [visual atlas](docs/atlas/README.en.md) | Individual credits and terms on each plate |
 | Titles, short quotations, references and factual data | Existing rights status |
 | Locally added images, glyphs, fonts, media and personal projects | Respective owners and asset agreements |
 
-For files mixing program code and artistic expression, see the [content licence](LICENSE-CONTENT.en.md). The program generates geometry and textures locally. The three unlettered, silent RGB plates in `examples/plates/` use the public model and procedural sky. The stills in `examples/stills/` and the [high-resolution view](docs/images/hall.jpg) come from the same scene. Third-party reference images, video frames and publication pages used in research are excluded.
+For files mixing program code and artistic expression, see the [content licence](LICENSE-CONTENT.en.md). The program generates geometry and textures locally. The three unlettered, silent RGB plates in `examples/plates/` use the public model and procedural sky. The stills in `examples/stills/` and the [high-resolution view](docs/images/hall.jpg) come from the same scene. Original third-party image files, video frames and publication pages used in research are excluded. The visual atlas supplies separately credited WebP previews and links to the other sources.
 
 Krish Nerkar’s [sagrada-familia](https://github.com/krishnerkar/sagrada-familia) and [workflow notes](https://github.com/krishnerkar/sagrada-familia/blob/main/work/README.md) informed the approach. This project’s scene, photography and editing software were developed independently.
 

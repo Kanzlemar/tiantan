@@ -2,7 +2,7 @@
 
 [简体中文](EVIDENCE.md) · **English**
 
-[Home](../README.en.md) / [Shot index](SHOTS.en.md) / [Source catalogue](SOURCES.en.md)
+[Visual atlas](atlas/README.en.md) / [Home](../README.en.md) / [Shot index](SHOTS.en.md) / [Source catalogue](SOURCES.en.md)
 
 A figure may be a design target, a survey measurement, a historical unit or a later symbolic interpretation. Each shot’s `shot.json` lists source IDs and locations. `text.json` holds the three short lines shown on screen. The notes below explain how this project handles differences between accounts.
 

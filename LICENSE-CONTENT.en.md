@@ -18,4 +18,4 @@ An example end credit follows. Describe your actual changes.
 
 The [MIT licence](LICENSE) covers the software. When code describes geometry or motifs, MIT applies to the implementation and the content licence applies to the original artistic forms and patterns it expresses.
 
-Historical facts, public-domain classical texts and unprotected factual data require no permission from this project. Links, quotations, titles, trademarks and third-party works retain their respective status. This project grants no rights to external recordings, fonts, photographs, inscription tracings or other third-party assets. See [credits and usage notes](NOTICE.en.md).
+Historical facts, public-domain classical texts and unprotected factual data require no permission from this project. Links, quotations, titles, trademarks and third-party works retain their respective status. Third-party pictures in the [visual atlas](docs/atlas/README.en.md) retain the individual terms or status listed with each plate. This project grants no rights to external recordings, fonts, photographs, inscription tracings or other third-party assets. See [credits and usage notes](NOTICE.en.md).

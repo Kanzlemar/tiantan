@@ -67,3 +67,7 @@ Thumbs.db
 # 手机版正片的无声节选与首页动图
 !/examples/roof.mp4
 !/docs/images/roof.webp
+
+# 图册仅提交带逐图来源、许可和校验值的公开浏览图
+!/docs/atlas/images/*.webp
+!/docs/atlas/thumbs/*.webp
