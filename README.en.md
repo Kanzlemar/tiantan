@@ -4,7 +4,25 @@
 
 What holds up the sweeping eaves of Beijing’s Hall of Prayer for Good Harvests? This open-source 3D documentary follows the build from the first column to the last blue roof tile. Pick a shot to explore or cut your own sequence.
 
+**[Watch the 11-minute film](https://www.youtube.com/watch?v=YMZwzL-V8iw)** · [Get the 3D models](#download-the-3d-models) · [Compare the renders](https://kelaocai.github.io/tiantan/daylight/?lang=en#marble) · [Render your first still](docs/daylight/README.en.md)
+
+[![A 3D view from the north-east, past the water-stained stone terrace and vermilion doors to the three tiers of blue tiles. Open the 6000 × 4000 render.](docs/daylight/images/marble-B.webp)](docs/daylight/full/marble.webp?raw=true)
+
+**From the stone terrace to the finial** · [Full size · 6000 × 4000](docs/daylight/full/marble.webp?raw=true) · [Drag the divider to compare the light](https://kelaocai.github.io/tiantan/daylight/?lang=en#marble)
+
+<a href="https://kelaocai.github.io/tiantan/daylight/?lang=en&amp;mode=M#rafter"><img src="docs/daylight/images/rafter-M.webp" width="52%" alt="Glazed tiles, drip ends and rafters. Compare the surface finishes."></a>
+<a href="docs/daylight/full/angle.webp?raw=true"><img src="docs/daylight/images/angle-B.webp" width="46.2%" alt="Vermilion lattice doors in sunlight. Open the 4824 × 3618 still."></a>
+
+[Glazed tiles and rafters](https://kelaocai.github.io/tiantan/daylight/?lang=en&mode=M#rafter) · [Full-size lattice doors](docs/daylight/full/angle.webp?raw=true)
+
+Can you still trace the gold lines under the eaves when the light changes? Drag the divider in **the wide view and the close-up of the tiles**. Change the materials, the light or both. Each view links to reference photographs and explains which details were inferred.
+
+<details>
+<summary>See how the roof goes together</summary>
+
 [![Rafters fan out over the circular frame of the hall and boards cover the roof. Click to download the excerpt.](docs/images/roof.webp)](examples/roof.mp4?raw=true)
+
+</details>
 
 **[Download a 54-second clip](examples/roof.mp4?raw=true)** (720p, 7.9 MB, Chinese subtitles, silent) · [Watch the 11-minute film with sound on X in five parts](https://x.com/kelaocai/status/2134939030064369868)
 

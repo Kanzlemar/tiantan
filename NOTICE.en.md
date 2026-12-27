@@ -24,6 +24,14 @@ The [roof construction clip](examples/roof.mp4) comes from the 11-minute mobile 
 
 Original art and text in both excerpts retain [CC BY 4.0](LICENSE-CONTENT.en.md). Owners retain their rights to the RightOS trademark, quotations and other material. The linked film’s narration and score are outside the repository licence.
 
+## Still renders of the Hall of Prayer
+
+The two [light and material comparisons](docs/daylight/README.en.md) and the lattice door still are renders by Wu Kelin and the *Building the Temple of Heaven* project. The original artwork and text are shared under [CC BY 4.0](LICENSE-CONTENT.en.md). The published views omit lettering extracted from photographs. Reference images retain their individual credits and terms in the [visual atlas](docs/atlas/README.en.md).
+
+- [Poly Haven · CC0](https://polyhaven.com/license) supplied [Kloofendal 48d Partly Cloudy](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky) by Greg Zaal with sky edits by Jarod Guest, and [Kloofendal 28d Misty](https://polyhaven.com/a/kloofendal_28d_misty_puresky) photographed by Jenelle van Heerden and processed by Greg Zaal. Both are the 4K Pure Sky editions. [Fine Grained Wood](https://polyhaven.com/a/fine_grained_wood) is by Rob Tuytel.
+- [ambientCG · CC0](https://docs.ambientcg.com/license/) supplied Marble025, Metal042A, Metal048C and SurfaceImperfections020. See the [map inventory](tools/daylight/maps.json) for sources, resolutions and checksums.
+- [LookDeck](https://extensions.blender.org/add-ons/pbr-lookdev/), [Dynamic Sky](https://extensions.blender.org/add-ons/dynamic-sky/) and [BeamLab](https://extensions.blender.org/add-ons/beamlab/) are separately installed Blender extensions distributed under GPL-3.0-or-later. This repository includes its own integration code. The extensions, external texture maps and environment files are distributed separately.
+
 ## Fonts and inscriptions
 
 Typesetting uses Xiaomi [MiSans](https://hyperos.mi.com/font/zh/). Read the [official FAQ](https://hyperos.mi.com/font/zh/faq) and supplied licence. Fonts load locally and are excluded from the repository. Subtitle typography and plaque lettering are separate production steps.

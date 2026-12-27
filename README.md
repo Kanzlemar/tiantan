@@ -4,9 +4,25 @@
 
 祈年殿的屋檐伸出这么远，靠什么托住？这部开源三维纪录片带你从第一根柱子看起，一直看到蓝瓦铺上屋顶。你也可以挑一镜，自己改、自己剪。
 
-**[在 YouTube 播放《天坛营造记 · 木石与天光》](https://www.youtube.com/watch?v=YMZwzL-V8iw)**
+**[看 11 分钟正片](https://www.youtube.com/watch?v=YMZwzL-V8iw)** · [下载三维模型](#直接下载三维模型) · [看高清对照](https://kelaocai.github.io/tiantan/daylight/?lang=zh#marble) · [动手渲一张](docs/daylight/README.md)
+
+[![从东北侧望向祈年殿，白石栏杆上的水痕、朱漆隔扇和三重蓝瓦依次入画。点击查看 6000 × 4000 三维渲染图。](docs/daylight/images/marble-B.webp)](docs/daylight/full/marble.webp?raw=true)
+
+**从石栏看到宝顶**　[全景大图 · 6000 × 4000](docs/daylight/full/marble.webp?raw=true)　[拖动分界线，看光怎么落在祈年殿上](https://kelaocai.github.io/tiantan/daylight/?lang=zh#marble)
+
+<a href="https://kelaocai.github.io/tiantan/daylight/?lang=zh&amp;mode=M#rafter"><img src="docs/daylight/images/rafter-M.webp" width="52%" alt="蓝琉璃瓦、滴水与椽头，点击对照材质变化"></a>
+<a href="docs/daylight/full/angle.webp?raw=true"><img src="docs/daylight/images/angle-B.webp" width="46.2%" alt="光照下的朱漆隔扇，点击查看 4824 × 3618 大图"></a>
+
+[蓝瓦与椽头](https://kelaocai.github.io/tiantan/daylight/?lang=zh&mode=M#rafter) · [朱漆隔扇大图](docs/daylight/full/angle.webp?raw=true)
+
+同一排瓦，换了天光，檐下的金线还看得清吗？打开**全景和蓝瓦**两组对照，拖动白线看原图，再试试只换材质、只换光，或两者一起换。每组都标明实物参考和推绘之处。
+
+<details>
+<summary>看屋顶怎么搭起来 · 展开动画</summary>
 
 [![祈年殿的檩木连成环，椽子排开，望板依次铺上。点击下载正片节选。](docs/images/roof.webp)](examples/roof.mp4?raw=true)
+
+</details>
 
 **[下载 54 秒节选](examples/roof.mp4?raw=true)**（720p，7.9 MB，中文字幕，无声） · [在 X 看 11 分钟有声正片（共 5 段）](https://x.com/kelaocai/status/2134939030064369868)
 
