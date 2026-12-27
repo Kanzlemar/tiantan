@@ -31,6 +31,29 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("J2764", self.rows["J3856"]["related"])
         self.assertEqual(self.rows["J2764"]["group"], "check")
 
+    def test_palace_museum_plates(self):
+        # Printed page numbers differ from the page order on the website.
+        for key, page in (("T02", "007"), ("T06", "011"), ("T07", "012")):
+            with self.subTest(key=key):
+                row = self.rows[key]
+                self.assertTrue(all(page in title for title in row["title"]))
+                self.assertTrue(row["document"].endswith(".pdf"))
+
+        # The caption on p. 012 identifies two other buildings.
+        record = self.rows["T07"]
+        self.assertEqual(record["group"], "check")
+        self.assertTrue(record["document"].endswith("d2c46b6e421e114a0b175e557043d36c.pdf"))
+        for note, words in zip(record["note"], [
+            ("皇穹宇", "御花园", "都不能"),
+            ("Imperial Vault of Heaven", "Imperial Garden", "Neither"),
+        ]):
+            for word in words:
+                self.assertIn(word, note)
+            for cross_reference in ("T06", "I007", "P17"):
+                self.assertIn(cross_reference, note)
+                self.assertIn(cross_reference, self.rows)
+                self.assertNotEqual(self.rows[cross_reference]["group"], "check")
+
     def test_fail_closed(self):
         for field, value in [
             ("source", "file:///tmp/example.jpg"),

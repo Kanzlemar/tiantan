@@ -614,17 +614,13 @@ Locate the gate in the south and the Imperial Hall of Heaven in the north. Compa
 
 Li Zhongyi’s essay illustrates the finial, roof bands, colours of the brackets and the plaque surround.
 
-**[T02 · Palace Museum · section, p. 2](https://kelaocai.github.io/tiantan/?lang=en#T02) · 1350 × 1780 px · [Source](https://www.dpm.org.cn/explode/others/208156.html) · [PDF](https://img.dpm.org.cn/Uploads/File/pdf/c8/dd/c5/c8ddc5fc1b0f233006a9fbd3a2d263d9.pdf)**
+**[T02 · Palace Museum · section, p. 007](https://kelaocai.github.io/tiantan/?lang=en#T02) · 1350 × 1780 px · [Source](https://www.dpm.org.cn/explode/others/208156.html) · [PDF](https://img.dpm.org.cn/Uploads/File/pdf/c8/dd/c5/c8ddc5fc1b0f233006a9fbd3a2d263d9.pdf)**
 
 An illustrated cutaway showing the levels of the roof, rings and frame. The outlines are schematic.
 
-**[T06 · Palace Museum · painted work, p. 6](https://kelaocai.github.io/tiantan/?lang=en#T06) · 1353 × 1780 px · [Source](https://www.dpm.org.cn/explode/others/208156.html) · [PDF](https://img.dpm.org.cn/Uploads/File/pdf/a7/29/2b/a7292b66095a86514325e7b1d6af5671.pdf)**
+**[T06 · Palace Museum · painted work, p. 011](https://kelaocai.github.io/tiantan/?lang=en#T06) · 1353 × 1780 px · [Source](https://www.dpm.org.cn/explode/others/208156.html) · [PDF](https://img.dpm.org.cn/Uploads/File/pdf/a7/29/2b/a7292b66095a86514325e7b1d6af5671.pdf)**
 
 The plaque and eaves are at left. Columns and the caisson opening are at right.
-
-**[T07 · Palace Museum · ceilings, p. 7](https://kelaocai.github.io/tiantan/?lang=en#T07) · 1351 × 1780 px · [Source](https://www.dpm.org.cn/explode/others/208156.html) · [PDF](https://img.dpm.org.cn/Uploads/File/pdf/d2/c4/6b/d2c46b6e421e114a0b175e557043d36c.pdf)**
-
-Only the small lower-left illustration is used for this hall. The right-hand illustration shows a comparison ceiling.
 
 **[U00 · Phoenixes and dragon frieze](https://kelaocai.github.io/tiantan/?lang=en#U00) · 1200 × 1600 px · [Source](https://hanyu-chinaware.blogspot.com/2011/06/el-templo-del-cielo-en-beijing.html)**
 
@@ -729,3 +725,7 @@ The title says Winter Palace and the catalogue points to the Forbidden City. The
 **[S09 · Railing of the Circular Mound](https://kelaocai.github.io/tiantan/?lang=en#S09) · 700 × 378 px · [Source](https://k.sina.cn/article_7062056909_p1a4ee6fcd00100kbsn.html)**
 
 The tenth caption moves to the Circular Mound. Its three tiers of dragon heads belong to that altar.
+
+**[T07 · Excluded · two other caissons, p. 012](https://kelaocai.github.io/tiantan/?lang=en#T07) · 1351 × 1780 px · [Source](https://www.dpm.org.cn/explode/others/208156.html) · [PDF](https://img.dpm.org.cn/Uploads/File/pdf/d2/c4/6b/d2c46b6e421e114a0b175e557043d36c.pdf)**
+
+The captions identify figure 1 as the Imperial Vault of Heaven and figure 2 as the Imperial Garden of the Forbidden City. Neither shows the Hall of Prayer for Good Harvests. For its ceiling, see T06, I007 and P17.
