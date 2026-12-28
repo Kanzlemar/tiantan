@@ -72,5 +72,5 @@
       "note": ["把踏面计算与待实测的高差分列，标清比较时排除的铺面。", "Separated the calculated tread height from the unsurveyed rise and excluded the paving explicitly."]
     }
   ],
-  "issue": null
+  "issue": 8
 }

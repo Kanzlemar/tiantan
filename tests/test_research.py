@@ -187,6 +187,19 @@ class ResearchTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "discussion"):
             self.validate(repeated)
 
+    def test_active_topics_match_both_directories(self):
+        for lang, page in [("zh", "README.zh-CN.md"), ("en", "README.md")]:
+            text = (research.RESEARCH / page).read_text(encoding="utf-8")
+            for key, q in self.questions.items():
+                if q["issue"] is None:
+                    continue
+                with self.subTest(lang=lang, topic=key):
+                    rows = [row for row in text.splitlines() if row.startswith(f"| [{key}]")]
+                    self.assertEqual(len(rows), 1)
+                    self.assertIn(f"({research.WEB}research/?lang={lang}#{key})", rows[0])
+                    self.assertIn(f"[#{q['issue']}]({research.REPO}/issues/{q['issue']})", rows[0])
+                    self.assertIn(q["title"][int(lang == "en")], rows[0])
+
     def test_public_bundle_is_offline_and_in_sync(self):
         files = research.build(self.catalog, True, atlas.PRIVATE)
         self.assertEqual(set(files), {"research/" + x for x in (*research.STATIC, "records.js")})

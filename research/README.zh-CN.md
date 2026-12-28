@@ -8,14 +8,14 @@
 
 ## 选一个问题
 
-| 课题记录 | 要查什么 | 怎样的线索最有用 |
+| 读图与讨论 | 要查什么 | 怎样的线索最有用 |
 | --- | --- | --- |
-| [QN-001](issues/QN-001.md) | 祈年殿前的 52 厘米从哪里来？ | 同时标出坛面、殿前踏跺与柱础的测绘剖面。 |
-| [QN-002](issues/QN-002.md) | 圜丘通高是 5.17 米还是 5.71 米？ | 核查 2006 年版《天坛志》第 30–31 页或带标高的测绘记录。 |
-| [QN-003](issues/QN-003.md) | 三重檐伸出多远，曲线又该怎么画？ | 标明柱心、椽架标高和最外瓦当的剖面。 |
-| [QN-004](issues/QN-004.md) | 一攒斗栱里，哪些尺寸有实据？ | 查验资古建 00000745 的黄签、所在檐层和木样比例。 |
-| [QN-005](issues/QN-005.md) | 雨水怎样穿过汉白玉螭首？ | 修缮剖面，或能看到同一处出水口两端的影像。 |
-| [QN-006](issues/QN-006.md) | 这张约摄于 1945 年的天花照片拍在哪里？ | 同组底片的原始题记，或能辨认井口和构件关系的另一张照片。 |
+| [QN-001](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-001) · [#8](https://github.com/kelaocai/tiantan/issues/8) | 祈年殿前的 52 厘米从哪里来？ | 同时标出坛面、殿前踏跺与柱础的测绘剖面。 |
+| [QN-002](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-002) · [#9](https://github.com/kelaocai/tiantan/issues/9) | 圜丘通高是 5.17 米还是 5.71 米？ | 核查 2006 年版《天坛志》第 30–31 页或带标高的测绘记录。 |
+| [QN-003](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-003) · [#10](https://github.com/kelaocai/tiantan/issues/10) | 三重檐伸出多远，曲线又该怎么画？ | 标明柱心、椽架标高和最外瓦当的剖面。 |
+| [QN-004](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-004) · [#11](https://github.com/kelaocai/tiantan/issues/11) | 一攒斗栱里，哪些尺寸有实据？ | 查验资古建 00000745 的黄签、所在檐层和木样比例。 |
+| [QN-005](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-005) · [#12](https://github.com/kelaocai/tiantan/issues/12) | 雨水怎样穿过汉白玉螭首？ | 修缮剖面，或能看到同一处出水口两端的影像。 |
+| [QN-006](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-006) · [#13](https://github.com/kelaocai/tiantan/issues/13) | 这张约摄于 1945 年的天花照片拍在哪里？ | 同组底片的原始题记，或能辨认井口和构件关系的另一张照片。 |
 
 ## 打开读图页
 
