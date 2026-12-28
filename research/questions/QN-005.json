@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema.json",
+  "id": "QN-005",
+  "short": ["螭首里的水道", "Inside a stone spout"],
+  "title": ["雨水怎样穿过汉白玉螭首？", "How does rain pass through a stone dragon?"],
+  "period": ["祈谷坛 · 上层石栏", "Altar of Prayer · upper balustrade"],
+  "status": "open",
+  "summary": ["嘴里的开口可以放大看，石头内部的水道却看不到。先确定是哪一层、哪一座坛的出水口。", "The opening in the mouth is visible. The channel inside the stone is hidden. First establish which altar and which tier the photograph shows."],
+  "model": ["原片和光影研究稿按层表现出口形态。网页装配台省略了外围石栏。现有造型供观察外观，不能据此断定进水位置、坡度或内部水路。", "The film and lighting study depict the outlets by tier. The lightweight studio omits the outer balustrades. The model does not establish the inlet, gradient or internal path."],
+  "claims": [
+    {
+      "status": "supported",
+      "refs": ["A", "F127", "F126"],
+      "heading": ["上层螭首 · 可见的外形", "Upper-tier dragon · visible details"],
+      "text": ["公园资料区分上层螭首、中层凤首与下层朵云。两张近照能对读卷鼻、开口和角根。它们出自同组拍摄，不能独立证明内部构造。", "The park distinguishes upper dragons, middle phoenixes and lower clouds. These related close-ups show the nose, opening and roots of the horns. They offer no independent view inside."]
+    },
+    {
+      "status": "open",
+      "refs": ["WATER", "F125"],
+      "heading": ["石内通道 · 走向未知", "Internal passage · route unknown"],
+      "text": ["出水口的外形和石栏的位置可作定位。正面的黑色孔洞不能给出孔道长度或与坛面接合的做法。", "The outlet and balustrade help locate the feature. A dark opening seen from the front cannot tell us its depth or how it meets the paving."]
+    }
+  ],
+  "needs": [
+    ["标有上层方位、进水口与出水口的修缮剖面或构造记录。", "A repair drawing or description showing orientation, inlet and outlet on the upper tier."],
+    ["同一处螭首的背面、侧面或雨天排水记录，附方位、日期和原始出处。", "Rear, side or rainy-day views of the same spout, with location, date and original source."]
+  ],
+  "plates": ["F127", "F126", "F125", "F124"],
+  "motifs": ["S.07", "S.08"],
+  "shots": [
+    "slab"
+  ],
+  "history": [
+    {
+      "date": "2026-12-28",
+      "note": ["把可见的螭首与未见的水道分开记录。", "Separated the visible spout from the concealed passage."]
+    }
+  ],
+  "issue": null
+}

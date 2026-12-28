@@ -27,6 +27,10 @@ SOFTWARE.
   const { THREE: T, OrbitControls, GLTFLoader } = Gujian3D;
   const $ = id => document.getElementById(id);
   const embedded = $('embedded');
+  // The reader is a sibling only in the repository and on the staged site.
+  const sourceTree = document.querySelector('meta[name="source-revision"]').content === 'main';
+  const research = embedded || (!sourceTree && location.protocol==='file:') ? []
+    : JSON.parse($('research-links')?.textContent || '[]');
   const params = new URLSearchParams(location.search);
   const narrow = matchMedia('(max-width:860px)');
   const mobile = matchMedia('(max-width:640px)');
@@ -392,6 +396,16 @@ SOFTWARE.
     ref.textContent=t(photo?'evidence':'compare');
     ref.href=atlas+(photo?'?lang='+lang+'#E125+C03':'daylight/?lang='+lang+
       (['tiles','boards','rafters','purlins','mortar'].includes(meta.group)?'&mode=M#rafter':'#marble'));
+    const topic = (key==='hall' || key==='bracket') &&
+      research.find(q=>q.groups.includes(isBracket?'brackets':meta.group) || q.kinds.includes(meta.kind));
+    const question = $('research-link');
+    if (question) question.hidden = !topic;
+    if (question && topic) {
+      const base = sourceTree ? '../atlas/research/index.html' : '../research/index.html';
+      question.href=base+'?lang='+lang+'&part='+encodeURIComponent($('sel-id').textContent)+'#'+topic.id;
+      const i=zh?0:1;
+      question.textContent=topic.id+' · '+topic.label[i]+' · '+topic.status[i]+' ↗';
+    }
     for(const b of $('members').children) b.setAttribute('aria-pressed',String(b.dataset.id===meta.id));
     $('focus').textContent = t(focused?'back':'focus');
     $('selection').hidden = false;
