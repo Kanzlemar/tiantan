@@ -10,6 +10,7 @@
 |---|---|
 | Python, Objective-C++, Metal, scripts, web code and tests | MIT |
 | Original illustrations and text, model forms, motifs, camera design, colour tables and sample images | CC BY 4.0 |
+| [Quanxu Technology logo](https://cdn.common.cblink.net/cblink/common/quanxu_logo.png) in the assembly studio | Rights retained by Quanxu Technology |
 | Third-party previews in the [visual atlas](docs/atlas/README.en.md) | Individual credits and terms on each plate |
 | Titles, short quotations, references and factual data | Existing rights status |
 | Locally added images, glyphs, fonts, media and personal projects | Respective owners and asset agreements |

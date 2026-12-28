@@ -25,4 +25,4 @@ package-dir = { "gujian.web" = "docs/explore" }
 
 [tool.setuptools.package-data]
 "gujian" = ["bracket.json.gz"]
-"gujian.web" = ["*.js", "*.css", "*.html", "*.txt"]
+"gujian.web" = ["*.js", "*.css", "*.html", "*.txt", "quanxu_logo.png"]

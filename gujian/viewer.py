@@ -8,15 +8,19 @@ from importlib.resources import files
 from pathlib import Path
 
 
-def asset(name):
+def _resource(name):
     # The repository serves these same files on Pages. Wheels include them as package data.
     source = Path(__file__).parent.parent / "docs" / "explore"
     if (
         not (Path(__file__).parent / "web" / "index.html").exists()
         and (source / "index.html").is_file()
     ):
-        return (source / name).read_text(encoding="utf-8")
-    return files("gujian.web").joinpath(name).read_text(encoding="utf-8")
+        return source / name
+    return files("gujian.web").joinpath(name)
+
+
+def asset(name):
+    return _resource(name).read_text(encoding="utf-8")
 
 
 def packet(glb: bytes) -> str:
@@ -25,6 +29,8 @@ def packet(glb: bytes) -> str:
 
 def standalone(name, glb):
     page = asset("index.html")
+    logo = base64.b64encode(_resource("quanxu_logo.png").read_bytes()).decode("ascii")
+    page = page.replace('src="quanxu_logo.png"', f'src="data:image/png;base64,{logo}"')
     page = page.replace(
         '<link rel="stylesheet" href="studio.css">', f"<style>{asset('studio.css')}</style>"
     )
