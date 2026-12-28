@@ -71,6 +71,8 @@ In the film model, the upper terrace sits **5.20 m** above ground. The column ba
 
 [![Section of the model with the three terraces, the 5.72 m floor datum and an enlarged view of the steps.](docs/images/research-en.jpg)](https://kelaocai.github.io/tiantan/research/?lang=en#QN-001)
 
+[Check the 52 cm rise](https://kelaocai.github.io/tiantan/research/?lang=en&compare=upper.floor#QN-001) · [Inspect the 2 mm gap](https://kelaocai.github.io/tiantan/research/?lang=en&compare=floor.tread#QN-001) · [Overlay the eave plans](https://kelaocai.github.io/tiantan/research/?lang=en&compare=lower#QN-003)
+
 Help check [the height of the steps](https://kelaocai.github.io/tiantan/research/?lang=en#QN-001), [two conflicting totals for the Circular Mound](https://kelaocai.github.io/tiantan/research/?lang=en#QN-002) or [a ceiling tentatively dated to 1945](https://kelaocai.github.io/tiantan/research/?lang=en#QN-006). A drawing number, page or archive reference can help even if you cannot share the image.
 
 **[Explore the evidence and contribute](https://kelaocai.github.io/tiantan/research/?lang=en)** · [All six discussions](research/README.md) · [How the model uses historical evidence](docs/EVIDENCE.en.md)

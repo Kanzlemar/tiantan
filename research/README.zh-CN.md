@@ -17,6 +17,18 @@
 | [QN-005](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-005) · [#12](https://github.com/kelaocai/tiantan/issues/12) | 雨水怎样穿过汉白玉螭首？ | 修缮剖面，或能看到同一处出水口两端的影像。 |
 | [QN-006](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-006) · [#13](https://github.com/kelaocai/tiantan/issues/13) | 这张约摄于 1945 年的天花照片拍在哪里？ | 同组底片的原始题记，或能辨认井口和构件关系的另一张照片。 |
 
+## 亲手复算一段高差
+
+[![三层殿基的模型标高与三条不同记载并排显示，实测起止点仍待核实。](../docs/images/comparison-zh.jpg)](https://kelaocai.github.io/tiantan/research/?lang=zh&compare=ground.upper#QN-001)
+
+打开「标高对读」，选取 A、B 两点。图上两条引线标出它们在模型中的位置。读数用 B 减 A，交换端点就会改变方向。分享课题或整理投稿时，所选端点与计算式会一起带上。
+
+- [上层坛面到柱础底](https://kelaocai.github.io/tiantan/research/?lang=zh&compare=upper.floor#QN-001)是 5.72 − 5.20 = 0.52 米。改选[柱础底到最上一级踏面](https://kelaocai.github.io/tiantan/research/?lang=zh&compare=floor.tread#QN-001)，结果是 0.002 米。后者来自两个独立的建模取值，不能说明实物误差有多大。
+- [圜丘三层合计](https://kelaocai.github.io/tiantan/research/?lang=zh&compare=ground.upper#QN-002)可同时查到公园介绍和文献转引。原文数字保留各自的精度，约数和转引单列。模型复算时不把史料读数当作坐标。
+- [三重檐的两版半径](https://kelaocai.github.io/tiantan/research/?lang=zh&compare=lower#QN-003)以殿心为圆心，用实线表示原片、虚线表示光影研究版。切换下、中、上檐，检查每一层的拟合差异。测量出檐还需要相应支承的位置。
+
+[文献读数表](readings.json)中的 `span` 供筛选同一部位的记载，实际测量端点仍需看原文。请用字符串保留原文米数和小数位。新增条目应注明来源、范围及读数类型，并在课题正文说明适用限制。运行[对读检查](../tools/viewer/check-comparison.js)可验证端点、引用、分享链接和投稿预览。
+
 ## 打开读图页
 
 [在线读图](https://kelaocai.github.io/tiantan/research/?lang=zh)，或下载仓库，在浏览器打开 **`docs/atlas/research/index.html`**。在 GitHub 文件页看到的是源码。本地阅读无需账号或服务器，目录、图解与获准展示的图版都在一起。访问外部出处时需要联网。
