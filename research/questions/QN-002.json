@@ -10,11 +10,9 @@
   "claims": [
     {
       "status": "conflict",
-      "refs": [
-        "M"
-      ],
+      "refs": ["M"],
       "heading": ["5.71 米 · 引文通高", "5.71 m · quoted total"],
-      "text": ["李忠义《北京天坛圜丘坛建筑尺度研究》第一节注 ⑦ 前引《天坛志》写通高 5.71 米。同段列出的三个层高合计不同。需要查原书，尚不能断定是哪一环节有误。", "In section 1, immediately before note 7, Li Zhongyi quotes the Tiantan gazetteer giving a total of 5.71 m. The tiers in the same passage add up differently. The original edition needs checking before attributing an error."]
+      "text": ["李忠义《北京天坛圜丘坛建筑尺度研究》第一节引文写通高 5.71 米，分层相加却不同。注⑦指向北京市地方志编纂委员会《北京志·世界文化遗产卷·天坛志》（北京出版社，2006 年，第 30–31 页）。目前核对到转引，尚未核见原书这两页。", "The passage quoted in §1 of Li Zhongyi’s study gives 5.71 m, differing from the sum of its tiers. Note 7 cites the Temple of Heaven volume of the Beijing gazetteer (Beijing Publishing House, 2006, pp. 30–31). We checked the quotation and note. The original pages still need checking."]
     },
     {
       "status": "verified",
@@ -24,7 +22,7 @@
     }
   ],
   "needs": [
-    ["《北京志·世界文化遗产卷·天坛志》对应段落的版本、页码及勘误记录。", "The edition, page and any errata for the passage in the Temple of Heaven volume of the Beijing gazetteer."],
+    ["请核对 2006 年版《天坛志》第 30–31 页，分别抄录通高和三层高度，注明页码及勘误。其他版本请注明版次。", "Check pp. 30–31 of the 2006 gazetteer. Report the total and each tier separately, with page numbers and any errata. Identify the edition if it differs."],
     ["明确起止标高的圜丘测绘记录，注明是否计入铺面、垫层或其他构件。", "A measured section with both endpoints and a note on paving, bedding and any other included elements."]
   ],
   "plates": [],
@@ -43,6 +41,10 @@
     {
       "date": "2026-12-28",
       "note": ["并列转引的总高和分层复算值，保留原片选择。", "Recorded both the quoted total and the sum. The film keeps its original dimensions."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["核实李忠义文末注⑦指向的版次和页码，保留原书待核标记。", "Located the edition and pages in Li’s note 7. The original volume still needs checking."]
     }
   ],
   "issue": null

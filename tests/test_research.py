@@ -71,9 +71,30 @@ class ResearchTests(unittest.TestCase):
         self.assertIn("forjinrange(3)", fragment("STEPS"))
         self.assertRegex(fragment("STEPS"), r"z\+j\*0?\.174\),[^,]+,0?\.174,")
         self.assertIn("H=5.72", fragment("HALL"))
+        self.assertIn("(34.10,1.82)", fragment("TREAD"))
+        self.assertIn("q.box((0,0,.058),(r*2.68,r*2.68,.116)", fragment("POST"))
+        self.assertIn("z+.526", fragment("STEPS"))
+        self.assertIn("(0,2.237)", fragment("FINIAL"))
         self.assertIn("T(0,0,28.59)@S(1,1,2.49/2.237)", fragment("TIP"))
         self.assertAlmostEqual(levels["floor"] + 28.59 + 2.49, levels["tip"])
         self.assertIn(".39*u+.61*max(0,u)**p", fragment("ROOF"))
+        self.assertIn("water(2ifkind==\"yuan\"elsestyle)", fragment("OUTLET"))
+
+    def test_distinguish_transcriptions_from_interpretation(self):
+        q = self.questions
+        self.assertEqual(q["QN-001"]["status"], "conflict")
+        self.assertIn("open", {c["status"] for c in q["QN-001"]["claims"]})
+        for pair, tokens in [
+            (q["QN-002"]["claims"][0]["text"], ["2006", "30–31"]),
+            (q["QN-004"]["claims"][0]["text"], ["00000745", "116", "117"]),
+            (q["QN-006"]["claims"][0]["text"], ["JS04-069", "Estimated Date"]),
+        ]:
+            for text in pair:
+                for token in tokens:
+                    self.assertIn(token, text)
+        self.assertIn("A01", q["QN-003"]["claims"][0]["refs"])
+        self.assertEqual(self.plates["A01"]["image"]["origin"], "E125")
+        self.assertEqual(self.refs["T07PAGE"]["url"], self.plates["T07"]["document"])
 
     def test_mound_and_roof_numbers(self):
         mound = self.questions["QN-002"]["dimensions"]
@@ -157,6 +178,10 @@ class ResearchTests(unittest.TestCase):
             self.assertIn(question["title"][0], draft)
             linked = research.draft(question | {"issue": 113}, self.refs, self.plates, slots)
             self.assertIn(research.REPO + "/issues/113)", linked)
+            for lang in ("en", "zh"):
+                link = f"{research.WEB}research/?lang={lang}#{question['id']}"
+                self.assertIn(link, linked)
+                self.assertNotIn(link, draft)
             self.assertNotIn("pending review", linked)
         repeated = {k: v | {"issue": 113} for k, v in self.questions.items()}
         with self.assertRaisesRegex(ValueError, "discussion"):

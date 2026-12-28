@@ -69,11 +69,11 @@ python3 -m gujian inspect examples/assembly.mp4 --showcase -o renders/review
 
 原片模型里，上层坛面离地 **5.20 米**，柱础底在 **5.72 米**。殿前三级踏跺共高 52.2 厘米，比两处标高之差多 2 毫米。实物也有这么高吗？一张标出两个端点的测绘剖面，就能帮我们核对。
 
-[![祈年殿模型剖面，标出三层坛面、5.72 米的殿坪基准及放大的三级踏跺。](docs/images/research-zh.jpg)](research/issues/QN-001.md)
+[![祈年殿模型剖面，标出三层坛面、5.72 米的殿坪基准及放大的三级踏跺。](docs/images/research-zh.jpg)](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-001)
 
-欢迎查证[殿前的高差](research/issues/QN-001.md)、[圜丘通高的两种记载](research/issues/QN-002.md)或[一张 1945 年天花照片的拍摄地点](research/issues/QN-006.md)。原图不便公开，提供图号、页码或馆藏号也很有帮助。
+欢迎查证[殿前的高差](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-001)、[圜丘通高的两种记载](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-002)或[一张约摄于 1945 年的天花照片拍在哪里](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-006)。原图不便公开，提供图号、页码或馆藏号也很有帮助。
 
-**[查看全部六个课题，整理一条线索](research/README.zh-CN.md)** · [模型怎样使用史料](docs/EVIDENCE.md)
+**[进入开放考据，整理一条线索](https://kelaocai.github.io/tiantan/research/?lang=zh)** · [六个课题与讨论](research/README.zh-CN.md) · [模型怎样使用史料](docs/EVIDENCE.md)
 
 ---
 

@@ -10,9 +10,9 @@
   "claims": [
     {
       "status": "supported",
-      "refs": ["M01", "M02", "E125"],
+      "refs": ["M01", "M02", "E125", "A01"],
       "heading": ["立面与实拍 · 比例可对照", "Elevation and photograph · compare proportions"],
-      "text": ["M01 是转载的立面图，M02 可作南向参照。可对照檐端收分，但不能从模糊标注读数。A01 裁自 E125，不能把两图算作两次观测。", "M01 reproduces an elevation. M02 gives a southern view. Compare taper, but leave blurred dimensions unread. A01 is a crop of E125, so they count as one observation."]
+      "text": ["图册将同一篇转载中的 M01、M02 标为正立面和南立面。两者供比对檐端比例，精确读数需回查原图版。A01 裁自 E125，两者只算一次观测。", "The atlas identifies M01 and M02 in the same web reproduction as front and south elevations. They help compare proportions. Dimensions need legible originals. A01 is a crop of E125 and counts as the same observation."]
     },
     {
       "status": "inferred",
@@ -45,6 +45,10 @@
     {
       "date": "2026-12-28",
       "note": ["分开记录原片半径和光影研究版的拟合值。", "Separated the film radii from the profiles fitted for the lighting study."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["标出两幅转载立面的共同来源，补上裁图编号。", "Identified the shared source of the elevations and cited the crop."]
     }
   ],
   "issue": null

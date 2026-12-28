@@ -69,11 +69,11 @@ Open **`renders/review/index.html`**. Select a frame, step through its neighbour
 
 In the film model, the upper terrace sits **5.20 m** above ground. The column bases start at **5.72 m**. Three steps rise 52.2 cm, ending 2 mm above that datum. Does a measured section of the actual hall show the same rise?
 
-[![Section of the model with the three terraces, the 5.72 m floor datum and an enlarged view of the steps.](docs/images/research-en.jpg)](research/issues/QN-001.md)
+[![Section of the model with the three terraces, the 5.72 m floor datum and an enlarged view of the steps.](docs/images/research-en.jpg)](https://kelaocai.github.io/tiantan/research/?lang=en#QN-001)
 
-Help check [the height of the steps](research/issues/QN-001.md), [two conflicting totals for the Circular Mound](research/issues/QN-002.md) or [a ceiling photographed in 1945](research/issues/QN-006.md). A drawing number, page or archive reference can help even if you cannot share the image.
+Help check [the height of the steps](https://kelaocai.github.io/tiantan/research/?lang=en#QN-001), [two conflicting totals for the Circular Mound](https://kelaocai.github.io/tiantan/research/?lang=en#QN-002) or [a ceiling tentatively dated to 1945](https://kelaocai.github.io/tiantan/research/?lang=en#QN-006). A drawing number, page or archive reference can help even if you cannot share the image.
 
-**[Browse all six questions and prepare a contribution](research/README.md)** · [How the model uses historical evidence](docs/EVIDENCE.en.md)
+**[Explore the evidence and contribute](https://kelaocai.github.io/tiantan/research/?lang=en)** · [All six discussions](research/README.md) · [How the model uses historical evidence](docs/EVIDENCE.en.md)
 
 <a id="直接下载三维模型"></a>
 

@@ -110,9 +110,8 @@
     const circles=radii.map((r,i)=>{
       const size=r*scale;
       return `<circle cx="380" cy="134" r="${size}" stroke="${i===active?red:ink}" stroke-width="${i===active?2:1}" fill="#eef0e7"/>`+
-        series(4,j=>`<g transform="rotate(${j*90} 380 134)">${box(371,cy-size-7,18,10,'#edeee6')}${
-          series(4,k=>path(`M371 ${cy-size-5+2*k}h18`,'none',ink,.53))}</g>`)+
-        series(36,k=>dot(cx+size*Math.cos(k*Math.PI/18),cy+size*Math.sin(k*Math.PI/18),1.3,i===active?red:ink));
+        series(4,j=>`<g transform="rotate(${j*90} 380 134)">${box(cx-9,cy-size-12,18,13.5,'#edeee6')}${
+          series(8,k=>path(`M371 ${cy-size-12+1.5*(k+1)}h18`,'none',ink,.53))}</g>`);
     }).join('');
     return circles+dot(cx,cy,3,ink)+path('M380 22v224M267 134h226','none','#7c8f91',.7);
   }
@@ -188,9 +187,9 @@
       svg.innerHTML=art;
       svg.setAttribute('aria-label',title+' · '+name+' '+text);
       desc.textContent=name+' '+text+'  ·  '+(mound?
-        say('上层取分层合计。引文另记通高 5.71 米，未将差额加到任何一层。','The upper level is the sum. The quoted 5.71 m has not been applied to any tier.') :
+        say('模型按三层合计取高。引文另记 5.71 米。平面与剖面比例不同，栏板和台阶仅示意。','The model sums the tiers. The quotation gives 5.71 m. Plan and section use different scales. Stair and railing details are schematic.') :
         roof?say('从殿心量至瓦当，不等于从柱心起算的出檐。','Measured from the building axis. Overhang starts at the supporting column.') :
-        say('柱础以 5.72 米定位。三级踏跺顶为 5.722 米，局部示意已放大。','Column bases start at 5.72 m. The three risers reach 5.722 m. Step detail enlarged.'));
+        say('模型柱础底在 5.72 米，最上一级踏面在 5.722 米。构造仅作示意，踏跺局部已放大。','Model column bases start at 5.72 m. The top tread reaches 5.722 m. Construction is schematic. Step detail enlarged.'));
     }
     rows.forEach(([name,value],index)=>{
       const b=document.createElement('button');

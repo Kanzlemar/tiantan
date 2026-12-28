@@ -4,22 +4,22 @@
 
 **Can a measured section settle a 52 cm question?** One drawing with a survey date and a common zero could tell us how high the hall floor sits above the terrace. You can help by finding a page, identifying a photograph or checking a calculation. You do not need to run Blender.
 
-[![Terrace and floor levels in the film model, with an enlarged detail of three steps](../docs/images/research-en.jpg)](issues/QN-001.md)
+[![Terrace and floor levels in the film model, with an enlarged detail of three steps](../docs/images/research-en.jpg)](https://kelaocai.github.io/tiantan/research/?lang=en#QN-001)
 
 ## Choose a question
 
-| Draft | Question | A useful contribution |
+| Record | Question | A useful contribution |
 | --- | --- | --- |
 | [QN-001](issues/QN-001.md) | Where do the extra 52 cm come from? | A measured section through the terrace, entrance steps and column bases. |
-| [QN-002](issues/QN-002.md) | Is the Circular Mound 5.17 or 5.71 m high? | The gazetteer edition and page, or a survey with defined endpoints. |
+| [QN-002](issues/QN-002.md) | Is the Circular Mound 5.17 or 5.71 m high? | Check the 2006 gazetteer, pp. 30–31, or a survey with defined endpoints. |
 | [QN-003](issues/QN-003.md) | How far do the three roofs reach? | Eave sections with the column axes, rafter elevations and tile ends. |
-| [QN-004](issues/QN-004.md) | Which bracket dimensions can we verify? | A museum reference for a labelled timber model, including its tier and scale. |
+| [QN-004](issues/QN-004.md) | Which bracket dimensions can we verify? | A label, eave tier and scale for Palace Museum model 资古建 00000745. |
 | [QN-005](issues/QN-005.md) | How does rain pass through a stone dragon? | A repair section or views of both ends of the same spout. |
-| [QN-006](issues/QN-006.md) | Which ceiling was photographed in 1945? | A caption from the negative series or a second view with identifiable framing. |
+| [QN-006](issues/QN-006.md) | Which ceiling appears in this photograph dated to around 1945? | A caption from the negative series or a second view with identifiable framing. |
 
 ## Open the reader
 
-Download this branch and open **`docs/atlas/research/index.html`** in a browser. GitHub's file view shows source code. No server or account is needed to read the local pages. The catalogue, diagrams and permitted previews travel together. Following an external source requires a connection.
+[Open the interactive reader](https://kelaocai.github.io/tiantan/research/?lang=en) or download the repository and open **`docs/atlas/research/index.html`** in a browser. GitHub's file view shows source code. No server or account is needed to read the local pages. The catalogue, diagrams and permitted previews travel together. Following an external source requires a connection.
 
 - Select a level or radius, or switch to photographs. The diagrams show model parameters. Cutaway details are schematic. A radius taken from the building axis differs from an overhang measured from a column.
 - Search by part, shot, archive or plate ID. A filter includes a question when it matches one of its individual claims. A separate note identifies the matching label.
@@ -31,7 +31,7 @@ Download this branch and open **`docs/atlas/research/index.html`** in a browser.
 1. Select **Contribute evidence**. Identify an edition, page, drawing, archive number or stable original URL. Say when and where it applies. For dimensions, name the unit, scale, zero and endpoints. For photographs, note the viewpoint and any lens correction you know about.
 2. State which claim changes and what the material cannot establish. A crop and its parent image count as one observation. Cite restricted items without uploading them. Omit private contact details.
 3. Preview the Markdown and copy or save it. Entries stay in memory for this tab, separated by question. Reloading the page discards them. **The reader never posts or creates an issue.** A blank credit omits your name from the research history. A public GitHub contribution still shows your account.
-4. The six [discussion drafts](issues/) are under review. Save a note for the matching discussion, or include the citation in a [documentation PR](../CONTRIBUTING.en.md). Once a thread is linked, add evidence there so the history stays together.
+4. Click **Open issue** and paste the draft into the matching GitHub discussion. Check it before posting. You can also include a reference in a [documentation PR](../CONTRIBUTING.en.md).
 
 ## Read the labels
 

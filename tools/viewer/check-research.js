@@ -32,7 +32,12 @@ async page => {
         check(await tab.locator('.claim').count() === q.claims.length, 'Missing claims');
         check(await tab.locator('.claim .cite').count() === q.claims.flatMap(c => c.refs).length, 'Missing sources');
         check(await el('discussion').isVisible() === !!q.issue, 'Discussion state');
-        if (!q.issue) check(!await el('discussion').getAttribute('href'), 'Stale discussion');
+        const url = q.issue ? 'https://github.com/kelaocai/tiantan/issues/'+q.issue : null;
+        check(await el('discussion').getAttribute('href') === url, 'Discussion URL');
+        await click('contribute');
+        check(await el('open-thread').isVisible() === !!q.issue, 'Contribution state');
+        check(await el('open-thread').getAttribute('href') === url, 'Draft discussion URL');
+        await click('close');
         if (q.dimensions) {
           for (const b of await tab.locator('.levels button').all()) {
             await b.click();
@@ -76,6 +81,9 @@ async page => {
     check(!await el('draft').isVisible(), 'Escape did not close the dialog');
     await click('share');
     const share = await el('preview').inputValue();
+    check(!await el('open-thread').getAttribute('href'), 'Posting link in share mode');
+    if (list[0].issue) check(share.includes('https://kelaocai.github.io/tiantan/research/?lang=zh#QN-001'),
+      'Missing canonical share URL');
     check(!/plate 12|Test reader|file:|127\.0\.0\.1|localhost|<b>/.test(share) && share.includes('QN-001'),
       'Private details in shared text');
     await click('close');
