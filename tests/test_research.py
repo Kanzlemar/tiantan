@@ -96,6 +96,20 @@ class ResearchTests(unittest.TestCase):
         self.assertEqual(self.plates["A01"]["image"]["origin"], "E125")
         self.assertEqual(self.refs["T07PAGE"]["url"], self.plates["T07"]["document"])
 
+    def test_catalogues_are_locators_and_ambiguous_heights_stay_out_of_the_sum(self):
+        for key, locator, token in [
+            ("QN-002", "GAZETTEER", "7200054925"),
+            ("QN-003", "SURVEYBOOK", "9787112245604"),
+        ]:
+            claims = self.questions[key]["claims"]
+            row = next(c for c in claims if locator in c["refs"])
+            self.assertTrue(all(token in lang for lang in row["text"]))
+        q = self.questions["QN-001"]
+        april = next(c for c in q["claims"] if "APRIL" in c["refs"])
+        self.assertEqual(april["status"], "conflict")
+        readings = research.read(research.RESEARCH / "readings.json")[q["id"]]
+        self.assertNotIn("APRIL", [r["source"] for r in readings if r["span"] == "ground.tip"])
+
     def test_mound_and_roof_numbers(self):
         mound = self.questions["QN-002"]["dimensions"]
         self.assertAlmostEqual(sum(mound["tiers"]), 5.17)

@@ -77,5 +77,25 @@
   "T07PAGE": {
     "label": ["故宫博物院 · 《藻井》原刊第 012 页，图 1、2", "Palace Museum · Caissons, p. 012, figs. 1–2"],
     "target": "https://img.dpm.org.cn/Uploads/File/pdf/d2/c4/6b/d2c46b6e421e114a0b175e557043d36c.pdf"
+  },
+  "APRIL": {
+    "label": ["公园管理中心 · 天坛的主体建筑，2019-04-16", "Park authority · Hall overview, 16 Apr 2019"],
+    "target": "https://gygl.beijing.gov.cn/whgy/whgy_wsgc/201912/t20191206_885633.html"
+  },
+  "GAZETTEER": {
+    "label": ["CiNii Books · 《天坛志》馆藏书目 BA78237930", "CiNii Books · gazetteer catalogue BA78237930"],
+    "target": "https://ci.nii.ac.jp/ncid/BA78237930?l=en"
+  },
+  "SURVEYBOOK": {
+    "label": ["CiNii Books · 《天坛》馆藏书目 BD12117000", "CiNii Books · survey volume BD12117000"],
+    "target": "https://ci.nii.ac.jp/ncid/BD12117000"
+  },
+  "CAO": {
+    "label": ["天津大学建筑学院 · 曹鹏，著作目录", "Tianjin University · Cao Peng’s publications"],
+    "target": "https://arch.tju.edu.cn/info/1293/5871.htm"
+  },
+  "EXCERPT": {
+    "label": ["《中国古建筑测绘大系》天坛分册 · 图二十一及节选", "Temple of Heaven volume · fig. 21 and excerpt"],
+    "target": "https://www.sohu.com/a/829527319_121124715"
   }
 }
