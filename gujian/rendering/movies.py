@@ -75,13 +75,44 @@ def _frames(root, stage, count, size, pipe):
             pipe.write(pixels)
 
 
+def _raw_color_args(first_png):
+    # Pillow's RGB pipe carries no color tags. Use the same PNG decoder as the
+    # full pass so that players apply the same transfer curve to both movies.
+    data = subprocess.check_output(
+        [
+            "ffprobe",
+            "-v",
+            "error",
+            "-f",
+            "png_pipe",
+            "-show_entries",
+            "stream=color_primaries,color_transfer",
+            "-of",
+            "json",
+            str(first_png.resolve()),
+        ]
+    )
+    streams = json.loads(data).get("streams")
+    if not streams:
+        raise ValueError("Could not read the preview source PNG")
+    args = []
+    for key, flag in (("color_primaries", "-color_primaries"), ("color_transfer", "-color_trc")):
+        value = streams[0].get(key)
+        if value and value != "unknown":
+            args.extend([flag, value])
+    return args
+
+
 def preview(root, stage, shot, samples):
     directory = folder(root / "previews")
     path = safe(directory / (stage.name + ".mp4"))
     receipt = safe(path.with_suffix(".json"))
-    key = digest(encode([samples[n].stats["sha256"] for n in stage.grid]))
     count = shot.frames if stage.name == "beats" else len(stage.grid)
     full = stage.name == str(shot.fps)
+    color = [] if full else _raw_color_args(root / "frames" / "0001.png")
+    hashes = [samples[n].stats["sha256"] for n in stage.grid]
+    # Only invalidate previews that previously dropped source metadata.
+    key = digest(encode({"frames": hashes, "color": color} if color else hashes))
     scale = 1 if full else min(1.0, 960 / shot.width, 960 / shot.height)
     w, h = (max(2, int(x * scale / 2) * 2) for x in (shot.width, shot.height))
     expected = dict(
@@ -107,7 +138,8 @@ def preview(root, stage, shot, samples):
             sequence = str((root / "frames").resolve()).replace("%", "%%")
             cmd.extend(["-start_number", "1", "-i", str(Path(sequence) / "%04d.png")])
         else:
-            cmd.extend(["-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{w}x{h}", "-i", "pipe:0"])
+            cmd.extend(["-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{w}x{h}"])
+            cmd.extend([*color, "-i", "pipe:0"])
         cmd.extend(
             [
                 "-frames:v",
