@@ -8,9 +8,9 @@ Start with one source, one frame or one word. Record the original shot number, I
 
 ## Contribute a source
 
-Look for an existing question in [Open research](research/README.md). Keep its `QN-` ID and choose **Contribute evidence** in the local reader. Give the original source, page or drawing number, date, location and the specific claim it supports or challenges. For measurements, include the units and both endpoints. Save the Markdown locally. The reader sends nothing.
+Look for an existing question in [Open research](research/README.md). Keep its `QN-` ID and choose **Contribute evidence** in the [reader](https://kelaocai.github.io/tiantan/research/?lang=en). Give the original source, page or drawing number, date, location and the specific claim it supports or challenges. For measurements, include the units and both endpoints. Save the Markdown locally. The reader sends nothing.
 
-Use the linked discussion once it opens. While a topic is under review, keep your draft or include the reference in a documentation PR. For restricted images, provide a citation only. Specify a public credit if desired. Evidence and geometry changes are reviewed separately.
+Copy the draft, choose **Open issue**, and paste it into the linked discussion. Your GitHub account will be visible when you post. While a topic is under review, keep your draft or include the reference in a documentation PR. For restricted images, provide a citation only. Specify a public credit if desired. Evidence and geometry changes are reviewed separately.
 
 ## Add a toolkit component
 

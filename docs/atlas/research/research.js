@@ -141,8 +141,11 @@
       img.alt = text(r.title);
       a.append(img,node('b',k+' ↗'));
       const cap = node('figcaption');
-      cap.append(node('strong',text(r.title)),link(r.source,im.author+' ↗'),' · ',
-        link(im.licenseUrl,im.license),' · WebP');
+      const sourceLink = link(r.source,im.author+' ↗');
+      sourceLink.title = im.work;
+      cap.append(node('strong',text(r.title)),sourceLink,' · ',
+        link(im.licenseUrl,im.license),' · ',say('转为 WebP','Converted to WebP'));
+      if (im.origin !== k) cap.append(' · '+say('裁自 ','Crop of ')+im.origin);
       figure.append(a,cap);
       pair.append(figure);
     }
@@ -151,7 +154,7 @@
     caption.replaceChildren();
     if (q.id === 'QN-006') {
       caption.append(say('上图为现代参照。','Modern comparisons above. '),
-        link(photos.get('C33').source, say('到档案馆查阅 1945 年原照 ↗','See the 1945 photograph at the archive ↗')), ' · ');
+        link(photos.get('C33').source, say('到档案馆查看 JS04-069 ↗','See JS04-069 at the archive ↗')), ' · ');
     }
     caption.append(link(atlasURL(q.plates.slice(0,2).join('+')),
       say('在图册中并排放大 →','Compare and zoom in the atlas →')));
@@ -237,8 +240,8 @@
     const parts = ['# '+q.id+' · '+text(q.title), text(q.period)+' · '+text(status[q.status])];
     if (sharing) {
       parts.push(text(q.summary),...q.needs.map(a=>'- '+text(a)));
-      // Do not share a file path or advertise an unreviewed Pages URL.
-      if (location.hostname === 'kelaocai.github.io' && location.pathname.startsWith('/tiantan/research/'))
+      // Only reviewed topics use the canonical online reader, even from the offline atlas.
+      if (q.issue)
         parts.push('https://kelaocai.github.io/tiantan/research/'+hashURL(q.id));
       else parts.push(repo);
     } else {
@@ -265,8 +268,16 @@
     $('fields').hidden=sharing;
     $('draft-title').textContent=current.id+' · '+(sharing ? say('分享课题','Share question') : say('提交考据草稿','Evidence draft'));
     $('notice').textContent=sharing ? say('复制下面的征集内容，邀请其他人一起查证。','Copy this request and invite others to investigate.') :
-      (current.issue ? say('请保存草稿，再到课题的讨论页提交。','Save your draft and post it to the linked discussion.') :
+      (current.issue ? say('复制草稿，在 GitHub 议题中粘贴并自行发布。发帖账号公开。打开议题不会传送草稿。','Copy the draft, then paste it into the GitHub discussion to post. Your GitHub account will be visible. Opening the link sends no draft text.') :
         say('讨论尚未开放。内容只在本页预览，请在关闭标签页前复制或保存。','Discussion is pending review. This preview stays in this tab. Copy or save it before closing.'));
+    const thread = $('open-thread');
+    thread.hidden = sharing || !current.issue;
+    thread.removeAttribute('href');
+    thread.textContent = '';
+    if (!thread.hidden) {
+      thread.href = repo+'/issues/'+current.issue;
+      thread.textContent = say('打开议题','Open issue')+' #'+current.issue+' ↗';
+    }
     $('preview-label').textContent = say('内容预览','Preview');
     $('copy').textContent=sharing ? say('复制课题','Copy question') : say('复制草稿','Copy draft');
     for (const k of fields) $(k).value=drafts.get(current.id)?.[k] || '';

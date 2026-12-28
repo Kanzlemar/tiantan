@@ -3,26 +3,26 @@
   "id": "QN-004",
   "short": ["斗栱的尺寸", "Bracket dimensions"],
   "title": ["一攒斗栱里，哪些尺寸有实据？", "Which bracket dimensions can we verify?"],
-  "period": ["祈年殿 · 清末大木木样与现存外檐", "Hall of Prayer · Qing timber model and surviving eaves"],
+  "period": ["祈年殿 · 故宫藏大木木样与现存外檐", "Hall of Prayer · timber model at the Palace Museum and surviving eaves"],
   "status": "inferred",
   "summary": ["一攒斗栱拆成七件，可以看清搭接的顺序。要把每件木料的宽、厚和出跳量落到尺寸表里，还需要另一类证据。", "Seven pieces show how this example fits together. To assign a width, thickness and projection to each piece, we need measurements tied to its position."],
   "model": ["工具包沿用原片特写的七件构件和安装点。以第二跳翘昂为例，三维页能定位到同一个构件。拆分、截面与间隙供装配演示，未逐件实测。", "The kit reuses seven pieces and their joints from a film close-up. Select the second projecting arm to find the same part in the Hall. The divisions, profiles and clearances illustrate assembly. They have not been surveyed piece by piece."],
   "claims": [
     {
-      "status": "supported",
-      "refs": ["WOOD", "E171", "F120"],
+      "status": "verified",
+      "refs": ["WOOD"],
       "heading": ["木样与黄签 · 先定位层次", "Wooden model and labels · locate the tier"],
-      "text": ["朴世禺的论文介绍了故宫藏可拆木样和标有名称、尺寸的黄签。图 4、5、6 分别示上、中、下檐局部。论文未提供可直接套用的完整逐件尺寸表。", "Piao Shiyu describes a detachable timber model at the Palace Museum and labels recording names and dimensions. Figures 4–6 show upper, middle and lower eaves. The article does not supply a complete schedule for these pieces."]
+      "text": ["朴世禺在第 116 页列出故宫藏“天坛祈年殿模型”（文物号按论文作“资古建 00000745”），记有标注构件名称、尺寸的黄签。第 117 页图 4、5、6 依次展示上、中、下层檐斗栱与额枋局部。论文未逐件列出黄签尺寸。", "On p. 116 Piao Shiyu identifies the Palace Museum model as 资古建 00000745 and describes yellow labels bearing part names and dimensions. Figures 4–6 on p. 117 show brackets and architraves at the upper, middle and lower eaves respectively. The paper gives no complete transcription of the labels."]
     },
     {
       "status": "inferred",
-      "refs": ["DOC", "KIT"],
+      "refs": ["DOC", "KIT", "E171", "F120"],
       "heading": ["斗口与七件示例 · 适用范围", "Bracket module and seven-piece example"],
-      "text": ["《工程做法》卷二十八有助于理解斗口制度。将通则落实到本殿某层的柱头科或平身科，还要核对木样比例、部位和实物。", "Volume 28 of the Qing manual helps interpret the bracket module. Applying it to a particular column-head or intermediate set requires the model scale, tier and a check against the building."]
+      "text": ["《工程做法》卷二十八以平身科正面安装翘昂处的斗口宽度为计算基准。照片能帮助定位，具体到本殿某层柱头科或平身科，还须核对木样比例、构件位置和实物尺寸。", "Volume 28 bases component sizing on the width of the opening for the projecting arm in an intermediate bracket set. The photographs help locate the sets. Applying the rule requires a known model scale, tier, position and measurements of the building."]
     }
   ],
   "needs": [
-    ["注明层次和位置的黄签释读、馆藏号、图版号或获准公开的档案链接。", "A reading of a label with tier and position, collection identifier, plate or authorised archive link."],
+    ["请按“资古建 00000745”查找对应黄签，注明层次、位置、图版号和可公开的馆藏记录。", "Look for a label associated with 资古建 00000745. Identify its tier, position, plate number and any public catalogue record."],
     ["说明测的是木样还是实物，列出原单位、比例、换算方法和修缮年代。", "State whether the object measured was the model or building, with original units, scale, conversion and repair date."]
   ],
   "plates": ["E171", "F120", "E169"],
@@ -30,15 +30,17 @@
   "shots": ["dou", "slot", "join"],
   "studio": {
     "part": "p-730536fc51ee5e-02",
-    "groups": [
-      "brackets"
-    ],
+    "groups": ["brackets"],
     "kinds": []
   },
   "history": [
     {
       "date": "2026-12-28",
       "note": ["将木样图版、斗口通则和示例构件分开标记，等待有部位信息的尺寸表。", "Distinguished model plates, general rules and example pieces. Awaiting a schedule with locations."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["补录论文所列文物号、页码和分层图号。", "Added the object identifier, pages and figures as reported in the paper."]
     }
   ],
   "issue": null

@@ -6,11 +6,11 @@
     "label": ["公园管理中心 · 祈年殿（2019 年 9 月）", "Park authority · Hall of Prayer (Sep 2019)"]
   },
   "TRAVEL": {
-    "label": ["北京旅游网 · 建筑独特，古迹众多", "Visit Beijing · Temple of Heaven Park"],
+    "label": ["北京旅游网 · 天坛公园，2022-05-27", "Visit Beijing · Temple of Heaven Park, 27 May 2022"],
     "target": "https://www.visitbeijing.com.cn/article/48BMl7OxIpo"
   },
   "PARK": {
-    "label": ["天坛公园 · 祈年殿", "Temple of Heaven Park · Hall of Prayer"],
+    "label": ["天坛公园 · 祈年殿，坛殿通高", "Temple of Heaven Park · combined height"],
     "target": "https://tiantanpark.cn/scenic_spot_list_g7yU_96/detail/1169.html?_isa=1"
   },
   "STEPS": {
@@ -44,7 +44,7 @@
     "target": "tools/daylight/hall/design.py#L1-L14"
   },
   "WOOD": {
-    "label": ["朴世禺 · 存世清代样式房大木木样述略，§1.1", "Piao Shiyu · Qing timber models, §1.1"],
+    "label": ["朴世禺 · 存世清代样式房大木木样述略，2024 年第 3 期，第 116–117 页", "Piao Shiyu · Qing timber models, 2024, no. 3, pp. 116–117"],
     "target": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.03011.pdf"
   },
   "DOC": {
@@ -56,6 +56,26 @@
   },
   "WATER": {
     "label": ["原片 · 出水口造型", "Film · spout geometry"],
-    "target": "src/stone.py#L60-L85"
+    "target": "src/stone.py#L60-L93"
+  },
+  "TREAD": {
+    "label": ["模型 · 三层祈谷坛的半径和层高", "Model · altar radii and tier heights"],
+    "target": "src/stone.py#L5-L5"
+  },
+  "POST": {
+    "label": ["原片 · 柱础底面", "Film · underside of the column base"],
+    "target": "src/tiantan.py#L16-L21"
+  },
+  "FINIAL": {
+    "label": ["原片 · 宝顶轮廓", "Film · finial profile"],
+    "target": "src/tiantan.py#L455-L461"
+  },
+  "OUTLET": {
+    "label": ["原片 · 按坛与层次设置出口", "Film · outlets by altar and tier"],
+    "target": "src/stone.py#L168-L181"
+  },
+  "T07PAGE": {
+    "label": ["故宫博物院 · 《藻井》原刊第 012 页，图 1、2", "Palace Museum · Caissons, p. 012, figs. 1–2"],
+    "target": "https://img.dpm.org.cn/Uploads/File/pdf/d2/c4/6b/d2c46b6e421e114a0b175e557043d36c.pdf"
   }
 }

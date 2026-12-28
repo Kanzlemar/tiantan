@@ -12,11 +12,11 @@
       "status": "supported",
       "refs": ["A", "F127", "F126"],
       "heading": ["上层螭首 · 可见的外形", "Upper-tier dragon · visible details"],
-      "text": ["公园资料区分上层螭首、中层凤首与下层朵云。两张近照能对读卷鼻、开口和角根。它们出自同组拍摄，不能独立证明内部构造。", "The park distinguishes upper dragons, middle phoenixes and lower clouds. These related close-ups show the nose, opening and roots of the horns. They offer no independent view inside."]
+      "text": ["公园资料将三层出水装饰自上而下记作螭首、凤首、云朵。F127 与 F126 是同一摄影者的近照，能对读卷鼻、开口与角根。照片未显示内部水道。", "The park identifies dragon heads, phoenix heads and clouds on the upper, middle and lower outlets respectively. Close-ups F127 and F126 by the same photographer show the nose, opening and horn bases. The internal channel is hidden."]
     },
     {
       "status": "open",
-      "refs": ["WATER", "F125"],
+      "refs": ["WATER", "OUTLET", "F125"],
       "heading": ["石内通道 · 走向未知", "Internal passage · route unknown"],
       "text": ["出水口的外形和石栏的位置可作定位。正面的黑色孔洞不能给出孔道长度或与坛面接合的做法。", "The outlet and balustrade help locate the feature. A dark opening seen from the front cannot tell us its depth or how it meets the paving."]
     }
@@ -27,13 +27,15 @@
   ],
   "plates": ["F127", "F126", "F125", "F124"],
   "motifs": ["S.07", "S.08"],
-  "shots": [
-    "slab"
-  ],
+  "shots": ["slab"],
   "history": [
     {
       "date": "2026-12-28",
       "note": ["把可见的螭首与未见的水道分开记录。", "Separated the visible spout from the concealed passage."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["按公园原文区分望柱纹饰与出水装饰。", "Distinguished outlet carvings from post decoration following the park entry."]
     }
   ],
   "issue": null

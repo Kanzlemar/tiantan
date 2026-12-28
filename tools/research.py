@@ -238,6 +238,7 @@ def draft(q, refs, atlas, slots):
     lines = [f"# {q['id']} · {q['title'][1]} · {q['title'][0]}"]
     if q["issue"]:
         lines.append(f"[Discussion / 讨论]({REPO}/issues/{q['issue']})")
+        lines.append(reader_links(q["id"]))
     else:
         lines.append("**Draft · Discussion pending review / 议题草稿 · 审核后再公开讨论**")
     for lang in (1, 0):
@@ -274,12 +275,17 @@ def draft(q, refs, atlas, slots):
             "\n".join("- " + x[lang] for x in q["needs"]),
             (
                 "Include an original source, page or drawing number, date, location and what it changes. "
-                "For dimensions, give units and both endpoints. Credit is opt-in. Link to restricted material."
+                "For dimensions, give units and both endpoints. Credit is opt-in. Your GitHub account is visible. "
+                "Cite restricted material without uploading it."
                 if lang
-                else "请附原始出处、页码或图号、年代、部位及它能改变的判断。尺寸请附单位和量取起止点。署名自愿，受限资料只给链接。"
+                else "请附原始出处、页码或图号、年代、部位及它能改变的判断。尺寸请附单位和量取起止点。署名自愿，发帖账号公开。受限资料请只给出处。"
             ),
         ]
     return "\n\n".join(lines) + "\n"
+
+
+def reader_links(key):
+    return f"[Read in English]({WEB}research/?lang=en#{key}) · [中文读图]({WEB}research/?lang=zh#{key})"
 
 
 def emit(path, text, check_only):
