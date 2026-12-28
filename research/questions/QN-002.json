@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema.json",
+  "id": "QN-002",
+  "short": ["圜丘的两组数字", "Circular Mound height"],
+  "title": ["圜丘通高是 5.17 米还是 5.71 米？", "Is the Circular Mound 5.17 or 5.71 m high?"],
+  "status": "conflict",
+  "period": ["圜丘 · 乾隆改扩建后", "Circular Mound · after the Qianlong expansion"],
+  "summary": ["同一段引文给了一个总数和三个分量。把三个分量加起来，结果与总数相差 54 厘米。", "One passage gives a total and three individual heights. Adding the three leaves a discrepancy of 54 cm."],
+  "model": ["模型保留每层原数，自下而上取 1.67、1.63、1.87 米，合计 5.17 米。暂不把差值摊给某一层。这里是南面的圜丘，与北面的祈年殿分开计算。", "The model retains the three published heights, bottom to top, for a total of 5.17 m. No tier absorbs the difference. This is the southern Circular Mound, separate from the Hall of Prayer to the north."],
+  "claims": [
+    {
+      "status": "conflict",
+      "refs": [
+        "M"
+      ],
+      "heading": ["5.71 米 · 引文通高", "5.71 m · quoted total"],
+      "text": ["李忠义《北京天坛圜丘坛建筑尺度研究》第一节注 ⑦ 前引《天坛志》写通高 5.71 米。同段列出的三个层高合计不同。需要查原书，尚不能断定是哪一环节有误。", "In section 1, immediately before note 7, Li Zhongyi quotes the Tiantan gazetteer giving a total of 5.71 m. The tiers in the same passage add up differently. The original edition needs checking before attributing an error."]
+    },
+    {
+      "status": "verified",
+      "refs": ["Y", "M", "MOUND"],
+      "heading": ["5.17 米 · 分层复算", "5.17 m · sum of the tiers"],
+      "text": ["1.67 + 1.63 + 1.87 = 5.17 米。北京市公园管理中心《圜丘》也列通高 5.17 米。计算可复核，两个出处是否来自独立测量仍待查。", "1.67 + 1.63 + 1.87 = 5.17 m. The park authority also lists 5.17 m. The arithmetic is reproducible. The two accounts may share a survey."]
+    }
+  ],
+  "needs": [
+    ["《北京志·世界文化遗产卷·天坛志》对应段落的版本、页码及勘误记录。", "The edition, page and any errata for the passage in the Temple of Heaven volume of the Beijing gazetteer."],
+    ["明确起止标高的圜丘测绘记录，注明是否计入铺面、垫层或其他构件。", "A measured section with both endpoints and a note on paving, bedding and any other included elements."]
+  ],
+  "plates": [],
+  "motifs": ["X.04"],
+  "shots": ["scale", "profile", "steps"],
+  "dimensions": {
+    "unit": "m",
+    "tiers": [
+      1.67,
+      1.63,
+      1.87
+    ],
+    "reported": 5.71
+  },
+  "history": [
+    {
+      "date": "2026-12-28",
+      "note": ["并列转引的总高和分层复算值，保留原片选择。", "Recorded both the quoted total and the sum. The film keeps its original dimensions."]
+    }
+  ],
+  "issue": null
+}

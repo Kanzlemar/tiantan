@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f8f4">
+  <meta name="description" content="Compare the sources behind the Temple of Heaven model. 核对天坛复原中的尺寸、构件和档案，提供新的证据。">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Open research · Temple of Heaven</title>
+  <link rel="icon" href="../mark.svg">
+  <link rel="stylesheet" href="research.css">
+</head>
+<body>
+  <header>
+    <div class="wrap mast">
+      <a id="home" class="brand" href="../index.html"><img src="../mark.svg" width="35" height="35" alt=""><span data-zh="天坛营造记" data-en="Temple of Heaven"></span></a>
+      <nav>
+        <a id="atlas" href="../index.html" data-zh="图像考据" data-en="Visual atlas"></a>
+        <a id="patterns" href="../motifs/index.html" data-zh="纹样考据" data-en="Motifs"></a>
+        <button id="lang" type="button">简体中文</button>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap layout">
+    <aside>
+      <div class="directory">
+        <div class="index-head">
+          <h1 data-zh="开放考据" data-en="Open research"></h1>
+          <button id="menu" aria-controls="filters" aria-expanded="false"></button>
+        </div>
+        <div id="filters">
+          <div class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+            <input id="search" type="search" autocomplete="off" spellcheck="false">
+          </div>
+          <div class="filter">
+            <select id="state"></select>
+            <span id="total" role="status"></span>
+          </div>
+          <div id="questions"></div>
+          <button id="reset" hidden></button>
+          <details id="legend">
+            <summary data-zh="怎样理解证据标记？" data-en="How to read the labels"></summary>
+            <dl></dl>
+          </details>
+        </div>
+      </div>
+    </aside>
+    <article id="question" tabindex="-1">
+      <div id="identity"></div>
+      <h2 id="heading" tabindex="-1"></h2>
+      <p class="summary" id="summary"></p>
+      <div class="actions">
+        <button id="contribute" class="primary" data-zh="我有新证据" data-en="Contribute evidence"></button>
+        <button id="share" class="secondary" data-zh="分享课题" data-en="Share question"></button>
+        <a id="part" target="_blank" rel="noopener" hidden></a>
+      </div>
+      <section id="illustration">
+        <div class="figure-bar">
+          <span id="figure-id"></span>
+          <div id="modes"></div>
+        </div>
+        <div id="visual"></div>
+        <div id="caption"></div>
+      </section>
+      <div class="notes">
+        <section>
+          <h3 data-zh="证据对读" data-en="Reading the evidence"></h3>
+          <div id="claims"></div>
+        </section>
+        <div class="choice">
+          <section>
+            <h3 data-zh="模型如何取舍" data-en="How the model handles it"></h3>
+            <p id="model"></p>
+          </section>
+          <section>
+            <h3 data-zh="还缺哪些证据？" data-en="What would help?"></h3>
+            <ul id="needs"></ul>
+            <button id="prepare" class="primary" data-zh="整理我的线索" data-en="Prepare a note"></button>
+            <a id="discussion" hidden target="_blank" rel="noreferrer"></a>
+          </section>
+        </div>
+      </div>
+      <section class="links">
+        <h3 data-zh="关联资料" data-en="Further reading"></h3>
+        <div id="related"></div>
+      </section>
+      <section class="history">
+        <h3 data-zh="修订与贡献" data-en="Revisions and credits"></h3>
+        <div id="history"></div>
+        <p data-zh="新线索经人工核对后再更新结论。署名由提供者选择。模型修订另做画面对照，保留旧版本。" data-en="New evidence is reviewed before conclusions change. Credit is opt-in. Model revisions require a visual comparison and preserve the previous version."></p>
+      </section>
+      <a id="next"></a>
+    </article>
+  </main>
+  <footer class="wrap">
+    <span data-zh="示意图只说明模型取值，不能替代建筑测绘。" data-en="The diagrams explain the model. Survey dimensions require field records."></span>
+    <a id="credits" href="../README.en.md" data-zh="图版署名及许可" data-en="Plate credits and licences"></a>
+    <a href="https://github.com/kelaocai/tiantan" rel="noreferrer">GitHub ↗</a>
+  </footer>
+  <dialog id="draft" aria-labelledby="draft-title">
+    <div class="dialog-head">
+      <h2 id="draft-title"></h2>
+      <button id="close" type="button">×</button>
+    </div>
+    <div class="dialog-body">
+      <p id="notice"></p>
+      <div id="fields">
+        <label><span data-zh="原始出处 · 版本、页码、图号或网址" data-en="Original source · edition, page, drawing number or URL"></span><textarea id="origin" rows="2" maxlength="1200"></textarea></label>
+        <label><span data-zh="年代、位置和尺度 · 从哪里量到哪里？" data-en="Date, location and scale · measured from where to where?"></span><textarea id="scope" rows="2" maxlength="1200"></textarea></label>
+        <label><span data-zh="它支持或质疑哪一点？还有什么限制？" data-en="What does it support or challenge? What remains uncertain?"></span><textarea id="finding" rows="3" maxlength="2400"></textarea></label>
+        <label><span data-zh="希望公开的署名（选填，留空不署名）" data-en="Public credit (optional, leave blank for none)"></span><input id="credit" maxlength="100" autocomplete="off"></label>
+        <p data-zh="请勿填写私人联系方式或上传未获授权的图版。提交受限资料时只提供出处和定位线索。" data-en="Omit private contact details. For restricted images, provide references and location details only."></p>
+      </div>
+      <label><span id="preview-label"></span><textarea id="preview" rows="8" readonly></textarea></label>
+      <p id="feedback" role="status"></p>
+    </div>
+    <div class="dialog-buttons">
+      <button id="copy" class="primary"></button>
+      <button id="save" class="secondary" data-zh="保存 Markdown" data-en="Save Markdown"></button>
+    </div>
+  </dialog>
+  <noscript><p>Enable JavaScript or read the <a href="../README.en.md">atlas</a>. 请启用 JavaScript，或<a href="../README.md">阅读图册</a>。</p></noscript>
+  <script src="../records.js"></script>
+  <script src="records.js"></script>
+  <script src="section.js"></script>
+  <script src="research.js"></script>
+</body>
+</html>

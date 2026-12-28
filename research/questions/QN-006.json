@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema.json",
+  "id": "QN-006",
+  "short": ["1945 年的旧影", "A photograph from 1945"],
+  "title": ["1945 年这张天花照片拍在哪里？", "Which ceiling was photographed in 1945?"],
+  "status": "open",
+  "period": ["北京 · 1945 年 9 月 · JS04-069", "Beijing · September 1945 · JS04-069"],
+  "summary": ["档案标题指向祈年殿，图册里的另一张天花图却有相似的单龙。怎样辨认同一座建筑？", "The catalogue names the Hall of Prayer. A single dragon resembles a ceiling in another building. Which details can establish the location?"],
+  "model": ["保留 C33 的原始题名与存疑标注。祈年殿藻井用其他可定位的资料复原。可放大的两张图是现代殿内参照，1945 年原件请到档案馆页面查阅。", "We retain the original title of C33 with a question about its location. Other identifiable views inform the model. The zoomable images are modern comparisons. Consult the archive for the 1945 print."],
+  "claims": [
+    {
+      "status": "verified",
+      "refs": [
+        "C33"
+      ],
+      "heading": ["JS04-069 · 档案题名", "JS04-069 · catalogue title"],
+      "text": ["布里斯托大学中国历史照片项目将它列在 Stanfield 家族收藏，题为祈年殿天花，日期为 1945 年 9 月。可以核实这条著录，拍摄地点另需佐证。", "Historical Photographs of China lists the image in the Stanfield Family collection as the ceiling of the Hall of Prayer, September 1945. This verifies the catalogue entry. Identification needs separate support."]
+    },
+    {
+      "status": "open",
+      "refs": ["C34", "T07", "I007"],
+      "heading": ["单龙、井格与井口 · 如何辨认", "Dragon, coffers and rim · what to compare"],
+      "text": ["先比较中心图案和井格层次。C34 是皇穹宇的参照，T07 展示皇穹宇与御花园的藻井。相似纹样不足以改写 C33 的地点。", "Compare the central motif and rings of coffers. C34 shows the Imperial Vault. T07 shows the Vault and the Imperial Garden. Similar motifs alone cannot relocate C33."]
+    }
+  ],
+  "needs": [
+    ["同一底片序列的底册、原背题、联系印样或摄影者日记，注明馆藏号。", "A register, verso caption, contact sheet or photographer’s diary for the series, with collection number."],
+    ["可定位的同角度影像，标出至少两处可比较的井口和构件关系。", "A securely located view from a similar angle, pointing out at least two matching or differing structural features."]
+  ],
+  "plates": ["I007", "I008", "C33", "C34", "T07"],
+  "motifs": ["Z.07", "Z.09"],
+  "shots": ["well", "grid"],
+  "studio": {
+    "part": "p-28ccd1b682c1de-01",
+    "groups": [
+      "ceiling"
+    ],
+    "kinds": []
+  },
+  "history": [
+    {
+      "date": "2026-12-28",
+      "note": ["保留馆藏原题，排除把比较图用作祈年殿定论的做法。", "Kept the archive title while distinguishing comparisons from evidence for the Hall."]
+    }
+  ],
+  "issue": null
+}

@@ -1,0 +1,61 @@
+{
+  "A": {
+    "label": ["公园管理中心 · 祈年殿（2019 年 12 月）", "Park authority · Hall of Prayer (Dec 2019)"]
+  },
+  "F": {
+    "label": ["公园管理中心 · 祈年殿（2019 年 9 月）", "Park authority · Hall of Prayer (Sep 2019)"]
+  },
+  "TRAVEL": {
+    "label": ["北京旅游网 · 建筑独特，古迹众多", "Visit Beijing · Temple of Heaven Park"],
+    "target": "https://www.visitbeijing.com.cn/article/48BMl7OxIpo"
+  },
+  "PARK": {
+    "label": ["天坛公园 · 祈年殿", "Temple of Heaven Park · Hall of Prayer"],
+    "target": "https://tiantanpark.cn/scenic_spot_list_g7yU_96/detail/1169.html?_isa=1"
+  },
+  "STEPS": {
+    "label": ["模型 · 三层坛面与踏跺", "Model · terraces and steps"],
+    "target": "src/stone.py#L200-L211"
+  },
+  "HALL": {
+    "label": ["模型 · 殿坪基准", "Model · floor datum"],
+    "target": "src/tiantan.py#L7-L8"
+  },
+  "TIP": {
+    "label": ["原片 · 宝顶安装标高与缩放", "Film · finial placement and scale"],
+    "target": "src/tiantan.py#L570-L578"
+  },
+  "M": {
+    "label": ["李忠义 · 圜丘坛建筑尺度研究，注 ⑦", "Li Zhongyi · Circular Mound dimensions, note 7"]
+  },
+  "Y": {
+    "label": ["公园管理中心 · 圜丘", "Park authority · Circular Mound"]
+  },
+  "MOUND": {
+    "label": ["模型 · 圜丘层高", "Model · tier heights"],
+    "target": "src/measures.py#L5-L10"
+  },
+  "ROOF": {
+    "label": ["原片 · 屋面曲线", "Film · roof profiles"],
+    "target": "src/tiantan.py#L171-L175"
+  },
+  "STUDY": {
+    "label": ["光影实验 · 轮廓拟合", "Lighting study · profile fitting"],
+    "target": "tools/daylight/hall/design.py#L1-L14"
+  },
+  "WOOD": {
+    "label": ["朴世禺 · 存世清代样式房大木木样述略，§1.1", "Piao Shiyu · Qing timber models, §1.1"],
+    "target": "https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.03011.pdf"
+  },
+  "DOC": {
+    "label": ["清工部 · 工程做法，卷二十八", "Qing construction manual · vol. 28"]
+  },
+  "KIT": {
+    "label": ["工具包 · 七件斗栱", "Toolkit · seven bracket pieces"],
+    "target": "gujian/dougong.py"
+  },
+  "WATER": {
+    "label": ["原片 · 出水口造型", "Film · spout geometry"],
+    "target": "src/stone.py#L60-L85"
+  }
+}
