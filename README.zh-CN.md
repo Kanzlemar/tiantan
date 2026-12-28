@@ -1,6 +1,6 @@
 # Gujian 古建 · 用 Python 搭建中国古建筑
 
-[English](README.md) · [**在线拆解**](https://kelaocai.github.io/tiantan/explore/?lang=zh) · [搭一座亭](#搭一座亭) · [工具包手册](docs/TOOLKIT.md) · [天坛原工程](#film)
+[English](README.md) · [**在线拆解**](https://kelaocai.github.io/tiantan/explore/?lang=zh) · [搭一座亭](#搭一座亭) · [开放考据](research/README.zh-CN.md) · [工具包手册](docs/TOOLKIT.md) · [天坛原工程](#film)
 
 **三重蓝瓦，靠什么托住？** 抬起祈年殿的屋面，沿椽子往下找到一攒斗栱。把它拆成七件，再把同一组构件装进自己的建筑。
 
@@ -64,6 +64,16 @@ python3 -m gujian inspect examples/assembly.mp4 --showcase -o renders/review
 ```
 
 打开 **`renders/review/index.html`**，选中一帧，逐帧看前后变化，或跳到对应的三维机位。[分轮渲染、断点续跑与基准帧比对](docs/RENDERING.md)
+
+## 祈年殿前的 52 厘米从哪里来？
+
+原片模型里，上层坛面离地 **5.20 米**，柱础底在 **5.72 米**。殿前三级踏跺共高 52.2 厘米，比两处标高之差多 2 毫米。实物也有这么高吗？一张标出两个端点的测绘剖面，就能帮我们核对。
+
+[![祈年殿模型剖面，标出三层坛面、5.72 米的殿坪基准及放大的三级踏跺。](docs/images/research-zh.jpg)](research/issues/QN-001.md)
+
+欢迎查证[殿前的高差](research/issues/QN-001.md)、[圜丘通高的两种记载](research/issues/QN-002.md)或[一张 1945 年天花照片的拍摄地点](research/issues/QN-006.md)。原图不便公开，提供图号、页码或馆藏号也很有帮助。
+
+**[查看全部六个课题，整理一条线索](research/README.zh-CN.md)** · [模型怎样使用史料](docs/EVIDENCE.md)
 
 ---
 

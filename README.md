@@ -1,6 +1,6 @@
 # Gujian · Chinese architecture in Python
 
-[简体中文](README.zh-CN.md) · [**Explore in 3D**](https://kelaocai.github.io/tiantan/explore/?lang=en) · [Build a pavilion](#build-a-pavilion) · [Toolkit guide](docs/TOOLKIT.en.md) · [Original film project](README.en.md)
+[简体中文](README.zh-CN.md) · [**Explore in 3D**](https://kelaocai.github.io/tiantan/explore/?lang=en) · [Build a pavilion](#build-a-pavilion) · [Open research](research/README.md) · [Toolkit guide](docs/TOOLKIT.en.md) · [Original film project](README.en.md)
 
 **What holds up three roofs of blue tile?** Lift the roofs off Beijing’s Hall of Prayer, follow the rafters back to a bracket set, then use the same seven pieces in a building of your own.
 
@@ -64,6 +64,16 @@ python3 -m gujian inspect examples/assembly.mp4 --showcase -o renders/review
 ```
 
 Open **`renders/review/index.html`**. Select a frame, step through its neighbours or open its 3D camera. [Render in passes, resume a job and compare against reference frames](docs/RENDERING.en.md)
+
+## Where do the extra 52 cm come from?
+
+In the film model, the upper terrace sits **5.20 m** above ground. The column bases start at **5.72 m**. Three steps rise 52.2 cm, ending 2 mm above that datum. Does a measured section of the actual hall show the same rise?
+
+[![Section of the model with the three terraces, the 5.72 m floor datum and an enlarged view of the steps.](docs/images/research-en.jpg)](research/issues/QN-001.md)
+
+Help check [the height of the steps](research/issues/QN-001.md), [two conflicting totals for the Circular Mound](research/issues/QN-002.md) or [a ceiling photographed in 1945](research/issues/QN-006.md). A drawing number, page or archive reference can help even if you cannot share the image.
+
+**[Browse all six questions and prepare a contribution](research/README.md)** · [How the model uses historical evidence](docs/EVIDENCE.en.md)
 
 <a id="直接下载三维模型"></a>
 
