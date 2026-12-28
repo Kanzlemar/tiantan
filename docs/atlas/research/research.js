@@ -34,6 +34,8 @@
     if (cls) el.className = cls;
     return el;
   };
+  const regions = window.plateRegions?.({photos, node, say, text});
+  let detail, invalidDetail = false;
   function link(href, label, cls) {
     const el = node('a', label, cls);
     el.href = href;
@@ -132,36 +134,76 @@
     $('part').href = base+'index.html?lang='+locale()+'&model=hall&part='+partFor(q)+'&focus=1';
     $('part').textContent = say('定位三维构件 ↗','Locate in 3D ↗');
   }
-  function photoPair(q) {
+  function credit(r) {
+    const im = r.image;
+    const cap = node('figcaption');
+    const sourceLink = link(r.source,im.author+' ↗');
+    sourceLink.title = im.work;
+    cap.append(node('strong',text(r.title)),sourceLink,' · ',
+      link(im.licenseUrl,im.license),' · ',say('转为 WebP','Converted to WebP'));
+    if (im.origin !== r.id) cap.append(' · '+say('裁自 ','Crop of ')+im.origin);
+    return cap;
+  }
+  function showPair(q) {
     const pair = node('div', null, 'photos');
     for (const k of q.plates.slice(0,2)) {
-      const r = photos.get(k), im = r.image;
+      const r = photos.get(k);
       const figure = node('figure');
       const a = link(atlasURL(k), null, 'plate');
       const img = node('img');
       img.src = '../images/'+k+'.webp';
       img.alt = text(r.title);
       a.append(img,node('b',k+' ↗'));
-      const cap = node('figcaption');
-      const sourceLink = link(r.source,im.author+' ↗');
-      sourceLink.title = im.work;
-      cap.append(node('strong',text(r.title)),sourceLink,' · ',
-        link(im.licenseUrl,im.license),' · ',say('转为 WebP','Converted to WebP'));
-      if (im.origin !== k) cap.append(' · '+say('裁自 ','Crop of ')+im.origin);
-      figure.append(a,cap);
+      figure.append(a,credit(r));
+      const preset = regions?.example(k);
+      if (preset) {
+        const b = node('button',say('放大 · ','Inspect · ')+text(preset.label),'inspect');
+        b.dataset.plate = k;
+        b.onclick = () => {
+          detail = preset;
+          invalidDetail = false;
+          illustration(q);
+          $('detail-map').focus({preventScroll:true});
+          $('illustration').scrollIntoView({block:'nearest'});
+        };
+        figure.append(b);
+      }
       pair.append(figure);
     }
     $('visual').replaceChildren(pair);
+  }
+  function photoPair(q) {
     const caption = $('caption');
     caption.replaceChildren();
+    if (detail) {
+      const id = detail.id;
+      regions.show($('visual'),detail,{
+        credit, url:q.issue ? readerURL : null, contribute:()=>dialog(false),
+        change:next=>{ detail = next; saveView(); },
+        back:()=>{
+          detail = null;
+          saveView();
+          illustration(q);
+          $('visual').querySelector('[data-plate="'+id+'"]').focus();
+        }
+      });
+      caption.append(say('坐标从图册 WebP 左上角起算，单位为像素。实物尺寸须另查测绘资料。',
+        'Pixels from the top left of the atlas WebP. Physical dimensions require a survey.'),' ');
+    } else showPair(q);
     if (q.id === 'QN-006') {
-      caption.append(say('上图为现代参照。','Modern comparisons above. '),
+      caption.append(say('上图为现代参照。','Modern reference photography. '),
         link(photos.get('C33').source, say('到档案馆查看 JS04-069 ↗','See JS04-069 at the archive ↗')), ' · ');
     }
     caption.append(link(atlasURL(q.plates.slice(0,2).join('+')),
       say('在图册中并排放大 →','Compare and zoom in the atlas →')));
   }
   function illustration(q) {
+    const warning = $('detail-warning');
+    if (warning) {
+      warning.hidden = !invalidDetail;
+      warning.textContent = invalidDetail ? say('局部链接与本题图版、版本或坐标不符，已回到课题原图。',
+        'This detail could not be matched to the plate, version or coordinates. Showing the original view.') : '';
+    }
     $('figure-id').replaceChildren(q.id, node('span','  /  '+say('图解与对照','Visual study')));
     const canSwitch = q.dimensions && q.plates.length >= 2;
     const comparable = comparison && window.OPEN_RESEARCH.comparisons[q.id];
@@ -175,7 +217,9 @@
         b.setAttribute('aria-pressed',String(mode === name));
         b.onclick = () => {
           mode = name;
-          savePair(null);
+          detail = null;
+          invalidDetail = false;
+          saveView();
           illustration(q);
           $('modes').querySelector('[aria-pressed=true]').focus({preventScroll:true});
         };
@@ -186,16 +230,20 @@
     if (mode === 'compare') comparison.show($('visual'),$('caption'),q,en,selectedPair,(key,summary)=>{
       selectedPair=key;
       measurement=summary;
-      savePair(key);
+      saveView(key);
     });
     else if (mode === 'photos') photoPair(q);
     else window.drawSection($('visual'), $('caption'), q, en, questions);
   }
-  function savePair(key) {
+  function saveView(key) {
     if (file) return;
     const url=new URL(location.href);
     if (key) url.searchParams.set('compare',key);
     else url.searchParams.delete('compare');
+    if (detail) {
+      url.hash = current.id;
+      url.searchParams.set('region',regions.serialize(detail));
+    } else url.searchParams.delete('region');
     if (url.href!==location.href) history.replaceState(null,'',url);
   }
   function notes(q) {
@@ -236,10 +284,15 @@
   function render(focus=false) {
     const q = resolve();
     if (current !== q) {
-      const key=new URLSearchParams(location.search).get('compare');
-      selectedPair=(!file || !current) && comparison?.valid(q.id,key) ? key : null;
-      mode = selectedPair ? 'compare' : q.dimensions ? 'diagram' : 'photos';
-      if (!selectedPair) savePair(null);
+      const query = new URLSearchParams(file && current ? '' : location.search);
+      const key = query.get('compare'), area = query.getAll('region');
+      detail = area.length === 1 && !query.has('compare') && location.hash === '#'+q.id
+        ? regions?.read(q,area[0]) : null;
+      invalidDetail = area.length > 0 && !detail;
+      selectedPair = !area.length && comparison?.valid(q.id,key) ? key : null;
+      mode = selectedPair ? 'compare' : detail || !q.dimensions ? 'photos' : 'diagram';
+      // A deep link already has its selection. Write its URL only once the topic is active.
+      if (!selectedPair && !detail) saveView();
     }
     if ($('draft').open) $('draft').close();
     current = q;
@@ -263,11 +316,20 @@
     }
   }
 
+  function readerURL() {
+    const query = detail ? '&region='+regions.serialize(detail) : measurement ? '&compare='+selectedPair : '';
+    return 'https://kelaocai.github.io/tiantan/research/?lang='+locale()+query+'#'+current.id;
+  }
   function draftText() {
     const q = current;
     const parts = ['# '+q.id+' · '+text(q.title), text(q.period)+' · '+text(status[q.status])];
-    const query = measurement ? '&compare='+selectedPair : '';
-    const reader = 'https://kelaocai.github.io/tiantan/research/?lang='+locale()+query+'#'+q.id;
+    const reader = readerURL();
+    if (detail) {
+      parts.push(regions.citation(detail));
+      if (q.id === 'QN-006') parts.push(say('此处标注的是现代参照图。档案照片 JS04-069 请查阅原著录。',
+        'This selection is on a modern reference photograph. For JS04-069, see the archive record.')+' '+photos.get('C33').source);
+      if (!sharing && q.issue) parts.push(reader);
+    }
     if (measurement) {
       parts.push(say('模型复算，实物待核','Model calculation · survey evidence needed')+'\n\n'+measurement);
       if (!sharing && q.issue) parts.push(reader);

@@ -30,7 +30,7 @@ STATUS = {
     "inferred": ["推定", "Inferred"],
     "open": ["待考", "Open question"],
 }
-STATIC = ("index.html", "research.css", "research.js", "section.js", "compare.js")
+STATIC = ("index.html", "research.css", "research.js", "section.js", "compare.js", "detail.js")
 
 
 def check(ok, context):
@@ -250,6 +250,24 @@ def comparisons(questions, refs, readings):
     return result
 
 
+def photo_details(questions, atlas, details, private):
+    """Pin each example to one licensed atlas preview, in its own pixel grid."""
+    allowed = {k for q in questions.values() for k in q["plates"][:2]}
+    check(isinstance(details, dict) and not private.search(js(details)), "Unsafe plate details")
+    for key, row in details.items():
+        ctx = f"{key} photo detail"
+        check(key in allowed and "image" in atlas[key], ctx)
+        image = atlas[key]["image"]
+        check(isinstance(row, dict) and set(row) == {"label", "box", "version"}, ctx)
+        check(pair(row["label"]) and row["version"] == image["imagesHash"][:12], ctx)
+        box = row["box"]
+        check(isinstance(box, list) and len(box) == 4 and all(type(v) is int for v in box), ctx)
+        x, y, w, h = box
+        width, height = image["viewSize"]
+        check(w >= 96 and w * 3 == h * 4 and 0 <= x <= width - w and 0 <= y <= height - h, ctx)
+    return details
+
+
 def validate(questions, atlas, motifs, refs, private, dims):
     def subset(keys, choices, ctx, required=False):
         check(isinstance(keys, list) and (keys or not required), ctx)
@@ -307,7 +325,7 @@ def validate(questions, atlas, motifs, refs, private, dims):
     return {name: read(ROOT / "shots" / name / "shot.json")["slot"] for name in sorted(used)}
 
 
-def draft(q, refs, atlas, slots):
+def draft(q, refs, atlas, slots, details=None):
     """A bilingual, reviewable Markdown draft. Never make an issue on build."""
 
     def citation(k):
@@ -320,7 +338,8 @@ def draft(q, refs, atlas, slots):
     lines = [f"# {q['id']} · {q['title'][1]} · {q['title'][0]}"]
     if q["issue"]:
         lines.append(f"[Discussion / 讨论]({REPO}/issues/{q['issue']})")
-        lines.append(reader_links(q["id"]))
+        lines.extend(reader_links(q, details or {}))
+        lines.append("Please add sources in a comment below. / 欢迎在本议题下留言补充证据。")
     else:
         lines.append("**Draft · Discussion pending review / 议题草稿 · 审核后再公开讨论**")
     for lang in (1, 0):
@@ -366,8 +385,23 @@ def draft(q, refs, atlas, slots):
     return "\n\n".join(lines) + "\n"
 
 
-def reader_links(key):
-    return f"[Read in English]({WEB}research/?lang=en#{key}) · [中文读图]({WEB}research/?lang=zh#{key})"
+def reader_links(q, details):
+    key = q["id"]
+
+    def links(en, zh, query=""):
+        base = WEB + "research/?lang="
+        return f"[{en}]({base}en{query}#{key}) · [{zh}]({base}zh{query}#{key})"
+
+    yield links("Read in English", "中文读图")
+    pair = {"QN-001": "upper.floor", "QN-002": "ground.upper", "QN-003": "lower"}.get(key)
+    if pair:
+        yield links("Compare model values", "对读模型取值", "&compare=" + pair)
+    elif q["plates"] and q["plates"][0] in details:
+        plate = q["plates"][0]
+        example = details[plate]
+        region = ".".join([plate, example["version"], *map(str, example["box"])])
+        zh, en = example["label"]
+        yield links(f"Inspect {plate} · {en}", f"放大 {plate} · {zh}", "&region=" + region)
 
 
 def emit(path, text, check_only):
@@ -409,8 +443,9 @@ def build(catalogue, check_only, private):
     if html != src:
         emit(page, html, check_only)
     docs = RESEARCH / "issues"
+    details = photo_details(questions, atlas, read(RESEARCH / "details.json"), private)
     for key, q in questions.items():
-        emit(docs / (key + ".md"), draft(q, refs, atlas, slots), check_only)
+        emit(docs / (key + ".md"), draft(q, refs, atlas, slots, details), check_only)
     check({p.stem for p in docs.glob("QN-*.md")} == questions.keys(), "Stale discussion draft")
     selected = sorted({m for q in questions.values() for m in q["motifs"]})
     readings = read(RESEARCH / "readings.json")
@@ -422,6 +457,7 @@ def build(catalogue, check_only, private):
         "shots": slots,
         "profile": profile,
         "comparisons": comparisons(questions, refs, readings),
+        "details": details,
         "motifs": {k: motifs[k] for k in selected},
     }
     emit(ATLAS / "research/records.js", "window.OPEN_RESEARCH = " + js(records) + ";\n", check_only)
