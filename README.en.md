@@ -1,6 +1,8 @@
 # Building the Temple of Heaven · Timber, Stone and Light
 
-**Build Beijing’s Hall of Prayer for Good Harvests from the ground up with Python and Blender.** This open-source 3D documentary gives you the code, models and all 91 shots so you can reshoot a scene or make your own cut. [简体中文](README.md)
+[Gujian toolkit](README.md) · [Explore the hall in 3D](https://kelaocai.github.io/tiantan/explore/?lang=en)
+
+**Build Beijing’s Hall of Prayer for Good Harvests from the ground up with Python and Blender.** This open-source 3D documentary gives you the code, models and all 91 shots so you can reshoot a scene or make your own cut. [简体中文](README.zh-CN.md#film)
 
 [![A 3D view from the north-east, past the water-stained stone terrace and vermilion doors to the three tiers of blue tiles. Open the 6000 × 4000 render.](docs/daylight/images/marble-B.webp)](docs/daylight/full/marble.webp?raw=true)
 

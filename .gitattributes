@@ -10,3 +10,6 @@
 *.jpg binary
 *.mp4 binary
 *.webp binary
+gujian/bracket.json.gz binary linguist-generated=true
+docs/explore/three.min.js -diff linguist-vendored=true
+docs/explore/models/*.js -diff linguist-generated=true
