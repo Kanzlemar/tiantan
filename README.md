@@ -1,40 +1,45 @@
 # 天坛营造记 · 木石与天光
 
-**简体中文** · [English](README.en.md)
+**用 Python 和 Blender 从零搭起北京天坛祈年殿。** 这是一部可以拆开重拍的开源三维纪录片。建模代码、三维模型和 91 个分镜都在这里。 [English](README.en.md)
 
-祈年殿的屋檐伸出这么远，靠什么托住？这部开源三维纪录片带你从第一根柱子看起，一直看到蓝瓦铺上屋顶。你也可以挑一镜，自己改、自己剪。
+[![从白石栏杆到三重蓝瓦，祈年殿三维渲染全景。点击查看 6000 × 4000 大图。](docs/daylight/images/marble-B.webp)](docs/daylight/full/marble.webp?raw=true)
 
-**[看 11 分钟正片](https://www.youtube.com/watch?v=YMZwzL-V8iw)** · [下载三维模型](#直接下载三维模型) · [看高清对照](https://kelaocai.github.io/tiantan/daylight/?lang=zh#marble) · [动手渲一张](docs/daylight/README.md)
+**[▶ 看 11 分钟有声正片](https://www.youtube.com/watch?v=YMZwzL-V8iw)**　·　[在 X 分 5 段看](https://x.com/kelaocai/status/2134939030064369868)　·　[下载三维模型](#直接下载三维模型)
 
-[![从东北侧望向祈年殿，白石栏杆上的水痕、朱漆隔扇和三重蓝瓦依次入画。点击查看 6000 × 4000 三维渲染图。](docs/daylight/images/marble-B.webp)](docs/daylight/full/marble.webp?raw=true)
+三重屋檐伸出这么远，靠什么托住？先把蓝瓦拿掉，看看下面的木头是怎么搭起来的。
 
-**从石栏看到宝顶**　[全景大图 · 6000 × 4000](docs/daylight/full/marble.webp?raw=true)　[拖动分界线，看光怎么落在祈年殿上](https://kelaocai.github.io/tiantan/daylight/?lang=zh#marble)
+[![屋顶营造动画。檩木连成环，椽子向外排开，望板逐块铺上。点击播放正片。](docs/images/roof.webp)](https://www.youtube.com/watch?v=YMZwzL-V8iw)
+
+[下载 54 秒屋顶营造动画](examples/roof.mp4?raw=true)（720p，7.9 MB，中文字幕，无声） · [从第 52 镜看木构分解](docs/SHOTS.md#11从斗口到屋檐)
+
+## 如果这一镜由你来拍
 
 <a href="https://kelaocai.github.io/tiantan/daylight/?lang=zh&amp;mode=M#rafter"><img src="docs/daylight/images/rafter-M.webp" width="52%" alt="蓝琉璃瓦、滴水与椽头，点击对照材质变化"></a>
 <a href="docs/daylight/full/angle.webp?raw=true"><img src="docs/daylight/images/angle-B.webp" width="46.2%" alt="光照下的朱漆隔扇，点击查看 4824 × 3618 大图"></a>
 
-[蓝瓦与椽头](https://kelaocai.github.io/tiantan/daylight/?lang=zh&mode=M#rafter) · [朱漆隔扇大图](docs/daylight/full/angle.webp?raw=true)
+**[试着给蓝瓦换一束光](https://kelaocai.github.io/tiantan/daylight/?lang=zh&mode=M#rafter)**。拖动白线，盯住檐下那道金线。按 `M` 看只改材质的版本，再按 `B` 加上新的光影。哪一版更适合做特写？
 
-同一排瓦，换了天光，檐下的金线还看得清吗？打开**全景和蓝瓦**两组对照，拖动白线看原图，再试试只换材质、只换光，或两者一起换。每组都标明实物参考和推绘之处。
+[换到全景看天光](https://kelaocai.github.io/tiantan/daylight/?lang=zh#marble) · [放大看朱漆隔扇](docs/daylight/full/angle.webp?raw=true) · [用 Blender 渲出自己的第一张图](docs/daylight/README.md)
 
-<details>
-<summary>看屋顶怎么搭起来 · 展开动画</summary>
+**试着让凤凰提前两秒出场。** 下面三个镜头已经备好。把盘龙那一镜的结束帧从 `108` 改到 `60`，再看一遍，节奏有什么不同？
 
-[![祈年殿的檩木连成环，椽子排开，望板依次铺上。点击下载正片节选。](docs/images/roof.webp)](examples/roof.mp4?raw=true)
+<a href="shots/boards"><img src="examples/stills/boards.jpg" width="32%" alt="铺望板"></a>
+<a href="shots/dragon"><img src="examples/stills/dragon.jpg" width="32%" alt="盘龙特写"></a>
+<a href="shots/bird"><img src="examples/stills/bird.jpg" width="32%" alt="凤凰出场"></a>
 
-</details>
+[直接试剪这三个镜头](#剪一段自己的样片) · [浏览全部 91 个分镜](docs/SHOTS.md) · [在 Blender 里换机位](docs/SCENE.md#在-blender-中调整机位)
 
-**[下载 54 秒节选](examples/roof.mp4?raw=true)**（720p，7.9 MB，中文字幕，无声） · [在 X 看 11 分钟有声正片（共 5 段）](https://x.com/kelaocai/status/2134939030064369868)
+## 一键开箱
 
-## 祈年殿图像考据
+**只想先看看？** 点开下表任一入口就能在浏览器里体验，无需安装 Python 或 Blender。
 
-**[打开祈年殿纹样考据](https://kelaocai.github.io/tiantan/motifs/?lang=zh)** · [GitHub 图文版](docs/atlas/motifs/README.md)
+| 想看什么 | 从这里开始 |
+|---|---|
+| 一座殿怎么从第一根柱子搭到屋顶 | [翻看 20 章分镜，点镜名看工程，点资料编号查出处](docs/SHOTS.md) |
+| 一百多年间，祈年殿哪里变了 | [把 1900 年和 2024 年的照片并排看](https://kelaocai.github.io/tiantan/?lang=zh#A02+E119) |
+| 龙在上还是凤在上，隔一个开间会变吗 | [对照实拍、SVG 画稿和三维模型](https://kelaocai.github.io/tiantan/motifs/?lang=zh) |
 
-龙在上，还是凤在上？沿着祈年殿往旁边挪一个开间，答案就变了。对照实拍、13 份 SVG 画稿和 30 张建模示例，逐条查阅 87 条判读的出处和推绘依据。
-
-**[在线打开图册](https://kelaocai.github.io/tiantan/?lang=zh)** · [GitHub 图文版](docs/atlas/README.md) · [下载离线版](https://kelaocai.github.io/tiantan/tiantan-atlas.zip)
-
-[把 1900 年和 2024 年放在一起看](https://kelaocai.github.io/tiantan/?lang=zh#A02+E119)，或放大看看[石栏下的龙和凤](https://kelaocai.github.io/tiantan/?lang=zh#F127+F124)。图册按部位整理了 111 条中英考据，39 张图版可放大、并排对照。每条都可回查出处，附图各自标明作者与许可。
+想下次接着拍？点右上角的 **Star** 收藏项目。如果你发现哪处构件搭错了，欢迎带上镜号和参考图，[一起修这一处](CONTRIBUTING.md)。
 
 ## 直接下载三维模型
 
@@ -45,10 +50,6 @@
 | [独立构件包](https://github.com/kelaocai/tiantan/releases/download/v1.0.0/Tiantan-Components-v1.0.0.zip) | 314 MB | 10 份可单独打开的 Blender 文件，从一组斗栱到整座祈年殿。 |
 
 [版本说明与校验值](https://github.com/kelaocai/tiantan/releases/tag/v1.0.0) · [模型许可 · CC BY 4.0](LICENSE-CONTENT.md)
-
-## 直接看分镜，免安装
-
-[打开全部 91 个分镜](docs/SHOTS.md)，对照画面看解说、查出处。想看屋顶怎么搭，可以从[第 52 镜](docs/SHOTS.md#11从斗口到屋檐)开始。点镜名看工程文件，点资料编号查原始出处。
 
 ## 在电脑上试一试
 
@@ -74,7 +75,22 @@ python3 tt.py demo
 
 打开 `renders/workbench.mp4`，就能看到一段约 10.7 秒的样片，画面从屋顶的木板切到藻井里的盘龙和凤凰。中文字幕在同名的 `.srt` 文件里。
 
-**试着让凤凰提前两秒出现。** 用文本编辑器打开 [edits/workbench.json](edits/workbench.json)，把 `dragon` 下的 `"end": 108` 改成 `"end": 60`，保存后再运行一次 `python3 tt.py demo`。改回 `108` 并重新运行，即可恢复原剪辑。
+用文本编辑器打开 [edits/workbench.json](edits/workbench.json)，把 `dragon` 下的 `"end": 108` 改成 `"end": 60`，保存后再运行一次 `python3 tt.py demo`。改回 `108` 并重新运行，即可恢复原剪辑。
+
+<details>
+<summary>查复原依据 · 111 条图像考据与 87 条纹样判读</summary>
+
+## 祈年殿图像考据
+
+**[打开祈年殿纹样考据](https://kelaocai.github.io/tiantan/motifs/?lang=zh)** · [GitHub 图文版](docs/atlas/motifs/README.md)
+
+龙在上，还是凤在上？沿着祈年殿往旁边挪一个开间，答案就变了。对照实拍、13 份 SVG 画稿和 30 张建模示例，逐条查阅 87 条判读的出处和推绘依据。
+
+**[在线打开图册](https://kelaocai.github.io/tiantan/?lang=zh)** · [GitHub 图文版](docs/atlas/README.md) · [下载离线版](https://kelaocai.github.io/tiantan/tiantan-atlas.zip)
+
+[把 1900 年和 2024 年放在一起看](https://kelaocai.github.io/tiantan/?lang=zh#A02+E119)，或放大看看[石栏下的龙和凤](https://kelaocai.github.io/tiantan/?lang=zh#F127+F124)。图册按部位整理了 111 条中英考据，39 张图版可放大、并排对照。每条都可回查出处，附图各自标明作者与许可。
+
+</details>
 
 ## 继续创作
 
