@@ -2,7 +2,7 @@
 
 [简体中文](NOTICE.md) · **English**
 
-[Home](README.en.md) / [Code licence](LICENSE) / [Content licence](LICENSE-CONTENT.en.md) / [Sources](docs/SOURCES.en.md)
+[Home](README.md) / [Code licence](LICENSE) / [Content licence](LICENSE-CONTENT.en.md) / [Sources](docs/SOURCES.en.md)
 
 ## What the repository includes
 
@@ -10,6 +10,7 @@
 |---|---|
 | Python, Objective-C++, Metal, scripts, web code and tests | MIT |
 | Original illustrations and text, model forms, motifs, camera design, colour tables and sample images | CC BY 4.0 |
+| [Quanxu Technology logo](https://cdn.common.cblink.net/cblink/common/quanxu_logo.png) in the assembly studio | Rights retained by Quanxu Technology |
 | Third-party previews in the [visual atlas](docs/atlas/README.en.md) | Individual credits and terms on each plate |
 | Titles, short quotations, references and factual data | Existing rights status |
 | Locally added images, glyphs, fonts, media and personal projects | Respective owners and asset agreements |
@@ -17,6 +18,12 @@
 For files mixing program code and artistic expression, see the [content licence](LICENSE-CONTENT.en.md). The program generates geometry and textures locally. The three unlettered, silent RGB plates in `examples/plates/` use the public model and procedural sky. The stills in `examples/stills/` and the [high-resolution view](docs/images/hall.jpg) come from the same scene. Original third-party image files, video frames and publication pages used in research are excluded. The visual atlas supplies separately credited WebP previews and links to the other sources.
 
 Krish Nerkar’s [sagrada-familia](https://github.com/krishnerkar/sagrada-familia) and [workflow notes](https://github.com/krishnerkar/sagrada-familia/blob/main/work/README.md) informed the approach. This project’s scene, photography and editing software were developed independently.
+
+## Gujian and the assembly viewer
+
+The [assembly loop](examples/assembly.mp4), its WebP preview and the [viewer](docs/explore/index.html) use the project's own geometry, procedural textures and new camera work. The film-derived bracket asset in `gujian/bracket.json.gz` and the three web models are covered by [CC BY 4.0](LICENSE-CONTENT.en.md). They retain the original design credit. The pavilion is a new design exercise. The simplified finishes, bracket recipes, vertical separation and three-colour study are teaching aids.
+
+The pinned [Three.js licence](docs/explore/THREE.txt) also applies to OrbitControls and GLTFLoader. Its copyright notice is embedded in `three.min.js` and travels with each standalone HTML viewer. The [Cinematic City Blender](https://github.com/Prithvi-Web/cinematic-city-blender) project informed the presentation of a procedural scene through a short camera move.
 
 ## Film excerpt
 

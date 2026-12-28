@@ -77,3 +77,14 @@ Thumbs.db
 !/docs/daylight/images/*.webp
 !/docs/daylight/thumbs/*.webp
 !/docs/daylight/full/*.webp
+
+# Toolkit development and local film work
+/work/
+/.playwright-cli/
+/tools/viewer/node_modules/
+*.egg-info/
+/dist/
+/examples/*/out/
+!/examples/assembly.mp4
+!/docs/images/assembly.webp
+!/docs/explore/quanxu_logo.png

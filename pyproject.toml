@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiantan-gujian"
+version = "0.1.0"
+description = "A parametric timber pavilion kit with named joints and an offline 3D viewer"
+requires-python = ">=3.10"
+license = "MIT AND CC-BY-4.0"
+license-files = ["LICENSE", "LICENSE-CONTENT*.md", "docs/explore/THREE.txt"]
+authors = [{name = "Tiantan contributors"}]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/kelaocai/tiantan"
+Demo = "https://kelaocai.github.io/tiantan/explore/"
+
+[project.scripts]
+gujian = "gujian.cli:main"
+
+[tool.setuptools]
+packages = ["gujian", "gujian.web"]
+package-dir = { "gujian.web" = "docs/explore" }
+
+[tool.setuptools.package-data]
+"gujian" = ["bracket.json.gz"]
+"gujian.web" = ["*.js", "*.css", "*.html", "*.txt", "quanxu_logo.png"]
