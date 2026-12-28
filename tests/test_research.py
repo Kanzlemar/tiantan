@@ -1,0 +1,228 @@
+"""Offline contracts for evidence, model references, issue drafts and the reader."""
+
+import copy
+import json
+import re
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+from tools import atlas, research
+
+
+class ResearchTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.catalog = research.read(atlas.ATLAS / "catalog.json")
+        cls.plates = {p["id"]: p for p in cls.catalog["items"]}
+        cls.motifs = {r["id"] for r in research.read(atlas.ATLAS / "motifs/notes.json")["items"]}
+        cls.questions = {p.stem: research.read(p) for p in sorted(research.RESEARCH.glob("questions/*.json"))}
+        cls.refs = research.references(atlas.PRIVATE)
+        cls.parts = research.hall_parts()
+        cls.profile, cls.dims = research.model_tables()
+
+    def validate(self, records):
+        with patch.object(research, "hall_parts", return_value=self.parts):
+            return research.validate(records, self.plates, self.motifs, self.refs, atlas.PRIVATE, self.dims)
+
+    def test_evidence_and_translations(self):
+        slots = self.validate(self.questions)
+        self.assertTrue({f"QN-{n:03d}" for n in range(1, 7)} <= self.questions.keys())
+        statuses = {c["status"] for q in self.questions.values() for c in q["claims"]}
+        self.assertEqual(statuses, research.STATUS.keys())
+        for key, q in self.questions.items():
+            self.assertTrue(all(1 <= slots[s] <= 91 for s in q["shots"]))
+            self.assertEqual(q["id"], key)
+            self.assertIn(q["status"], {c["status"] for c in q["claims"]})
+            pairs = [q[field] for field in ("short", "title", "summary", "model", "period")]
+            pairs += [c[field] for c in q["claims"] for field in ("heading", "text")]
+            pairs += q["needs"] + [h["note"] for h in q["history"]]
+            for zh, en in pairs:
+                self.assertRegex(zh, r"[\u3400-\u9fff]")
+                self.assertRegex(en, "[A-Za-z]")
+        self.assertEqual(
+            research.STATUS.keys(),
+            set(research.read(research.RESEARCH / "schema.json")["$defs"]["status"]["enum"]),
+        )
+
+    def test_terraces_steps_floor_and_tip_are_distinct(self):
+        d = self.questions["QN-001"]["dimensions"]
+        level = sum(d["tiers"])
+        self.assertAlmostEqual(level, 5.2)
+        self.assertAlmostEqual(d["floor"] - level, 0.52)
+        self.assertAlmostEqual(level + 3 * d["step"] - d["floor"], 0.002)
+        self.assertAlmostEqual(d["tip"] - level, 31.6)
+        self.assertEqual(self.profile["altar"], [45.15, 39.65, 34.10])
+        self.assertEqual(d["floor"], self.dims["QN-001"]["floor"])
+        self.assertIn("STEPS", self.refs)
+        self.assertIn("HALL", self.refs)
+
+    def test_source_links_still_point_to_the_documented_operations(self):
+        # These expressions live inside scene functions, outside the literal tables.
+        # Moving the code should also prompt a review of the line references.
+        def fragment(key):
+            anchor = self.refs[key]["url"].split("/blob/main/")[1]
+            name, start, end = re.fullmatch(r"(.+)#L(\d+)-L(\d+)", anchor).groups()
+            lines = (research.ROOT / name).read_text(encoding="utf-8").splitlines()
+            return re.sub(r"\s+", "", "".join(lines[int(start) - 1 : int(end)]))
+
+        levels = self.questions["QN-001"]["dimensions"]
+        self.assertIn("forjinrange(3)", fragment("STEPS"))
+        self.assertRegex(fragment("STEPS"), r"z\+j\*0?\.174\),[^,]+,0?\.174,")
+        self.assertIn("H=5.72", fragment("HALL"))
+        self.assertIn("(34.10,1.82)", fragment("TREAD"))
+        self.assertIn("q.box((0,0,.058),(r*2.68,r*2.68,.116)", fragment("POST"))
+        self.assertIn("z+.526", fragment("STEPS"))
+        self.assertIn("(0,2.237)", fragment("FINIAL"))
+        self.assertIn("T(0,0,28.59)@S(1,1,2.49/2.237)", fragment("TIP"))
+        self.assertAlmostEqual(levels["floor"] + 28.59 + 2.49, levels["tip"])
+        self.assertIn(".39*u+.61*max(0,u)**p", fragment("ROOF"))
+        self.assertIn("water(2ifkind==\"yuan\"elsestyle)", fragment("OUTLET"))
+
+    def test_distinguish_transcriptions_from_interpretation(self):
+        q = self.questions
+        self.assertEqual(q["QN-001"]["status"], "conflict")
+        self.assertIn("open", {c["status"] for c in q["QN-001"]["claims"]})
+        for pair, tokens in [
+            (q["QN-002"]["claims"][0]["text"], ["2006", "30–31"]),
+            (q["QN-004"]["claims"][0]["text"], ["00000745", "116", "117"]),
+            (q["QN-006"]["claims"][0]["text"], ["JS04-069", "Estimated Date"]),
+        ]:
+            for text in pair:
+                for token in tokens:
+                    self.assertIn(token, text)
+        self.assertIn("A01", q["QN-003"]["claims"][0]["refs"])
+        self.assertEqual(self.plates["A01"]["image"]["origin"], "E125")
+        self.assertEqual(self.refs["T07PAGE"]["url"], self.plates["T07"]["document"])
+
+    def test_mound_and_roof_numbers(self):
+        mound = self.questions["QN-002"]["dimensions"]
+        self.assertAlmostEqual(sum(mound["tiers"]), 5.17)
+        self.assertEqual(mound["reported"], 5.71)
+        self.assertEqual(self.profile["mound"], [54.91 / 2, 39.31 / 2, 23.65 / 2])
+        self.assertEqual(
+            self.questions["QN-003"]["dimensions"]["radii"], [r[0] for r in self.profile["roofs"]]
+        )
+
+    def test_reject_unreviewed_model_drift(self):
+        for key, update in [
+            ("QN-001", {"unit": "cm"}),
+            ("QN-001", {"step": 0.173}),
+            ("QN-001", {"floor": 5.20}),
+            ("QN-001", {"tip": 38}),
+            ("QN-002", {"tiers": [1.67, 1.63, 2.41]}),
+            ("QN-002", {"reported": 5.17}),
+            ("QN-003", {"radii": [10.38, 13.63, 16.36]}),
+            ("QN-004", {"unit": "m"}),
+        ]:
+            with self.subTest(key=key, update=update), self.assertRaises(ValueError):
+                d = self.questions[key].get("dimensions", {}) | update
+                research.validate_dimensions(key, d, self.dims)
+
+    def test_reject_incomplete_or_private_evidence(self):
+        for field, value in [
+            ("title", ["祈年殿", ""]),
+            ("period", ["仅中文"]),
+            ("needs", []),
+            ("model", ["本地图片", "file:///tmp/photo.tif"]),
+            ("claims", []),
+            ("status", "certain"),
+            ("history", []),
+            ("shots", ["unknown"]),
+            ("motifs", ["X.99"]),
+            ("plates", ["E117", "E117"]),
+            ("issue", True),
+            ("id", "QN-100"),
+            ("extra", "unreviewed"),
+        ]:
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                self.validate(self.questions | {"QN-001": self.questions["QN-001"] | {field: value}})
+        d = copy.deepcopy(self.questions)
+        d["QN-001"]["claims"][0]["refs"] = ["UNKNOWN"]
+        with self.assertRaisesRegex(ValueError, "evidence"):
+            self.validate(d)
+        d = copy.deepcopy(self.questions)
+        d["QN-002"]["history"] *= 2
+        d["QN-002"]["history"][0] = {"date": "2099-01-01", "note": ["原始", "Original"]}
+        with self.assertRaisesRegex(ValueError, "chronology"):
+            self.validate(d)
+
+    def test_never_preview_a_link_only_plate(self):
+        self.assertNotIn("image", self.plates["C33"])
+        self.assertIn("C33", self.questions["QN-006"]["plates"][2:])
+        for plates in ([], ["I007"], ["C33", "I007"], ["I008", "C34"]):
+            q = self.questions["QN-006"] | {"plates": plates}
+            with self.subTest(plates=plates), self.assertRaisesRegex(ValueError, "preview rights"):
+                self.validate(self.questions | {"QN-006": q})
+
+    def test_model_links_resolve_to_the_correct_part(self):
+        self.assertEqual(len(self.parts), 39294)
+        self.assertEqual(self.parts[self.questions["QN-001"]["studio"]["part"]][1], "殿前踏跺")
+        d = copy.deepcopy(self.questions)
+        d["QN-003"]["studio"]["part"] = d["QN-004"]["studio"]["part"]
+        with self.assertRaisesRegex(ValueError, "part"):
+            self.validate(d)
+        d["QN-003"]["studio"]["part"] = "p-00000000000000-00"
+        with self.assertRaises(ValueError):
+            self.validate(d)
+
+    def test_drafts_and_explicit_discussion_switch(self):
+        slots = self.validate(self.questions)
+        for question in self.questions.values():
+            draft = research.draft(question | {"issue": None}, self.refs, self.plates, slots)
+            self.assertIn("Discussion pending review", draft)
+            self.assertNotIn("/issues/", draft)
+            self.assertNotRegex(draft, atlas.PRIVATE)
+            self.assertIn(question["title"][1], draft)
+            self.assertIn(question["title"][0], draft)
+            linked = research.draft(question | {"issue": 113}, self.refs, self.plates, slots)
+            self.assertIn(research.REPO + "/issues/113)", linked)
+            for lang in ("en", "zh"):
+                link = f"{research.WEB}research/?lang={lang}#{question['id']}"
+                self.assertIn(link, linked)
+                self.assertNotIn(link, draft)
+            self.assertNotIn("pending review", linked)
+        repeated = {k: v | {"issue": 113} for k, v in self.questions.items()}
+        with self.assertRaisesRegex(ValueError, "discussion"):
+            self.validate(repeated)
+
+    def test_active_topics_match_both_directories(self):
+        for lang, page in [("zh", "README.zh-CN.md"), ("en", "README.md")]:
+            text = (research.RESEARCH / page).read_text(encoding="utf-8")
+            for key, q in self.questions.items():
+                if q["issue"] is None:
+                    continue
+                with self.subTest(lang=lang, topic=key):
+                    rows = [row for row in text.splitlines() if row.startswith(f"| [{key}]")]
+                    self.assertEqual(len(rows), 1)
+                    self.assertIn(f"({research.WEB}research/?lang={lang}#{key})", rows[0])
+                    self.assertIn(f"[#{q['issue']}]({research.REPO}/issues/{q['issue']})", rows[0])
+                    self.assertIn(q["title"][int(lang == "en")], rows[0])
+
+    def test_public_bundle_is_offline_and_in_sync(self):
+        files = research.build(self.catalog, True, atlas.PRIVATE)
+        self.assertEqual(set(files), {"research/" + x for x in (*research.STATIC, "records.js")})
+        page = (atlas.ATLAS / "research/index.html").read_text(encoding="utf-8")
+        self.assertIn("form-action 'none'", page)
+        self.assertNotRegex(page, r'<(?:script|link|img) [^>]*(?:src|href)="https?:')
+        self.assertNotIn("<form", page)
+        raw = (atlas.ATLAS / "research/records.js").read_text(encoding="utf-8")
+        self.assertNotRegex(raw, atlas.PRIVATE)
+        payload = json.loads(raw.removeprefix("window.OPEN_RESEARCH = ").strip().removesuffix(";"))
+        self.assertEqual(payload["questions"], list(self.questions.values()))
+        studio = (research.STUDIO / "index.html").read_text(encoding="utf-8")
+        topics = json.loads(
+            re.search(r'id="research-links" type="application/json">(.*?)</script>', studio)[1]
+        )
+        self.assertEqual([r["id"] for r in topics], [k for k, v in self.questions.items() if "studio" in v])
+
+    def test_duplicate_keys_and_stale_drafts_are_errors(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "sample.json"
+            path.write_text('{"issue": null, "issue": 1}', encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "Duplicate"):
+                research.read(path)
+            with self.assertRaises(ValueError):
+                research.emit(path, "unrelated", True)
+            self.assertIn("null", path.read_text(encoding="utf-8"))
