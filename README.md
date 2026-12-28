@@ -73,7 +73,7 @@ In the film model, the upper terrace sits **5.20 m** above ground. The column ba
 
 [Check the 52 cm rise](https://kelaocai.github.io/tiantan/research/?lang=en&compare=upper.floor#QN-001) · [Inspect the 2 mm gap](https://kelaocai.github.io/tiantan/research/?lang=en&compare=floor.tread#QN-001) · [Overlay the eave plans](https://kelaocai.github.io/tiantan/research/?lang=en&compare=lower#QN-003)
 
-Help check [the height of the steps](https://kelaocai.github.io/tiantan/research/?lang=en#QN-001), [two conflicting totals for the Circular Mound](https://kelaocai.github.io/tiantan/research/?lang=en#QN-002) or [a ceiling tentatively dated to 1945](https://kelaocai.github.io/tiantan/research/?lang=en#QN-006). A drawing number, page or archive reference can help even if you cannot share the image.
+Help check [the height of the steps](https://kelaocai.github.io/tiantan/research/?lang=en#QN-001), [two conflicting totals for the Circular Mound](https://kelaocai.github.io/tiantan/research/?lang=en#QN-002) or [a ceiling photograph dated to around 1945](https://kelaocai.github.io/tiantan/research/?lang=en#QN-006). [Point to a detail in a photograph](https://kelaocai.github.io/tiantan/research/?lang=en&region=F127.7e9a0b5e7efe.1136.720.696.522#QN-005) and share the view. A page or drawing number helps even when the image is restricted.
 
 **[Explore the evidence and contribute](https://kelaocai.github.io/tiantan/research/?lang=en)** · [All six discussions](research/README.md) · [How the model uses historical evidence](docs/EVIDENCE.en.md)
 

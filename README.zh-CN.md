@@ -73,7 +73,7 @@ python3 -m gujian inspect examples/assembly.mp4 --showcase -o renders/review
 
 [复算 52 厘米](https://kelaocai.github.io/tiantan/research/?lang=zh&compare=upper.floor#QN-001) · [查看 2 毫米差值](https://kelaocai.github.io/tiantan/research/?lang=zh&compare=floor.tread#QN-001) · [叠看两版檐线](https://kelaocai.github.io/tiantan/research/?lang=zh&compare=lower#QN-003)
 
-欢迎查证[殿前的高差](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-001)、[圜丘通高的两种记载](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-002)或[一张约摄于 1945 年的天花照片拍在哪里](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-006)。原图不便公开，提供图号、页码或馆藏号也很有帮助。
+欢迎查证[殿前的高差](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-001)、[圜丘通高的两种记载](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-002)或[一张约摄于 1945 年的天花照片拍在哪里](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-006)。可以[在照片上选一处细节](https://kelaocai.github.io/tiantan/research/?lang=zh&region=F127.7e9a0b5e7efe.1136.720.696.522#QN-005)分享给别人。原图不便公开，提供图号、页码或馆藏号也很有帮助。
 
 **[进入开放考据，整理一条线索](https://kelaocai.github.io/tiantan/research/?lang=zh)** · [六个课题与讨论](research/README.zh-CN.md) · [模型怎样使用史料](docs/EVIDENCE.md)
 
