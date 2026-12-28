@@ -23,6 +23,7 @@ The baseline has 91 shots, 20 chapters, 14,400 frames, 196 subtitle cues and 61 
 ```sh
 python3 -m unittest discover -s tests -p 'test_gujian*.py' -v
 python3 -m unittest discover -s tests -p 'test_showcase.py' -v
+python3 -m unittest discover -s tests -p 'test_progressive.py' -v
 python3 -m gujian check examples/pavilion
 python3 -m gujian check examples/bracket
 ```
@@ -44,6 +45,12 @@ Look for a paused frame, the requested frame 105, seven unique film IDs and `pav
 During the toolkit migration we compared with `131807a`. All 91 shot plans matched under equal cache conditions. The scene, texture and sky data, the three-clip demo and its subtitles were byte-identical. Re-rendering one 960 × 540 frame per shot at `frames // 2` with text on produced 91 matching PNG pairs. Six additional clean comparisons used frame 74 of shots 2, 54, 55, 57, 60 and 89. These are sampled checks on the same Mac. The remaining frames and other graphics devices were outside this comparison.
 
 A fresh `tt.py blender --verify` at the toolkit revision reopened 66,959 components, 45 packed images and 91 cameras. All 352 sampled times passed. The largest position error was 0.0000304 m. These counts describe the rebuilt source scene. The older public release below has a different mesh breakdown.
+
+## Check rendering and review
+
+The [rendering guide](RENDERING.en.md) includes a one-second Cycles test and an inspection command for the Hall MP4. Install Pillow, FFmpeg with libx264 and ffprobe for the media tests. The unit suite simulates the renderer and exercises real encoding, interruptions, corrupted frames and reference comparisons. Run the separate Blender fixture to verify the near clip hit at frame 6 and the crossing at frame 7.
+
+Open the generated Hall `renders/review/index.html` in Playwright CLI. Run [check-review.js](../tools/viewer/check-review.js) with `playwright-cli run-code --filename=tools/viewer/check-review.js`. Check the 360 frames, 14 key poses, bilingual link to frame 105 and mobile layout.
 
 ## Check both languages
 
