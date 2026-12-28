@@ -6,7 +6,9 @@
 
 **[Explore the motifs](https://kelaocai.github.io/tiantan/motifs/?lang=en)** · [Read the notes and sources](motifs/README.en.md)
 
-Start with [the hall in 1900 and 2024](https://kelaocai.github.io/tiantan/?lang=en#A02+E119), [carved spouts](https://kelaocai.github.io/tiantan/?lang=en#F127+F124) or [gilded pillars](https://kelaocai.github.io/tiantan/?lang=en#I006+I008). The 111 notes cite 82 source pages. View 39 plates here and follow the other links to their publishers. Different crops, prints and frames in a sequence may share a source.
+**[Guangxu reconstruction · archival research supplement](QING-REBUILD.en.md)** (works register, ritual diagrams and the reported 1894 drawings)
+
+Start with [the hall in 1900 and 2024](https://kelaocai.github.io/tiantan/?lang=en#A02+E119), [carved spouts](https://kelaocai.github.io/tiantan/?lang=en#F127+F124) or [gilded pillars](https://kelaocai.github.io/tiantan/?lang=en#I006+I008). The 112 notes cite 82 source pages. View 39 plates here and follow the other links to their publishers. Different crops, prints and frames in a sequence may share a source.
 
 Unzip the download and open `index.html` offline. Filter by subject, ID or keyword. Pick Compare on two plates, click to zoom and drag to pan.
 
@@ -603,6 +605,10 @@ The outer stairways are farther apart on the south side. Use P19 to check orient
 **[M04 · Post caps and water spouts](https://kelaocai.github.io/tiantan/?lang=en#M04) · 940 × 639 px · [Source](https://www.sohu.com/a/1006959531_121124715)**
 
 Compare the three motifs and fret borders with the side and top views of the corresponding outlets. Check S02 and S03.
+
+**[M05 · Guangxu rebuilding · supplementary works specifications, first page](https://kelaocai.github.io/tiantan/?lang=en#M05) · 568 × 871 px · [Source](https://www.sohu.com/a/1006959531_121124715)**
+
+Figure 18 in the published excerpt of Cao Peng’s Temple of Heaven, original held by the National Library of China. The page records columns, gallery depths and bracket specifications. It is not the reported 1894 design drawing or a present-day survey. Check the complete original and units.
 
 **[P19 · Aerial plan of the enclosure](https://kelaocai.github.io/tiantan/?lang=en#P19) · 792 × 1161 px · [Source](https://www.thepaper.cn/newsDetail_forward_6948987)**
 
