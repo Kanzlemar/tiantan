@@ -116,9 +116,12 @@
       info.append(create('h4',rows.length?t('对读原文','Compare the publications'):t('这段高差还缺直接证据','This interval needs direct evidence')));
       let note=t('所列原文谈及相应部位，起止点和取整口径仍需核对。','The sources discuss this part of the building. Their endpoints and rounding still need checking.');
       if (!rows.length) note=t('已核对的资料未单列这两个端点的高差。欢迎提供注明两端标高和统一零点的剖面。','The sources checked so far do not give this interval. A survey showing both levels against one datum would help.');
+      if (!mound && span==='ground.upper') note=t('另有同一机构 2019 年 4 月的文章也写 6 米。重复刊载不能证明有多次独立测量。起止点和取整方式待核。','An April 2019 article by the same authority also gives 6 m. Repetition does not establish independent measurements. Endpoints and rounding remain open.');
+      if (!mound && span==='ground.tip') note=t('天坛公园的约 38 米包括坛与殿。另一篇介绍写“殿高 38 米”，未说明从哪里量起，不能再加一次坛高。','The park’s estimate of 38 m includes the terraces. Another account gives 38 m for the hall without specifying a starting point. Adding the terraces again is unwarranted.');
       if (span==='floor.tread') note=t('2 毫米是两套建模取值之间的差距。最上一级踏面不含另绘的铺面。实物高差待测。','This 2 mm gap comes from separate modelling choices. The tread excludes the additional paving. The real rise is unknown.');
       if (mound && span==='ground.upper') note=t('两种通高相差 54 厘米。分层数值相加得到 5.17 米。转引的 5.71 米需复查《天坛志》2006 年版第 30–31 页。','The totals differ by 54 cm. The tiers add to 5.17 m. Check the quoted 5.71 m against the 2006 gazetteer, pp. 30–31.');
       info.append(create('p',note));
+      if (!mound && ['ground.upper','ground.tip'].includes(span)) info.append(citation('APRIL'));
       for (const row of rows) {
         const item=create('div',null,'pair-row');
         const value=(row.type==='approximate'?'≈ ':'')+row.metres+' m';
