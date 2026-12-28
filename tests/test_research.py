@@ -281,14 +281,17 @@ class ResearchTests(unittest.TestCase):
 
     def test_drafts_and_explicit_discussion_switch(self):
         slots = self.validate(self.questions)
+        details = research.read(research.RESEARCH / "details.json")
         for question in self.questions.values():
-            draft = research.draft(question | {"issue": None}, self.refs, self.plates, slots)
+            draft = research.draft(question | {"issue": None}, self.refs, self.plates, slots, details)
             self.assertIn("Discussion pending review", draft)
             self.assertNotIn("/issues/", draft)
+            self.assertNotIn("&region=", draft)
+            self.assertNotIn("&compare=", draft)
             self.assertNotRegex(draft, atlas.PRIVATE)
             self.assertIn(question["title"][1], draft)
             self.assertIn(question["title"][0], draft)
-            linked = research.draft(question | {"issue": 113}, self.refs, self.plates, slots)
+            linked = research.draft(question | {"issue": 113}, self.refs, self.plates, slots, details)
             self.assertIn(research.REPO + "/issues/113)", linked)
             for lang in ("en", "zh"):
                 link = f"{research.WEB}research/?lang={lang}#{question['id']}"
@@ -312,6 +315,61 @@ class ResearchTests(unittest.TestCase):
                     self.assertIn(f"[#{q['issue']}]({research.REPO}/issues/{q['issue']})", rows[0])
                     self.assertIn(q["title"][int(lang == "en")], rows[0])
 
+    def test_examples_in_guides_and_published_discussions_match_the_previews(self):
+        details = research.read(research.RESEARCH / "details.json")
+        for lang, page in [("zh", "README.zh-CN.md"), ("en", "README.md")]:
+            guide = (research.RESEARCH / page).read_text(encoding="utf-8")
+            home = (research.ROOT / page).read_text(encoding="utf-8")
+            for key, q in self.questions.items():
+                if not q["issue"]:
+                    continue
+                issue = (research.RESEARCH / "issues" / (key + ".md")).read_text(encoding="utf-8")
+                if key in ("QN-001", "QN-002", "QN-003"):
+                    self.assertIn(f"?lang={lang}&compare=", issue)
+                    continue
+                if key not in ("QN-004", "QN-005", "QN-006"):
+                    continue
+                plate = q["plates"][0]
+                item = details[plate]
+                area = ".".join([plate, item["version"], *map(str, item["box"])])
+                target = f"{research.WEB}research/?lang={lang}&region={area}#{key}"
+                self.assertIn(target, issue)
+                self.assertIn(target, guide)
+                if key == "QN-005":
+                    self.assertIn(target, home)
+
+    def test_citable_details_are_pinned_to_credited_previews(self):
+        areas = research.read(research.RESEARCH / "details.json")
+        selected = research.photo_details(self.questions, self.plates, areas, atlas.PRIVATE)
+        self.assertTrue({"E117", "E119", "E125", "E171", "F120", "F126", "F127", "I007", "I008"} <= set(selected))
+        for key, area in selected.items():
+            image = self.plates[key]["image"]
+            self.assertEqual(area["version"], image["imagesHash"][:12])
+            self.assertNotEqual(area["version"], image["thumbsHash"][:12])
+            self.assertTrue(image["licenseUrl"] and image["author"])
+        self.assertNotIn("C33", selected)
+        self.assertNotIn("C34", selected)
+
+    def test_detail_rejects_foreign_images_stale_versions_and_invalid_coordinates(self):
+        row = research.read(research.RESEARCH / "details.json")["F127"]
+
+        def checked(item, key="F127"):
+            return research.photo_details(self.questions, self.plates, {key: item}, atlas.PRIVATE)
+
+        for key in ("C33", "F125", "I006", "../I007"):
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                checked(row, key)
+        for box in ([True, 0, 96, 72], [0, 1.5, 96, 72], [-1, 0, 96, 72], [0, -1, 96, 72],
+                    [0, 0, 96, 71], [0, 0, 4, 3], [0, 0, 9600, 7200],
+                    [1953, 0, 96, 72], [0, 1465, 96, 72], [96, 72]):
+            with self.subTest(box=box), self.assertRaises(ValueError):
+                checked(row | {"box": box})
+        checked(row | {"box": [1952, 1464, 96, 72]})
+        for invalid in ({"version": "000000000000"}, {"label": ["缺英文", ""]},
+                        {"label": ["<b>", "test"]}, {"origin": "unreviewed"}):
+            with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                checked(row | invalid)
+
     def test_public_bundle_is_offline_and_in_sync(self):
         files = research.build(self.catalog, True, atlas.PRIVATE)
         self.assertEqual(set(files), {"research/" + x for x in (*research.STATIC, "records.js")})
@@ -323,6 +381,8 @@ class ResearchTests(unittest.TestCase):
         self.assertNotRegex(raw, atlas.PRIVATE)
         payload = json.loads(raw.removeprefix("window.OPEN_RESEARCH = ").strip().removesuffix(";"))
         self.assertEqual(payload["questions"], list(self.questions.values()))
+        self.assertEqual(payload["details"], research.read(research.RESEARCH / "details.json"))
+        self.assertIn('src="detail.js"', page)
         studio = (research.STUDIO / "index.html").read_text(encoding="utf-8")
         topics = json.loads(
             re.search(r'id="research-links" type="application/json">(.*?)</script>', studio)[1]
