@@ -635,7 +635,9 @@ SOFTWARE.
   }
   function movieIndex() {
     const reel=root.userData.reel;
-    return Math.min(reel.eyes.length,1+Math.floor(film.currentTime*reel.fps));
+    // A seek to 104/24 can be reported as 4.333333 s. Allow just one
+    // microsecond of timestamp truncation, without rounding to the nearest frame.
+    return Math.min(reel.eyes.length,1+Math.floor((film.currentTime+1e-6)*reel.fps));
   }
   function movieTime() {
     if (dialog.open && !film.error)
