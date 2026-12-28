@@ -22,6 +22,8 @@
     open:['现有材料还不能回答，欢迎提供线索。','Available evidence does not settle the question. New sources are welcome.']
   };
   let en = params.get('lang') !== 'zh', current, mode, sharing;
+  const comparison = window.comparisonPlate && window.OPEN_RESEARCH.comparisons && window.evidenceComparison;
+  let selectedPair, measurement;
   const resolve = () => questions.find(q => q.id === location.hash.slice(1)) || questions[0];
   const atlasURL = id => '../index.html?lang=' + locale() + (id ? '#' + id : '');
   const motifURL = id => '../motifs/index.html?lang=' + locale() + (id ? '#' + id : '');
@@ -162,18 +164,39 @@
   function illustration(q) {
     $('figure-id').replaceChildren(q.id, node('span','  /  '+say('图解与对照','Visual study')));
     const canSwitch = q.dimensions && q.plates.length >= 2;
+    const comparable = comparison && window.OPEN_RESEARCH.comparisons[q.id];
+    const labels = {diagram:say('模型示意','Diagram'), photos:say('实拍对照','Photographs'),
+      compare:q.id==='QN-003'?say('檐线对读','Compare roofs'):say('标高对读','Compare levels')};
     $('modes').replaceChildren();
-    if (canSwitch) {
-      for (const name of ['diagram','photos']) {
-        const b = node('button',name==='diagram' ? say('模型示意','Diagram') : say('实拍对照','Photographs'));
+    if (canSwitch || comparable) {
+      for (const name of ['diagram',...(comparable?['compare']:[]),...(canSwitch?['photos']:[])]) {
+        const b = node('button',labels[name]);
         b.dataset.mode = name;
         b.setAttribute('aria-pressed',String(mode === name));
-        b.onclick = () => { mode = name; illustration(q); $('modes').querySelector('[aria-pressed=true]').focus({preventScroll:true}); };
+        b.onclick = () => {
+          mode = name;
+          savePair(null);
+          illustration(q);
+          $('modes').querySelector('[aria-pressed=true]').focus({preventScroll:true});
+        };
         $('modes').append(b);
       }
     }
-    if (mode === 'photos') photoPair(q);
+    measurement = '';
+    if (mode === 'compare') comparison.show($('visual'),$('caption'),q,en,selectedPair,(key,summary)=>{
+      selectedPair=key;
+      measurement=summary;
+      savePair(key);
+    });
+    else if (mode === 'photos') photoPair(q);
     else window.drawSection($('visual'), $('caption'), q, en, questions);
+  }
+  function savePair(key) {
+    if (file) return;
+    const url=new URL(location.href);
+    if (key) url.searchParams.set('compare',key);
+    else url.searchParams.delete('compare');
+    if (url.href!==location.href) history.replaceState(null,'',url);
   }
   function notes(q) {
     $('claims').replaceChildren();
@@ -212,7 +235,12 @@
   }
   function render(focus=false) {
     const q = resolve();
-    if (current !== q) mode = q.dimensions ? 'diagram' : 'photos';
+    if (current !== q) {
+      const key=new URLSearchParams(location.search).get('compare');
+      selectedPair=(!file || !current) && comparison?.valid(q.id,key) ? key : null;
+      mode = selectedPair ? 'compare' : q.dimensions ? 'diagram' : 'photos';
+      if (!selectedPair) savePair(null);
+    }
     if ($('draft').open) $('draft').close();
     current = q;
     setMenu(false);
@@ -238,11 +266,16 @@
   function draftText() {
     const q = current;
     const parts = ['# '+q.id+' · '+text(q.title), text(q.period)+' · '+text(status[q.status])];
+    const query = measurement ? '&compare='+selectedPair : '';
+    const reader = 'https://kelaocai.github.io/tiantan/research/?lang='+locale()+query+'#'+q.id;
+    if (measurement) {
+      parts.push(say('模型复算，实物待核','Model calculation · survey evidence needed')+'\n\n'+measurement);
+      if (!sharing && q.issue) parts.push(reader);
+    }
     if (sharing) {
       parts.push(text(q.summary),...q.needs.map(a=>'- '+text(a)));
       // Only reviewed topics use the canonical online reader, even from the offline atlas.
-      if (q.issue)
-        parts.push('https://kelaocai.github.io/tiantan/research/'+hashURL(q.id));
+      if (q.issue) parts.push(reader);
       else parts.push(repo);
     } else {
       const details = Object.fromEntries(fields.map(k=>[k,$(k).value.trim()]));
