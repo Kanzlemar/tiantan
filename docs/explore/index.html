@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="source-revision" content="main">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Lift the glazed roof of the Hall of Prayer, inspect individual joints and compare a programmable timber pavilion.">
+<title>Gujian · Assembly studio</title>
+<link rel="stylesheet" href="studio.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <symbol id="hall-icon" viewBox="0 0 24 24"><path d="M12 2v2M5 9q4-1 7-5 3 4 7 5H5Zm3 0v2l-5 2h18l-5-2V9M7 13v2l-5 2h20l-5-2v-2M5 17v4m5-4v4m4-4v4m5-4v4M3 21h18"/></symbol>
+    <symbol id="pavilion-icon" viewBox="0 0 24 24"><path d="M12 3v2M2 10q3 2 10-5 7 7 10 5l-2 3H4ZM6 13v7m12-7v7m-9-7v7m6-7v7M3 21h18"/></symbol>
+    <symbol id="bracket-icon" viewBox="0 0 24 24"><path d="M2 3h20l-2 3H4ZM5 6v3l3 3h8l3-3V6M9 6v3h6V6M4 12h16l-3 4H7ZM9 16v4h6v-4M8 21h8"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M7 4.5 19 12 7 19.5Z" fill="currentColor"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></symbol>
+    <symbol id="eye" viewBox="0 0 24 24"><path d="M2 12Q12-2 22 12 12 26 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="hidden" viewBox="0 0 24 24"><path d="M4 4l16 16M2 12q3-4 5-5m4-2q6 0 11 7l-3 4m-4 2Q8 20 2 12"/></symbol>
+    <symbol id="zoom-in" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="zoom-out" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="home" viewBox="0 0 24 24"><path d="M5 9a8 8 0 1 1 0 7M4 4v6h6"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+    <symbol id="layers" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="camera" viewBox="0 0 24 24"><path d="M3 7h5l1-3h6l1 3h5v13H3Z"/><circle cx="12" cy="13" r="4"/></symbol>
+  </defs>
+</svg>
+<header>
+  <div class="wordmark">
+    <svg class="seal" viewBox="0 0 42 42" aria-hidden="true"><path d="M8 13h26M12 9v9h18V9M21 6v17M7 22h28M12 22v12h18V22M16 30v-4h10v4"/></svg>
+    <span>Gujian</span>
+    <small data-text="studio">Assembly studio</small>
+  </div>
+  <nav id="switcher">
+    <button id="hall"><svg><use href="#hall-icon"/></svg><span data-text="hall">Temple of Heaven</span></button>
+    <button id="bracket"><svg><use href="#bracket-icon"/></svg><span data-text="bracket">Dougong</span></button>
+    <button id="pavilion"><svg><use href="#pavilion-icon"/></svg><span data-text="pavilion">Pavilion</span></button>
+  </nav>
+  <div class="actions">
+    <button id="language">中文</button>
+    <a id="save" class="button" download><svg><use href="#download"/></svg><span data-text="download">Get GLB</span></a>
+  </div>
+</header>
+<main>
+  <section class="stage" id="stage">
+    <canvas id="canvas" tabindex="0" aria-label="3D model"></canvas>
+    <div class="views">
+      <svg><use href="#camera"/></svg>
+      <select id="view"></select>
+    </div>
+    <button id="panel-toggle" aria-expanded="false" aria-controls="inspector">
+      <svg><use href="#layers"/></svg><span data-text="layers">Layers</span>
+    </button>
+    <div id="zoom">
+      <button id="reset"><svg><use href="#home"/></svg></button>
+      <button id="closer"><svg><use href="#zoom-in"/></svg></button>
+      <button id="farther"><svg><use href="#zoom-out"/></svg></button>
+      <button id="full"><svg><use href="#expand"/></svg></button>
+    </div>
+    <div id="status" role="status"><span data-text="loading">Preparing the model…</span></div>
+    <div class="dock">
+      <button id="playback"><svg><use href="#play"/></svg></button>
+      <div class="track">
+        <div class="ruler"><span data-text="closed">Assembled</span><output id="percent" for="amount">0%</output><span data-text="open">Separated</span></div>
+        <input id="amount" type="range" min="0" max="100" step="0.5" value="0">
+      </div>
+    </div>
+    <div class="tip" id="tip" data-text="tip">Drag to orbit · Scroll to zoom · Click a part to inspect</div>
+    <div id="selection" hidden>
+      <button id="clear"><svg><use href="#close"/></svg></button>
+      <span id="sel-kind"></span>
+      <strong id="sel-title"></strong>
+      <div id="dimensions" hidden></div>
+      <div id="sel-meta"></div>
+      <code id="sel-id"></code>
+      <button id="focus"></button>
+      <button id="detail" hidden></button>
+      <a id="reference" target="_blank" rel="noopener" hidden></a>
+    </div>
+  </section>
+  <aside id="inspector">
+    <button id="hide-panel"><svg><use href="#close"/></svg></button>
+    <div class="intro">
+      <div class="caption" id="catalog"></div>
+      <h1 id="title"></h1>
+      <p id="summary"></p>
+      <div id="study">
+        <button id="strip"></button>
+        <button id="era"></button>
+      </div>
+      <p id="era-note" hidden></p>
+      <div id="stories" hidden>
+        <button id="watch"><svg><use href="#play"/></svg><span data-text="watch">Watch 15 s</span></button>
+        <button id="inspect-bracket"></button>
+      </div>
+      <div id="members" hidden></div>
+    </div>
+    <div class="controls">
+      <div class="section-title"><h2 data-text="layers">Layers</h2><button id="all" data-text="all">Show all</button></div>
+      <div id="rows"></div>
+      <p class="explain" data-text="explain">Select a row to isolate it. Use the eye to hide a layer.</p>
+    </div>
+    <div class="credits"><a id="docs" href="https://github.com/kelaocai/tiantan" target="_blank" rel="noopener" data-text="source">Source &amp; guide ↗</a><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0 ↗</a>
+      <small>© kelaocai &amp; Tiantan contributors</small></div>
+  </aside>
+</main>
+<dialog id="film-dialog" aria-labelledby="film-title">
+  <div class="film-header">
+    <strong id="film-title" data-text="filmTitle">Under the blue tiles</strong>
+    <button id="close-film"><svg><use href="#close"/></svg></button>
+  </div>
+  <video id="film" data-src="../../examples/assembly.mp4" muted loop playsinline controls preload="none"></video>
+  <div class="film-footer">
+    <span id="film-status" role="status"></span>
+    <button id="to-frame" disabled data-text="toFrame">Explore this frame in 3D</button>
+  </div>
+</dialog>
+<noscript>Enable JavaScript to view the model. 浏览模型需要启用 JavaScript。</noscript>
+<!-- local model -->
+<script src="three.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

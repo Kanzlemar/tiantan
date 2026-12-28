@@ -2,7 +2,7 @@
 
 **简体中文** · [English](TESTS.en.md)
 
-[首页](../README.md) / [剪辑手册](EDITING.md) / [贡献指南](../CONTRIBUTING.md)
+[首页](../README.zh-CN.md) / [剪辑手册](EDITING.md) / [贡献指南](../CONTRIBUTING.md)
 
 以下是基准工程的复查方法与一次实测结果。验证分成时间线、媒体、几何与资料四部分。通过技术检查并不能证明复原中的历史判断正确。
 
@@ -17,6 +17,33 @@ python3 tt.py desk
 ```
 
 基准工程有 91 镜、20 章、14,400 帧、196 条镜内字幕，公开文献表 61 项。`demo` 的剪辑单依次取 77、96、84 帧，共 257 帧，每声道 514,000 个采样点。示例原片各有 168 帧，只有一条视频流。安装 FFmpeg 后，单元测试还会解码样例并核对完整镜头之间插入 1 帧、2 帧短段的时码。
+
+## 独立检查工具包
+
+```sh
+python3 -m unittest discover -s tests -p 'test_gujian*.py' -v
+python3 -m unittest discover -s tests -p 'test_showcase.py' -v
+python3 -m gujian check examples/pavilion
+python3 -m gujian check examples/bracket
+```
+
+默认六角亭有 40 件、61 处连接。七件斗栱有六处顺序连接。对照[手册](TOOLKIT.md)检查示例，把生成的 HTML 移出仓库后断网打开，下载 GLB，与 HTML 旁的模型逐字节比对。在[装配台](explore/index.html)的整殿和分件视图中点选同一件斗栱，核对原片编号。维护源数据时，要检查七个特写编号都出现在网页的 39,294 个实例里。
+
+可选的[浏览器检查](../tools/viewer/check-studio.js)需要 Playwright CLI 和支持 WebGL 2、H.264 的 Chrome。用[手册](TOOLKIT.md)末尾的发布命令生成 `work/site`，在一个终端运行 `python3 -m http.server 8010 --bind 127.0.0.1 --directory work/site`。在另一个终端从仓库根目录运行以下命令。检查在线版本时，把网址换成正式装配台地址。
+
+```sh
+playwright-cli -s=tiantan-check open http://127.0.0.1:8010/ --browser=chrome
+playwright-cli -s=tiantan-check run-code --filename=tools/viewer/check-studio.js
+playwright-cli -s=tiantan-check close
+```
+
+确认输出中有暂停帧、指定的第 105 帧、七个不重复的原片编号和 `pavilion: OK`。检查结束后在第一个终端按 Ctrl+C 停止服务。
+
+## 对照原片
+
+工具包接入时与 `131807a` 做过一次对照。在相同缓存条件下，91 镜的重建计划一致。场景、贴图、天空数据、三镜样片和字幕逐字节一致。每镜取 `frames // 2` 的中间帧，在 960 × 540 下带字重渲，91 对 PNG 全部一致。另对第 2、54、55、57、60、89 镜的第 74 帧做了六组无字对照。以上为同一台 Mac 上的抽帧检查，其余帧及其他图形设备未纳入此次对照。
+
+接入工具包后从干净副本运行 `tt.py blender --verify`，重新打开了 66,959 个构件、45 张内嵌贴图和 91 台相机。352 个采样时点全部通过，最大位置误差为 0.0000304 米。这里的数量对应当前源码生成的场景，与下文旧版公开模型的构件拆分方式有差异。
 
 ## 中英文复查
 
