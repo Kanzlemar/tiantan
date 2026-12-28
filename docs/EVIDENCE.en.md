@@ -6,6 +6,9 @@
 
 A figure may be a design target, a survey measurement, a historical unit or a later symbolic interpretation. Each shot’s `shot.json` lists source IDs and locations. `text.json` holds the three short lines shown on screen. The notes below explain how this project handles differences between accounts.
 
+
+For historic reconstruction records and the reported 1894 drawings, see the [archival research supplement](atlas/QING-REBUILD.en.md).
+
 ## Square and round halls
 
 The Altar of Heaven and Earth was completed in 1420 around the Hall of Great Sacrifice. After the separation of rites in 1530, a Circular Mound was built to the south. Demolition of the old hall, the start of the replacement in Jiajing 21 and its completion in Jiajing 24 are separate events. The reconstruction dates the Hall of Great Offering to 1542–1545, following [Visit Beijing](SOURCES.en.md#ref-v), [Stories of Beijing’s Central Axis](SOURCES.en.md#ref-g) and [Li Zhongyi, `4](SOURCES.en.md#ref-m). A variant date for the northern altar in `3 of Li’s paper was set aside for this purpose.
