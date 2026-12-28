@@ -23,6 +23,7 @@ python3 tt.py desk
 ```sh
 python3 -m unittest discover -s tests -p 'test_gujian*.py' -v
 python3 -m unittest discover -s tests -p 'test_showcase.py' -v
+python3 -m unittest discover -s tests -p 'test_progressive.py' -v
 python3 -m gujian check examples/pavilion
 python3 -m gujian check examples/bracket
 ```
@@ -44,6 +45,12 @@ playwright-cli -s=tiantan-check close
 工具包接入时与 `131807a` 做过一次对照。在相同缓存条件下，91 镜的重建计划一致。场景、贴图、天空数据、三镜样片和字幕逐字节一致。每镜取 `frames // 2` 的中间帧，在 960 × 540 下带字重渲，91 对 PNG 全部一致。另对第 2、54、55、57、60、89 镜的第 74 帧做了六组无字对照。以上为同一台 Mac 上的抽帧检查，其余帧及其他图形设备未纳入此次对照。
 
 接入工具包后从干净副本运行 `tt.py blender --verify`，重新打开了 66,959 个构件、45 张内嵌贴图和 91 台相机。352 个采样时点全部通过，最大位置误差为 0.0000304 米。这里的数量对应当前源码生成的场景，与下文旧版公开模型的构件拆分方式有差异。
+
+## 渲染和审片验收
+
+[渲染手册](RENDERING.md)提供了一秒的 Cycles 测试场景和祈年殿 MP4 检查命令。媒体测试需要 Pillow、带 libx264 的 FFmpeg 和 ffprobe。单元测试模拟渲染器，实际执行编码、中断续跑、损坏检测和基准帧比对。另用 Blender 运行测试场景，检查第 6 帧近裁剪遮挡和第 7 帧相机穿越。
+
+在 Playwright CLI 中打开祈年殿短片生成的 `renders/review/index.html`，执行 `playwright-cli run-code --filename=tools/viewer/check-review.js`。用[浏览器检查脚本](../tools/viewer/check-review.js)核对 360 帧、14 个关键时刻、第 105 帧中英文链接和手机布局。
 
 ## 中英文复查
 

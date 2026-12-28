@@ -12,6 +12,9 @@ license-files = ["LICENSE", "LICENSE-CONTENT*.md", "docs/explore/THREE.txt"]
 authors = [{name = "Tiantan contributors"}]
 dependencies = []
 
+[project.optional-dependencies]
+media = ["Pillow>=10.2,<13"]
+
 [project.urls]
 Repository = "https://github.com/kelaocai/tiantan"
 Demo = "https://kelaocai.github.io/tiantan/explore/"
@@ -20,9 +23,10 @@ Demo = "https://kelaocai.github.io/tiantan/explore/"
 gujian = "gujian.cli:main"
 
 [tool.setuptools]
-packages = ["gujian", "gujian.web"]
+packages = ["gujian", "gujian.web", "gujian.rendering"]
 package-dir = { "gujian.web" = "docs/explore" }
 
 [tool.setuptools.package-data]
 "gujian" = ["bracket.json.gz"]
+"gujian.rendering" = ["*.html"]
 "gujian.web" = ["*.js", "*.css", "*.html", "*.txt", "quanxu_logo.png"]
