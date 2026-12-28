@@ -51,6 +51,20 @@ save(frame, "one-column", animate=True)
 
 六角亭是可调整尺寸和简化斗栱的设计习作。独立的七件斗栱来自原片特写。工具包只检查几何对位，不能用于结构安全判断。
 
+## 边渲染，边审片
+
+第 **105** 帧，镜头钻进檐下。第 **190** 帧，三重屋面已经拉开。第一轮只渲 **14 个关键时刻**，就能看到这两个机位。再补 41 帧，便能用 3 fps 看完 15 秒的运镜。确认节奏后，继续补到 6、12、24 fps。
+
+[![祈年殿离线审片页，可查看关键帧与相邻画面变化曲线](docs/images/render-review.webp)](docs/RENDERING.md)
+
+装好 Pillow、FFmpeg 和 ffprobe 后，可以直接拿仓库里的短片试用，无需启动 Blender。
+
+```sh
+python3 -m gujian inspect examples/assembly.mp4 --showcase -o renders/review
+```
+
+打开 **`renders/review/index.html`**，选中一帧，逐帧看前后变化，或跳到对应的三维机位。[分轮渲染、断点续跑与基准帧比对](docs/RENDERING.md)
+
 ---
 
 <a id="film"></a>

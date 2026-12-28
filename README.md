@@ -51,6 +51,20 @@ save(frame, "one-column", animate=True)
 
 The pavilion is a design study. Its dimensions and simplified brackets are editable. The seven-piece example comes from the documentary’s close-up. The kit checks geometric alignment and makes no structural safety assessment.
 
+## Review the shot as it renders
+
+At frame **105** the camera is under the eaves. At **190** the three roofs are apart. See both in the first **14 key poses**. The next pass adds 41 frames for a 3 fps preview of the full 15 seconds. Resume to fill in 6, 12 and 24 fps.
+
+[![Offline review of the Hall, with key poses and a timeline of image changes](docs/images/render-review.webp)](docs/RENDERING.en.md)
+
+Try the reviewer on the included film with Pillow, FFmpeg and ffprobe. No Blender render is needed.
+
+```sh
+python3 -m gujian inspect examples/assembly.mp4 --showcase -o renders/review
+```
+
+Open **`renders/review/index.html`**. Select a frame, step through its neighbours or open its 3D camera. [Render in passes, resume a job and compare against reference frames](docs/RENDERING.en.md)
+
 <a id="直接下载三维模型"></a>
 
 ## The original Temple of Heaven project
