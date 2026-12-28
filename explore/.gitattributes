@@ -1,0 +1,3 @@
+three.min.js -diff linguist-vendored=true
+models/*.js -diff linguist-generated=true
+assembly.mp4 binary
