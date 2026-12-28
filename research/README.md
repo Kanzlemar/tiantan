@@ -1,0 +1,68 @@
+# Open research · Temple of Heaven
+
+[简体中文](README.zh-CN.md) · [Gujian](../README.md) · [Source catalogue](../docs/SOURCES.en.md) · [Visual atlas](../docs/atlas/README.en.md)
+
+**Can a measured section settle a 52 cm question?** One drawing with a survey date and a common zero could tell us how high the hall floor sits above the terrace. You can help by finding a page, identifying a photograph or checking a calculation. You do not need to run Blender.
+
+[![Terrace and floor levels in the film model, with an enlarged detail of three steps](../docs/images/research-en.jpg)](issues/QN-001.md)
+
+## Choose a question
+
+| Draft | Question | A useful contribution |
+| --- | --- | --- |
+| [QN-001](issues/QN-001.md) | Where do the extra 52 cm come from? | A measured section through the terrace, entrance steps and column bases. |
+| [QN-002](issues/QN-002.md) | Is the Circular Mound 5.17 or 5.71 m high? | The gazetteer edition and page, or a survey with defined endpoints. |
+| [QN-003](issues/QN-003.md) | How far do the three roofs reach? | Eave sections with the column axes, rafter elevations and tile ends. |
+| [QN-004](issues/QN-004.md) | Which bracket dimensions can we verify? | A museum reference for a labelled timber model, including its tier and scale. |
+| [QN-005](issues/QN-005.md) | How does rain pass through a stone dragon? | A repair section or views of both ends of the same spout. |
+| [QN-006](issues/QN-006.md) | Which ceiling was photographed in 1945? | A caption from the negative series or a second view with identifiable framing. |
+
+## Open the reader
+
+Download this branch and open **`docs/atlas/research/index.html`** in a browser. GitHub's file view shows source code. No server or account is needed to read the local pages. The catalogue, diagrams and permitted previews travel together. Following an external source requires a connection.
+
+- Select a level or radius, or switch to photographs. The diagrams show model parameters. Cutaway details are schematic. A radius taken from the building axis differs from an overhang measured from a column.
+- Search by part, shot, archive or plate ID. A filter includes a question when it matches one of its individual claims. A separate note identifies the matching label.
+- Follow **Locate in 3D** for a question with a matching component. The full checkout includes the studio. The smaller atlas ZIP omits the studio. A link in the studio's selection panel returns to the corresponding question.
+- **Share question** copies the public research request. It excludes your notes, attribution and local path.
+
+## Contribute a source
+
+1. Select **Contribute evidence**. Identify an edition, page, drawing, archive number or stable original URL. Say when and where it applies. For dimensions, name the unit, scale, zero and endpoints. For photographs, note the viewpoint and any lens correction you know about.
+2. State which claim changes and what the material cannot establish. A crop and its parent image count as one observation. Cite restricted items without uploading them. Omit private contact details.
+3. Preview the Markdown and copy or save it. Entries stay in memory for this tab, separated by question. Reloading the page discards them. **The reader never posts or creates an issue.** A blank credit omits your name from the research history. A public GitHub contribution still shows your account.
+4. The six [discussion drafts](issues/) are under review. Save a note for the matching discussion, or include the citation in a [documentation PR](../CONTRIBUTING.en.md). Once a thread is linked, add evidence there so the history stays together.
+
+## Read the labels
+
+| Label | What has been established |
+| --- | --- |
+| Verified | The specific quotation, observation or calculation was checked. A verified catalogue entry may still misidentify a building. |
+| Supported | An image or document supports this reconstruction, with detail left to interpretation. |
+| Conflicting accounts | The records differ, or the measurement boundaries may differ. |
+| Inferred | A modelling choice follows from related evidence and awaits direct confirmation. |
+| Open question | The available material does not settle the claim. |
+
+A reviewer checks the original, date, scope, independence and reuse terms before updating an individual claim. Record the decision and date in `history`, with public credit only by request. Preserve superseded readings. A change to geometry, materials or cameras needs separate review with before-and-after frames. [The rebuild research in PR #5](https://github.com/kelaocai/tiantan/pull/5) points to further records. The reported drawing is a lead until the original can be checked.
+
+## Maintain the records
+
+Edit [questions](questions/) using the [schema](schema.json). Pairs are `[Chinese, English]` as in the atlas. Keep IDs stable. Existing references reuse [sources.json](../sources.json) and [catalog.json](../docs/atlas/catalog.json). Add only missing sources to [references.json](references.json). When a question uses plates, put two licensed previews first. Additional records may be links only.
+
+Keep `issue` null until the corresponding discussion is approved and exists. Then set its numeric ID. The build generates bilingual drafts, the reader data and the studio index without network requests. Do not edit these outputs by hand.
+
+```sh
+python3 tools/atlas.py
+python3 tools/atlas.py --check
+python3 -m unittest discover -s tests -p 'test_research.py' -v
+```
+
+To check a static copy, choose a new empty folder. The second command adds the studio alongside the atlas. The ZIP contains the atlas and reader only.
+
+```sh
+python3 tools/atlas.py --check --site renders/atlas-preview
+python3 tools/showcase/stage_site.py renders/atlas-preview/explore --revision "$(git rev-parse HEAD)"
+python3 -m http.server 8732 --bind 127.0.0.1 --directory renders/atlas-preview
+```
+
+Open `http://127.0.0.1:8732/research/?lang=en#QN-001`. Run [the browser check](../tools/viewer/check-research.js) from that page or the extracted ZIP. It covers both languages, diagram controls, photo credits, filters, drafts and navigation. [Film and toolkit regression checks](../docs/TESTS.en.md) remain separate.
