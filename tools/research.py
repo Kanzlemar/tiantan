@@ -13,6 +13,7 @@ import math
 import re
 import struct
 from datetime import date
+from decimal import Decimal
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -29,7 +30,7 @@ STATUS = {
     "inferred": ["推定", "Inferred"],
     "open": ["待考", "Open question"],
 }
-STATIC = ("index.html", "research.css", "research.js", "section.js")
+STATIC = ("index.html", "research.css", "research.js", "section.js", "compare.js")
 
 
 def check(ok, context):
@@ -166,6 +167,87 @@ def validate_dimensions(key, values, expected):
         check(values["tip"] == 36.8, "Recheck the documented finial height")
     if key == "QN-002":
         check(values["reported"] == 5.71, "Recheck the quoted total")
+
+
+def comparisons(questions, refs, readings):
+    """Keep reported quantities apart from coordinates. Only the latter can be subtracted."""
+
+    def mm(value):
+        exact = Decimal(str(value)) * 1000
+        check(
+            exact.is_finite() and exact > 0 and int(exact) == exact,
+            "Expected a whole millimetre",
+        )
+        return int(exact)
+
+    result = {}
+    check(set(readings) == {"QN-001", "QN-002"}, "Unexpected measurement topic")
+    for key, rows in readings.items():
+        q = questions[key]
+        d = q["dimensions"]
+        points = {"ground": 0}
+        level = 0
+        for name, height in zip(("lower", "middle", "upper"), d["tiers"], strict=True):
+            level += mm(height)
+            points[name] = level
+        if key == "QN-001":
+            points.update(
+                floor=mm(d["floor"]), tread=level + 3 * mm(d["step"]), tip=mm(d["tip"])
+            )
+        cited = {k for claim in q["claims"] for k in claim["refs"]}
+        seen = set()
+        check(isinstance(rows, list) and rows, key)
+        for row in rows:
+            check(set(row) == {"span", "source", "metres", "scope", "type"}, key)
+            span, src = row["span"], row["source"]
+            check(isinstance(span, str) and span.count(".") == 1, key)
+            start, end = span.split(".")
+            check(
+                start in points and end in points and points[start] < points[end], span
+            )
+            check(src in refs and src in cited and (span, src) not in seen, src)
+            seen.add((span, src))
+            check(
+                pair(row["scope"])
+                and row["type"] in ("published", "quotation", "approximate"),
+                src,
+            )
+            value = row["metres"]
+            check(
+                isinstance(value, str)
+                and re.fullmatch(r"[1-9]\d?(?:\.\d{1,3})?", value),
+                src,
+            )
+            if src == "M":
+                check(
+                    row["type"] == "quotation" and mm(value) == mm(d["reported"]), src
+                )
+            if src == "PARK":
+                check(row["type"] == "approximate", src)
+        result[key] = {"levels": points, "readings": rows}
+
+    # Importing the daylight scene pulls in rendering dependencies. Read only the radius literals.
+    design = ast.parse((ROOT / "tools/daylight/hall/design.py").read_bytes())
+    tables = {
+        node.targets[0].id: ast.literal_eval(node.value)
+        for node in design.body
+        if isinstance(node, ast.Assign)
+        and isinstance(node.targets[0], ast.Name)
+        and node.targets[0].id in ("OLD", "ROOFS")
+    }
+    film = questions["QN-003"]["dimensions"]["radii"]
+    check(
+        [row[0] for row in tables["OLD"]] == film, "Check the lighting study baseline"
+    )
+    result["QN-003"] = {
+        "radii": {
+            tier: [mm(r), mm(study[0])]
+            for tier, r, study in zip(
+                ("lower", "middle", "upper"), film, tables["ROOFS"], strict=True
+            )
+        }
+    }
+    return result
 
 
 def validate(questions, atlas, motifs, refs, private, dims):
@@ -331,12 +413,15 @@ def build(catalogue, check_only, private):
         emit(docs / (key + ".md"), draft(q, refs, atlas, slots), check_only)
     check({p.stem for p in docs.glob("QN-*.md")} == questions.keys(), "Stale discussion draft")
     selected = sorted({m for q in questions.values() for m in q["motifs"]})
+    readings = read(RESEARCH / "readings.json")
+    check(not private.search(js(readings)), "Non-public measurement data")
     records = {
         "questions": list(questions.values()),
         "status": STATUS,
         "refs": refs,
         "shots": slots,
         "profile": profile,
+        "comparisons": comparisons(questions, refs, readings),
         "motifs": {k: motifs[k] for k in selected},
     }
     emit(ATLAS / "research/records.js", "window.OPEN_RESEARCH = " + js(records) + ";\n", check_only)
