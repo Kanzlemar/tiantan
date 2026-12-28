@@ -8,14 +8,14 @@
 
 ## Choose a question
 
-| Record | Question | A useful contribution |
+| Reader and issue | Question | A useful contribution |
 | --- | --- | --- |
-| [QN-001](issues/QN-001.md) | Where do the extra 52 cm come from? | A measured section through the terrace, entrance steps and column bases. |
-| [QN-002](issues/QN-002.md) | Is the Circular Mound 5.17 or 5.71 m high? | Check the 2006 gazetteer, pp. 30–31, or a survey with defined endpoints. |
-| [QN-003](issues/QN-003.md) | How far do the three roofs reach? | Eave sections with the column axes, rafter elevations and tile ends. |
-| [QN-004](issues/QN-004.md) | Which bracket dimensions can we verify? | A label, eave tier and scale for Palace Museum model 资古建 00000745. |
-| [QN-005](issues/QN-005.md) | How does rain pass through a stone dragon? | A repair section or views of both ends of the same spout. |
-| [QN-006](issues/QN-006.md) | Which ceiling appears in this photograph dated to around 1945? | A caption from the negative series or a second view with identifiable framing. |
+| [QN-001](https://kelaocai.github.io/tiantan/research/?lang=en#QN-001) · [#8](https://github.com/kelaocai/tiantan/issues/8) | Where do the extra 52 cm come from? | A measured section through the terrace, entrance steps and column bases. |
+| [QN-002](https://kelaocai.github.io/tiantan/research/?lang=en#QN-002) · [#9](https://github.com/kelaocai/tiantan/issues/9) | Is the Circular Mound 5.17 or 5.71 m high? | Check the 2006 gazetteer, pp. 30–31, or a survey with defined endpoints. |
+| [QN-003](https://kelaocai.github.io/tiantan/research/?lang=en#QN-003) · [#10](https://github.com/kelaocai/tiantan/issues/10) | How far do the three roofs reach? | Eave sections with the column axes, rafter elevations and tile ends. |
+| [QN-004](https://kelaocai.github.io/tiantan/research/?lang=en#QN-004) · [#11](https://github.com/kelaocai/tiantan/issues/11) | Which bracket dimensions can we verify? | A label, eave tier and scale for Palace Museum model 资古建 00000745. |
+| [QN-005](https://kelaocai.github.io/tiantan/research/?lang=en#QN-005) · [#12](https://github.com/kelaocai/tiantan/issues/12) | How does rain pass through a stone dragon? | A repair section or views of both ends of the same spout. |
+| [QN-006](https://kelaocai.github.io/tiantan/research/?lang=en#QN-006) · [#13](https://github.com/kelaocai/tiantan/issues/13) | Which ceiling appears in this photograph dated to around 1945? | A caption from the negative series or a second view with identifiable framing. |
 
 ## Open the reader
 
