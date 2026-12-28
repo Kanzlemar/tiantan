@@ -21,6 +21,12 @@
       "text": ["同一机构 2019 年 9 月的介绍写三层石台高 6 米。北京旅游网写祈谷坛三层高 5.6 米。天坛公园另给出坛殿通高约 38 米，指坛与殿的合计。各文的起止点和取整方式待核。", "A September 2019 article from the same authority gives 6 m for the terraces. Visit Beijing gives 5.6 m. The park’s estimate of 38 m covers the terraces and hall together. The endpoints and rounding of each account need checking."]
     },
     {
+      "status": "conflict",
+      "refs": ["APRIL", "TRAVEL", "PARK"],
+      "heading": ["同是 38 米，起点在哪里？", "What does 38 m include?"],
+      "text": ["公园管理中心 2019 年 4 月的文章先述石台高 6 米，再写殿高 38 米。北京旅游网也将 38 米写在殿的描述中。天坛公园标为坛殿通高约 38 米。前两处没有交代 38 米的起点，不能自行再加坛高。同一机构多次刊文也不能直接算作多次独立实测。", "In April 2019 the park authority lists a 6 m platform and describes the hall as 38 m high. Visit Beijing also gives 38 m in its description of the hall. The park itself gives about 38 m for the combined height. The first two entries leave the starting point unspecified, so adding the platform again would be unjustified. Repeated descriptions do not establish independent surveys."]
+    },
+    {
       "status": "verified",
       "refs": ["TREAD", "STEPS", "HALL", "POST"],
       "heading": ["5.72 米 · 模型殿坪基准", "5.72 m · model floor datum"],
@@ -70,6 +76,10 @@
     {
       "date": "2026-12-29",
       "note": ["把踏面计算与待实测的高差分列，标清比较时排除的铺面。", "Separated the calculated tread height from the unsurveyed rise and excluded the paving explicitly."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["补录 2019 年 4 月的表述，区分“殿高”与“坛殿通高”。", "Added the April 2019 wording and distinguished hall height from combined height."]
     }
   ],
   "issue": 8

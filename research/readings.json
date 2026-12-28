@@ -1,0 +1,17 @@
+{
+  "QN-001": [
+    {"span": "ground.upper", "source": "A", "metres": "5.2", "scope": ["三层殿基合计", "Three terraces together"], "type": "published"},
+    {"span": "ground.upper", "source": "F", "metres": "6", "scope": ["三层汉白玉石台", "Three marble terraces"], "type": "published"},
+    {"span": "ground.upper", "source": "TRAVEL", "metres": "5.6", "scope": ["祈谷坛三层", "Three tiers of the Altar of Prayer"], "type": "published"},
+    {"span": "ground.tip", "source": "A", "metres": "36.8", "scope": ["坛与殿通高", "Overall height"], "type": "published"},
+    {"span": "ground.tip", "source": "PARK", "metres": "38", "scope": ["坛殿通高", "Terraces and hall together"], "type": "approximate"},
+    {"span": "upper.tip", "source": "A", "metres": "31.6", "scope": ["殿高，端点未单列", "Hall height, endpoints unspecified"], "type": "published"}
+  ],
+  "QN-002": [
+    {"span": "ground.upper", "source": "Y", "metres": "5.17", "scope": ["圜丘三层通高", "Combined height of the three tiers"], "type": "published"},
+    {"span": "ground.upper", "source": "M", "metres": "5.71", "scope": ["第一节转引《天坛志》，注⑦", "Gazetteer quoted in §1, note 7"], "type": "quotation"},
+    {"span": "ground.lower", "source": "Y", "metres": "1.67", "scope": ["下层坛高", "Lower tier"], "type": "published"},
+    {"span": "lower.middle", "source": "Y", "metres": "1.63", "scope": ["中层坛高", "Middle tier"], "type": "published"},
+    {"span": "middle.upper", "source": "Y", "metres": "1.87", "scope": ["上层坛高", "Upper tier"], "type": "published"}
+  ]
+}

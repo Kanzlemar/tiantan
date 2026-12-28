@@ -19,6 +19,12 @@
       "refs": ["Y", "M", "MOUND"],
       "heading": ["5.17 米 · 分层复算", "5.17 m · sum of the tiers"],
       "text": ["1.67 + 1.63 + 1.87 = 5.17 米。北京市公园管理中心《圜丘》也列通高 5.17 米。计算可复核，两个出处是否来自独立测量仍待查。", "1.67 + 1.63 + 1.87 = 5.17 m. The park authority also lists 5.17 m. The arithmetic is reproducible. The two accounts may share a survey."]
+    },
+    {
+      "status": "verified",
+      "refs": ["GAZETTEER", "M"],
+      "heading": ["原书检索 · 书目已核，内页待查", "Find the book · catalogue checked, pages needed"],
+      "text": ["可按《天坛志》、北京出版社、2006 年 3 月、ISBN 7200054925 检索，CiNii 书目号 BA78237930。第 30–31 页来自李文注⑦。馆藏书目只用于确认版本，无法证明书中数字。", "Search for 天坛志, Beijing Publishing House, March 2006, ISBN 7200054925, CiNii BA78237930. Pages 30–31 come from Li’s note 7. The catalogue identifies the edition and does not verify those pages."]
     }
   ],
   "needs": [
@@ -45,6 +51,10 @@
     {
       "date": "2026-12-29",
       "note": ["核实李忠义文末注⑦指向的版次和页码，保留原书待核标记。", "Located the edition and pages in Li’s note 7. The original volume still needs checking."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["核对馆藏书目和 ISBN，保留原书内页待查。", "Checked the catalogue and ISBN. The printed pages remain unverified."]
     }
   ],
   "issue": 9

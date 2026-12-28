@@ -8,6 +8,8 @@
 
 先查[开放考据目录](research/README.zh-CN.md)。有对应课题时，记下 `QN-` 编号，在[读图页](https://kelaocai.github.io/tiantan/research/?lang=zh)选择「我有新证据」。请写明原始出处、页码或图号、年代、位置，以及证据支持或质疑的具体判断。高度要注明起止点和单位。可以先保存 Markdown，页面不会代发。
 
+校核高差时，先在[标高对读](https://kelaocai.github.io/tiantan/research/?lang=zh&compare=upper.floor#QN-001)选取两个端点。草稿会附上模型计算式。请在证据栏另列原始单位、测绘零点和图号。
+
 复制草稿后点击「打开议题」，在对应的 GitHub 讨论里粘贴并发布。发帖账号公开。尚在审核的课题请保留草稿，或在资料修订 PR 中附上依据。未经许可的图像只给出处。希望列入贡献记录时，请注明可公开的署名。资料校订和模型改动分开审阅。
 
 ## 给工具包增加构件
