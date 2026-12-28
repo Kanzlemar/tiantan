@@ -314,6 +314,57 @@ class MediaJob(unittest.TestCase):
         self.assertEqual(warnings(9), [dict(frame=2, code="batchTint", value=-8, boundaries=23)])
 
     @unittest.skipUnless(FFMPEG, "ffmpeg required")
+    def test_preview_color_matches_final_and_refreshes_old_cache(self):
+        from PIL.PngImagePlugin import PngInfo
+
+        from gujian.rendering.storage import digest, encode
+
+        def tagged(path, gray):
+            metadata = PngInfo()
+            metadata.add(b"sRGB", b"\x03")  # Same rendering intent as the Hall PNGs.
+            Image.new("RGB", (96, 54), (gray,) * 3).save(path, pnginfo=metadata)
+
+        def color(movie):
+            data = subprocess.check_output(
+                [
+                    "ffprobe",
+                    "-v",
+                    "error",
+                    "-select_streams",
+                    "v:0",
+                    "-show_entries",
+                    "stream=color_primaries,color_transfer,color_range,color_space",
+                    "-of",
+                    "json",
+                    str(movie),
+                ]
+            )
+            return json.loads(data)["streams"][0]
+
+        with patch.object(self, "image", tagged):
+            self.run_shot()
+        previews = self.run_dir / "previews"
+        final = previews / "24.mp4"
+        output = sha(final)
+        profile = color(final)
+        self.assertEqual(profile["color_primaries"], "bt709")
+        self.assertIn(profile["color_transfer"], ("iec61966-2-1", "bt709"))
+        for stage in ("beats", "3", "6", "12"):
+            self.assertEqual(color(previews / f"{stage}.mp4"), profile, stage)
+
+        # A matching PNG list alone used to keep previews with missing color tags.
+        record = previews / "3.json"
+        receipt = json.loads(record.read_bytes())
+        hashes = [sha(self.run_dir / "frames" / f"{n:04}.png") for n in (1, 9, 17)]
+        legacy = digest(encode(hashes))
+        record.write_bytes(encode(dict(receipt, key=legacy)))
+        self.new.clear()
+        self.run_shot()
+        self.assertNotEqual(json.loads(record.read_bytes())["key"], legacy)
+        self.assertEqual(self.new, [])
+        self.assertEqual(sha(final), output)
+
+    @unittest.skipUnless(FFMPEG, "ffmpeg required")
     def test_resume_verified_png_and_quarantine(self):
         self.stop = 11
         self.run_shot(status=130)
