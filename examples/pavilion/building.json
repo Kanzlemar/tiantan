@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "name": "Hexagonal pavilion",
+  "type": "pavilion",
+  "parameters": {
+    "sides": 6,
+    "radius": 2.65,
+    "column_height": 3.15,
+    "column_radius": 0.16,
+    "column_finish": "vermilion",
+    "doukou": 0.066,
+    "steps": 3,
+    "overhang": 1.05,
+    "rise": 2.42,
+    "upturn": 0.43,
+    "tiles": "green",
+    "railings": true
+  }
+}

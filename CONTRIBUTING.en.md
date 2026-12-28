@@ -2,9 +2,13 @@
 
 [简体中文](CONTRIBUTING.md) · **English**
 
-[Home](README.en.md) / [Shot index](docs/SHOTS.en.md) / [Checks](docs/TESTS.en.md)
+[Home](README.md) / [Shot index](docs/SHOTS.en.md) / [Checks](docs/TESTS.en.md)
 
 Start with one source, one frame or one word. Record the original shot number, ID and local frame so others can locate it after a recut.
+
+## Add a toolkit component
+
+For a [Gujian](docs/TOOLKIT.en.md) change, start with a small Python example or a `building.json` file. Specify metres, parent and child anchors, the intended appearance and which dimensions are design choices. Test one successful placement and one mismatched joint. If the public examples change, rebuild their preview packets and include a screenshot. The documentary uses a separate command and scene. A change to its historical interpretation should identify the relevant shot and source.
 
 ## Choose a scope
 

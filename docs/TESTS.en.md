@@ -2,7 +2,7 @@
 
 [简体中文](TESTS.md) · **English**
 
-[Home](../README.en.md) / [Editing](EDITING.en.md) / [Contributing](../CONTRIBUTING.en.md)
+[Home](../README.md) / [Editing](EDITING.en.md) / [Contributing](../CONTRIBUTING.en.md)
 
 These checks cover timing, media, geometry and references. The results below describe a baseline run. Historical judgments require separate review.
 
@@ -17,6 +17,33 @@ python3 tt.py desk
 ```
 
 The baseline has 91 shots, 20 chapters, 14,400 frames, 196 subtitle cues and 61 sources. The demo takes 77, 96 and 84 frames for a total of 257 frames and 514,000 samples per channel. The three supplied plates are each 168 frames with a single video stream. With FFmpeg installed, the tests also decode samples and check timecodes for one- and two-frame inserts between complete shots.
+
+## Check the toolkit separately
+
+```sh
+python3 -m unittest discover -s tests -p 'test_gujian*.py' -v
+python3 -m unittest discover -s tests -p 'test_showcase.py' -v
+python3 -m gujian check examples/pavilion
+python3 -m gujian check examples/bracket
+```
+
+The default pavilion has 40 components and 61 joints. The seven-piece bracket has six ordered connections. Check each example against the [guide](TOOLKIT.en.md), then try opening a generated HTML file outside the checkout without a network connection. Download its GLB and compare it with the model beside the HTML. On the [studio](explore/index.html), click the same bracket in both views and match its film ID. For source assets, check that all seven close-up IDs occur in the 39,294 web instances.
+
+The optional [browser check](../tools/viewer/check-studio.js) uses Playwright CLI and Chrome with WebGL 2 and H.264 support. Use the staging command at the end of the [guide](TOOLKIT.en.md) to create `work/site`. Run `python3 -m http.server 8010 --bind 127.0.0.1 --directory work/site` in one terminal. In a second terminal run these commands from the repository root. To test the public site, substitute the live studio URL.
+
+```sh
+playwright-cli -s=tiantan-check open http://127.0.0.1:8010/ --browser=chrome
+playwright-cli -s=tiantan-check run-code --filename=tools/viewer/check-studio.js
+playwright-cli -s=tiantan-check close
+```
+
+Look for a paused frame, the requested frame 105, seven unique film IDs and `pavilion: OK`. Press Ctrl+C in the first terminal to stop the server.
+
+## Compare with the film
+
+During the toolkit migration we compared with `131807a`. All 91 shot plans matched under equal cache conditions. The scene, texture and sky data, the three-clip demo and its subtitles were byte-identical. Re-rendering one 960 × 540 frame per shot at `frames // 2` with text on produced 91 matching PNG pairs. Six additional clean comparisons used frame 74 of shots 2, 54, 55, 57, 60 and 89. These are sampled checks on the same Mac. The remaining frames and other graphics devices were outside this comparison.
+
+A fresh `tt.py blender --verify` at the toolkit revision reopened 66,959 components, 45 packed images and 91 cameras. All 352 sampled times passed. The largest position error was 0.0000304 m. These counts describe the rebuilt source scene. The older public release below has a different mesh breakdown.
 
 ## Check both languages
 

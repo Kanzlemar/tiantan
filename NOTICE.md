@@ -2,7 +2,7 @@
 
 **简体中文** · [English](NOTICE.en.md)
 
-[首页](README.md) / [代码许可](LICENSE) / [图形和文字许可](LICENSE-CONTENT.md) / [文献目录](docs/SOURCES.md)
+[首页](README.zh-CN.md) / [代码许可](LICENSE) / [图形和文字许可](LICENSE-CONTENT.md) / [文献目录](docs/SOURCES.md)
 
 ## 仓库中有什么
 
@@ -17,6 +17,12 @@
 代码与艺术表达在同一文件中出现时，按[内容许可](LICENSE-CONTENT.md)划分。程序可在本机生成几何和纹理。`examples/plates/` 中的三镜是由本项目的公开模型和程序天空拍摄的无字无声 RGB 示例。`examples/stills/` 的静帧与 [高清静帧](docs/images/hall.jpg) 同样来自公开场景。模型研究使用建筑实物和图文资料，未打包研究用的第三方原图、视频帧或出版物内页。
 
 制作方法参考 Krish Nerkar 的 [sagrada-familia](https://github.com/krishnerkar/sagrada-familia) 及其[分镜工作说明](https://github.com/krishnerkar/sagrada-familia/blob/main/work/README.md)。本项目独立编写场景、摄影与剪辑程序。
+
+## Gujian 工具包与装配台
+
+[营造循环镜头](examples/assembly.mp4)、对应的 WebP 动图和[装配台](docs/explore/index.html)使用本项目自己的模型、程序纹理和新设计的机位。原片衍生的 `gujian/bracket.json.gz` 斗栱数据和三个网页模型沿用原设计署名，按 [CC BY 4.0](LICENSE-CONTENT.md) 授权。亭子是新设计的练习模型。材质简化、斗栱模板、竖向分层和三色瓦试配用于演示。
+
+[Three.js 的许可](docs/explore/THREE.txt)也适用于 OrbitControls 和 GLTFLoader。版权声明保留在 `three.min.js` 中，导出单文件查看器时也会一起写入。用短镜头介绍程序生成场景的呈现方式参考了 [Cinematic City Blender](https://github.com/Prithvi-Web/cinematic-city-blender)。
 
 ## 正片节选
 
