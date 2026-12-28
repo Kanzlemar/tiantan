@@ -29,6 +29,16 @@ Choose **Compare levels** and select A and B. The two lines show their positions
 
 In the [published readings](readings.json), `span` groups sources about the same part of the building. Check the original for the actual endpoints. Preserve metres as strings with the published decimal places. Give the source, scope and type of each reading and explain its limits in the question. The [comparison check](../tools/viewer/check-comparison.js) covers endpoints, citations, sharing and contribution drafts.
 
+## Cite a detail in a photograph
+
+Can you see the passage behind [the spout’s mouth on F127](https://kelaocai.github.io/tiantan/research/?lang=en&region=F127.7e9a0b5e7efe.1136.720.696.522#QN-005)? The opening is visible. A section or a view from the other side could help trace the channel. Try the [painted brackets on E171](https://kelaocai.github.io/tiantan/research/?lang=en&region=E171.8d7c7d81874f.276.684.1024.768#QN-004) or the [rim of the caisson on I007](https://kelaocai.github.io/tiantan/research/?lang=en&region=I007.63724897e99b.10.148.1064.798#QN-006). I007 is a modern reference photograph. The historic photograph JS04-069 remains at the archive.
+
+1. Under **Photographs**, choose **Inspect**. Tap the overview to move the box, use the slider to zoom, or nudge it with the arrow keys. Hold Shift to move ten pixels at a time.
+2. **Copy link** lets another reader open the same area. **Cite this detail** adds its location, source, author and licence to a local draft. Your notes stay out of the link.
+3. The four numbers give the left and top offsets, width and height in pixels on the atlas WebP. They cannot establish dimensions on the building. A detail and the full photograph count as one observation.
+
+The [example regions](details.json) use the first 12 characters of the preview’s SHA-256 checksum to identify its version. If a preview changes, inspect and update its example before rebuilding. A mismatched link opens the question with a warning. The [browser checks](../tools/viewer/check-details.js) compare the selected pixels with the overview, test both languages and check the citation and privacy controls.
+
 ## Open the reader
 
 [Open the interactive reader](https://kelaocai.github.io/tiantan/research/?lang=en) or download the repository and open **`docs/atlas/research/index.html`** in a browser. GitHub's file view shows source code. No server or account is needed to read the local pages. The catalogue, diagrams and permitted previews travel together. Following an external source requires a connection.
