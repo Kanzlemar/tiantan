@@ -185,6 +185,10 @@ class ShowcaseTests(unittest.TestCase):
             page = stage(target, "1" * 40)
             src = page.read_text(encoding="utf-8")
             self.assertIn('data-src="assembly.mp4"', src)
+            self.assertIn('src="quanxu_logo.png"', src)
+            self.assertEqual(
+                (target / "quanxu_logo.png").read_bytes(), (SITE / "quanxu_logo.png").read_bytes()
+            )
             self.assertIn("1" * 40, src)
             self.assertEqual(
                 (target / "assembly.mp4").stat().st_size,

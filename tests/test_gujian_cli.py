@@ -1,5 +1,6 @@
 """Public commands, independent projects, portable previews and overwrite protection."""
 
+import base64
 import json
 import subprocess
 import sys
@@ -77,6 +78,11 @@ class ProjectTests(unittest.TestCase):
         output = self.call("build", self.project, "--animate")
         page = folder / "index.html"
         self.assertIn(page.resolve().as_uri(), output)
+        html = page.read_text(encoding="utf-8")
+        logo = Path(__file__).resolve().parents[1] / "docs/explore/quanxu_logo.png"
+        encoded = base64.b64encode(logo.read_bytes()).decode("ascii")
+        self.assertIn(f'src="data:image/png;base64,{encoded}"', html)
+        self.assertNotIn('src="quanxu_logo.png"', html)
         self.assertEqual(
             json.loads((folder / "assembly.json").read_bytes()), load(self.project).manifest()
         )

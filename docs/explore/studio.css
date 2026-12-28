@@ -20,7 +20,7 @@ svg {width:19px; height:19px; stroke:currentColor; fill:none; stroke-width:1.6; 
 header,.actions,nav,.wordmark,.views,.section-title,.ruler,.row,.credits,#study {display:flex;align-items:center}
 header {justify-content:space-between; padding:0 28px; height:72px; flex-shrink:0; border-bottom:1px solid var(--line); position:relative; z-index:2}
 .wordmark {gap:11px; font:600 30px/1 Georgia,serif; letter-spacing:-1.3px}
-.seal {background:var(--red); border-radius:3px; width:34px; height:34px; color:var(--paper);stroke-width:2.2;stroke-linecap:square}
+.quanxu-logo {flex:none; object-fit:contain}
 .wordmark small {font:500 13px/22px -apple-system,BlinkMacSystemFont,sans-serif;color:var(--muted);letter-spacing:0;border-left:1px solid var(--line);padding-left:16px;margin-left:7px}
 nav {position:absolute; left:50%;transform:translateX(-50%);padding:4px; background:#eaece6; border-radius:9px;gap:3px}
 nav button {color:var(--muted); padding:9px 15px;font-size:14px;white-space:nowrap;border-radius:6px}
@@ -116,7 +116,7 @@ h2 {font-size:16px;font-weight:600;margin:0}
 @media (max-width:640px) {
   header {height:104px;align-items:flex-start;padding:11px 15px}
   .wordmark {font-size:25px;gap:8px;height:37px}
-  .seal {width:30px;height:30px}
+  .quanxu-logo {width:30px;height:30px}
   nav {width:calc(100% - 28px);top:54px;padding:3px}
   nav button {flex:auto;padding:8px 6px;font-size:13px}
   body.local header {height:59px}
