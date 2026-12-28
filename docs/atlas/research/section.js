@@ -119,6 +119,51 @@
     return path(`M${x} ${y}H${Math.max(545,x+12)}L628 ${ty}H720`,'none',red,1.3)+
       dot(x,y,5,'#fff')+dot(x,y,3.3,red)+label(720,ty-7,value,'dimension','end');
   }
+  // The comparison reuses the model section. A and B labels stay on opposite
+  // sides, even when the endpoints are closer than a single screen pixel.
+  window.comparisonPlate = (q, keys, labels) => {
+    const {profile,comparisons} = window.OPEN_RESEARCH;
+    const {levels,radii} = comparisons[q.id];
+    const colors=['#086365','#a43b21'];
+    function pin(i,x,y,cy) {
+      const right=i===1, edge=right?650:110, color=colors[i];
+      const cy1=cy+18;
+      return path(`M${edge} ${cy1}V${y}H${x}`,'none','#fffef7',5)+
+        path(`M${edge} ${cy1}V${y}H${x}`,'none',color,2.3)+
+        dot(x,y,7,'#fff')+dot(x,y,4.8,color)+
+        box(edge-100,cy-21,200,42,color,color)+
+        label(edge,cy+8,(right?'B':'A')+'  '+labels[i],'pin','middle');
+    }
+    let art=grid;
+    if (radii) {
+      const cy=190, scale=.0098;
+      // A common plan scale, one film circle and one fitted circle per tier.
+      for (const [key,pair] of Object.entries(radii)) {
+        for (const [i,r] of pair.entries()) {
+          const focus=keys[0]===key;
+          art+=`<circle cx="380" cy="${cy}" r="${r*scale}" fill="none" stroke="${focus?colors[i]:'#afc1b9'}"
+            stroke-width="${focus?4:1.35}" stroke-dasharray="${i?'9 5':'none'}"/>`;
+        }
+      }
+      const [a,b] = radii[keys[0]].map(x=>x*scale);
+      return art+path('M380 15V365','none','#5c797a')+
+        path(`M${380-a} ${cy}H380`,'none',colors[0],3)+
+        path(`M380 ${cy}H${380+b}`,'none',colors[1],3)+dot(380,cy,6,ink)+
+        pin(0,380-a,cy,94)+pin(1,380+b,cy,94);
+    }
+    const mound=q.id==='QN-002', scale=mound?11.5:7.65, base=mound?294:330;
+    const sizes=mound?profile.mound:profile.altar;
+    const radiiAt={ground:sizes[0]+1,lower:(sizes[0]+sizes[1])/2,
+      middle:(sizes[1]+sizes[2])/2,upper:mound?sizes[2]*.64:22,floor:12.1,tread:12.95,tip:0};
+    if (mound) art+='<g transform="translate(0 -24)">'+plan(sizes,3.05,-2)+'</g>';
+    art+=platforms(sizes,q.dimensions.tiers,base,scale,-2);
+    if (!mound) art+=hall(profile.roofs,q.dimensions,base,scale);
+    const grade=scale*(sizes[0]+1.9);
+    art+=path(`M${380-grade} ${base}h${grade*2}`,'none',ink,1.6);
+    return art+keys.map((key,i)=>pin(i,380+(i?1:-1)*scale*radiiAt[key],
+      base-scale*levels[key]/1000,mound?126:144)).join('');
+  };
+
   window.drawSection = (root,caption,q,en,questions) => {
     const {profile}=window.OPEN_RESEARCH;
     const say=(z,e)=>en?e:z;

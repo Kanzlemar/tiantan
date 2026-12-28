@@ -17,6 +17,18 @@
 | [QN-005](https://kelaocai.github.io/tiantan/research/?lang=en#QN-005) · [#12](https://github.com/kelaocai/tiantan/issues/12) | How does rain pass through a stone dragon? | A repair section or views of both ends of the same spout. |
 | [QN-006](https://kelaocai.github.io/tiantan/research/?lang=en#QN-006) · [#13](https://github.com/kelaocai/tiantan/issues/13) | Which ceiling appears in this photograph dated to around 1945? | A caption from the negative series or a second view with identifiable framing. |
 
+## Recalculate an interval
+
+[![The three terraces in the model beside three published heights. The actual survey endpoints remain open.](../docs/images/comparison-en.jpg)](https://kelaocai.github.io/tiantan/research/?lang=en&compare=ground.upper#QN-001)
+
+Choose **Compare levels** and select A and B. The two lines show their positions in the model. The reader subtracts A from B. Swap them to reverse the direction. Sharing a question or drafting a contribution includes the selected interval and calculation.
+
+- [Upper terrace to column base](https://kelaocai.github.io/tiantan/research/?lang=en&compare=upper.floor#QN-001) gives 5.72 − 5.20 = 0.52 m. Switch to [column base to top tread](https://kelaocai.github.io/tiantan/research/?lang=en&compare=floor.tread#QN-001) for 0.002 m. That small gap comes from two modelling choices. It tells us nothing about survey accuracy.
+- [The Circular Mound total](https://kelaocai.github.io/tiantan/research/?lang=en&compare=ground.upper#QN-002) pairs the park entry with a quotation from the gazetteer. The reader preserves reported precision and marks estimates and quotations. Only model coordinates enter the calculation.
+- [Compare three eave radii](https://kelaocai.github.io/tiantan/research/?lang=en&compare=lower#QN-003) on a common plan. Solid circles show the film and dashed circles show the lighting study. Switch tiers to see how the fit differs. Measuring an overhang also requires the position of the support.
+
+In the [published readings](readings.json), `span` groups sources about the same part of the building. Check the original for the actual endpoints. Preserve metres as strings with the published decimal places. Give the source, scope and type of each reading and explain its limits in the question. The [comparison check](../tools/viewer/check-comparison.js) covers endpoints, citations, sharing and contribution drafts.
+
 ## Open the reader
 
 [Open the interactive reader](https://kelaocai.github.io/tiantan/research/?lang=en) or download the repository and open **`docs/atlas/research/index.html`** in a browser. GitHub's file view shows source code. No server or account is needed to read the local pages. The catalogue, diagrams and permitted previews travel together. Following an external source requires a connection.

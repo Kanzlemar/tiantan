@@ -105,6 +105,104 @@ class ResearchTests(unittest.TestCase):
             self.questions["QN-003"]["dimensions"]["radii"], [r[0] for r in self.profile["roofs"]]
         )
 
+    def test_model_comparisons_use_whole_millimetres(self):
+        readings = research.read(research.RESEARCH / "readings.json")
+        result = research.comparisons(self.questions, self.refs, readings)
+        hall = result["QN-001"]["levels"]
+        self.assertEqual(
+            hall,
+            {
+                "ground": 0,
+                "lower": 1690,
+                "middle": 3380,
+                "upper": 5200,
+                "floor": 5720,
+                "tread": 5722,
+                "tip": 36800,
+            },
+        )
+        self.assertEqual(hall["tread"] - hall["floor"], 2)
+        self.assertEqual(hall["tip"] - hall["upper"], 31600)
+        self.assertEqual(
+            result["QN-002"]["levels"],
+            {"ground": 0, "lower": 1670, "middle": 3300, "upper": 5170},
+        )
+        self.assertEqual(
+            result["QN-003"]["radii"],
+            {
+                "lower": [16360, 14390],
+                "middle": [13630, 12390],
+                "upper": [10380, 9302],
+            },
+        )
+        self.assertEqual(set(result), {"QN-001", "QN-002", "QN-003"})
+        raw = (atlas.ATLAS / "research/records.js").read_text(encoding="utf-8")
+        self.assertEqual(
+            json.loads(raw.split(" = ", 1)[1].rstrip(";\n"))["comparisons"], result
+        )
+
+    def test_publications_keep_their_precision_and_scope(self):
+        records = research.read(research.RESEARCH / "readings.json")
+
+        def rows(key, span):
+            return [
+                (r["source"], r["metres"], r["type"])
+                for r in records[key]
+                if r["span"] == span
+            ]
+
+        self.assertEqual(
+            rows("QN-001", "ground.upper"),
+            [
+                ("A", "5.2", "published"),
+                ("F", "6", "published"),
+                ("TRAVEL", "5.6", "published"),
+            ],
+        )
+        self.assertEqual(
+            rows("QN-001", "ground.tip"),
+            [
+                ("A", "36.8", "published"),
+                ("PARK", "38", "approximate"),
+            ],
+        )
+        self.assertEqual(rows("QN-001", "upper.tip"), [("A", "31.6", "published")])
+        self.assertFalse(rows("QN-001", "upper.floor"))
+        self.assertFalse(rows("QN-001", "floor.tread"))
+        self.assertEqual(
+            rows("QN-002", "ground.upper"),
+            [
+                ("Y", "5.17", "published"),
+                ("M", "5.71", "quotation"),
+            ],
+        )
+        for span, value in zip(
+            ("ground.lower", "lower.middle", "middle.upper"), ("1.67", "1.63", "1.87")
+        ):
+            self.assertEqual(rows("QN-002", span), [("Y", value, "published")])
+
+    def test_invalid_comparisons_do_not_reach_the_reader(self):
+        for key, idx, field, value in [
+            ("QN-001", 0, "metres", 5.2),
+            ("QN-001", 0, "metres", "5.2000"),
+            ("QN-001", 1, "source", "A"),
+            ("QN-001", 1, "source", "Y"),
+            ("QN-001", 1, "scope", ["部位", ""]),
+            ("QN-001", 4, "type", "published"),
+            ("QN-002", 1, "type", "published"),
+            ("QN-002", 1, "metres", "5.17"),
+            ("QN-002", 0, "span", "ground.tip"),
+            ("QN-002", 0, "span", "upper.ground"),
+            ("QN-002", 0, "span", "upper.upper"),
+        ]:
+            with (
+                self.subTest(key=key, field=field, value=value),
+                self.assertRaises(ValueError),
+            ):
+                readings = research.read(research.RESEARCH / "readings.json")
+                readings[key][idx][field] = value
+                research.comparisons(self.questions, self.refs, readings)
+
     def test_reject_unreviewed_model_drift(self):
         for key, update in [
             ("QN-001", {"unit": "cm"}),
