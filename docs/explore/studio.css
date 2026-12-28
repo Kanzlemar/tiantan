@@ -151,6 +151,8 @@ h2 {font-size:16px;font-weight:600;margin:0}
 #members button:first-child {grid-column:1/-1}
 #inspect-bracket,#detail,#reference {font-size:13px;color:var(--red);margin-top:12px;text-align:left}
 #detail,#reference {display:block;margin-top:4px}
+#research-link {display:block;border-top:1px solid #263b3a24;margin-top:8px;padding-top:7px;font-size:12px;line-height:1.5;color:var(--red)}
+#selection:has(#research-link:not([hidden])) {overflow:auto;max-height:calc(100% - 214px)}
 #sel-meta button {color:var(--ink);font-family:ui-monospace,monospace;font-size:12px;text-decoration:underline;margin:3px 6px 3px 0}
 #sel-meta button:hover {color:var(--red)}
 @media (max-width:1110px) {
@@ -167,7 +169,7 @@ h2 {font-size:16px;font-weight:600;margin:0}
 @media (max-height:540px) and (max-width:640px) {
   header {height:91px;align-items:flex-start;padding-top:6px}
   nav {top:47px}
-  #selection {top:54px;bottom:auto;max-height:calc(100% - 133px);overflow:auto}
+  #selection,#selection:has(#research-link:not([hidden])) {top:54px;bottom:auto;max-height:calc(100% - 133px);overflow:auto}
 }
 #dimensions {font-size:12px;line-height:1.45;margin-bottom:3px}
 .tip {color:#354d50;line-height:1.5;text-shadow:0 0 4px var(--paper)}

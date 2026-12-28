@@ -4,6 +4,8 @@
   const $ = s => document.querySelector(s);
   const $$ = s => [...document.querySelectorAll(s)];
   const {items, topics} = window.QINIAN_ATLAS;
+  // Keep the atlas usable with an older site bundle or a missing optional index.
+  const research = window.OPEN_RESEARCH || {questions: []};
   const byId = Object.fromEntries(items.map(r => [r.id, r]));
   const names = Object.fromEntries(topics.map(t => [t.id, t.label]));
   const host = "https://github.com/kelaocai/tiantan";
@@ -41,13 +43,19 @@
     if (!chosen) return say("＋ 对照","+ Compare");
     return id === chosen ? say("已选 · 取消","Selected · Clear") : say("与 "+chosen+" 对照","With "+chosen);
   }
+  function questions(r) {
+    const lang = en ? "en" : "zh";
+    return research.questions.filter(q => q.plates.includes(r.id)).map(q =>
+      '<a class="question" href="research/index.html?lang='+lang+'#'+q.id+'">'+
+      escape(q.id+' · '+text(q.short)+' · '+text(research.status[q.status]))+' →</a>').join("");
+  }
   function card(r) {
     const title = escape(text(r.title)), id = r.id, im = r.image;
     const artist = im.author.split(" · ")[0];
     return '<article class="card" id="card-'+id+'"><button class="photo" data-id="'+id+'">'+
       '<img src="thumbs/'+id+'.webp" loading="lazy" alt="'+title+'"></button>'+
       '<div class="info">'+meta(r)+'<button class="topicTitle" data-id="'+id+'">'+title+'</button>'+
-      '<p>'+escape(text(r.note))+'</p><div class="credit">'+link(r.source,artist)+' '+licence(im)+'</div>'+
+      '<p>'+escape(text(r.note))+'</p>'+questions(r)+'<div class="credit">'+link(r.source,artist)+' '+licence(im)+'</div>'+
       '<div class="row">'+source(r)+'<span class="viewsize">'+px(r.size)+'</span>'+
       '<button class="pick" data-pick="'+id+'" aria-pressed="'+(chosen===id)+'">'+chooseText(id)+
       '</button></div></div></article>';
@@ -57,7 +65,7 @@
   }
   function reference(r) {
     return '<article class="ref"><span class="idx">'+r.id+'</span><section><button class="topicTitle" data-id="'+r.id+'">'+
-      escape(text(r.title))+'</button><p>'+escape(text(r.note))+'</p><small>'+escape(text(names[r.group]))+
+      escape(text(r.title))+'</button><p>'+escape(text(r.note))+'</p>'+questions(r)+'<small>'+escape(text(names[r.group]))+
       ' · '+px(r.size)+' · '+escape(new URL(r.source).hostname.replace(/^www\./,""))+access(r)+source(r)+
       (r.document ? " "+link(r.document, "PDF ↗") : "")+'</small></section></article>';
   }
@@ -89,6 +97,13 @@
     document.title=say("祈年殿图像考据 · 天坛营造记","Visual atlas · Hall of Prayer for Good Harvests");
     $$("[data-z]").forEach(n=>n.textContent=en?n.dataset.e:n.dataset.z);
     $("#motifs").href = "motifs/index.html?lang=" + (en ? "en" : "zh");
+    const entry = $("#research"), count = research.questions.length;
+    if (entry && count) {
+      entry.href = "research/index.html?lang=" + (en ? "en" : "zh");
+      entry.textContent = say("开放考据 · 一起查证 "+count+" 个问题 →",
+        "Open research · Investigate "+count+" questions →");
+      entry.hidden = false;
+    }
     $("#lang").textContent = en ? "简体中文" : "English";
     $("#search").placeholder=say("搜构件、作者或编号，如斗栱、F127","Search parts, authors or IDs");
     const illustrated = items.filter(r=>r.image).length;
@@ -133,7 +148,7 @@
     const im=r.image;
     const lookup=r.related.filter(k=>!opened.includes(k));
     return '<section class="pane">'+(im?stage(r):"")+'<div class="desc">'+meta(r)+'<h2>'+escape(text(r.title))+
-      '</h2><p>'+escape(text(r.note))+'</p><small>'+say("所查文件 ","Consulted file ")+px(r.size)+' px</small>'+
+      '</h2><p>'+escape(text(r.note))+'</p>'+questions(r)+'<small>'+say("所查文件 ","Consulted file ")+px(r.size)+' px</small>'+
       (im?artwork(r):'<p>'+say("此条收录考据，图片在原站查看。","See the publisher’s page for this image.")+access(r)+'</p>')+
       '<p>'+source(r)+(r.document?"　"+link(r.document,"PDF ↗"):"")+'</p>'+
       (lookup.length?'<div class="rel"><small>'+say("关联条目","Related")+'</small>'+lookup.map(k=>

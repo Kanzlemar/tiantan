@@ -24,7 +24,7 @@ After the lightning fire of 1889, rebuilding began in 1890 and ended in 1896. Fo
 | Middle | 28.53 | 2.56 | 39.31 | 1.63 | 1,134 |
 | Bottom | 38.04 | 2.56 | 54.91 | 1.67 | 1,863 |
 
-- The upper Ming tier uses the ivory ruler in Li’s study. Present dimensions were compared with [Beijing Parks](SOURCES.en.md#ref-y). A gazetteer quoted in the study gives a total height of 5.71 m, while the listed tiers sum to 5.17 m. The model preserves the tier values and uses their sum.
+- The upper Ming tier uses the ivory ruler in Li’s study. Present dimensions were compared with [Beijing Parks](SOURCES.en.md#ref-y). A gazetteer quoted in the study gives a total height of 5.71 m, while the listed tiers sum to 5.17 m. Li’s note 7 cites the 2006 edition, pp. 30–31. Those pages remain to be checked against the quotation. The model keeps the individual tier heights and uses their sum.
 - Proposals, decrees, work and completion fell in different years. See the [chronology of temple works](SOURCES.en.md#ref-y4), [survey](SOURCES.en.md#ref-c) and Li’s study. The transition refers broadly to the Qianlong reign because the various structures had different schedules.
 - In ancient measures the design diameters are 9, 15 and 21 zhang, totalling 45. Heights use the builder’s measure. Keep the two rulers separate and allow historical targets to differ from present measurements. See [Jin Liang](SOURCES.en.md#ref-y3).
 - Each ring gains nine stones. The last has 243. All 27 rings give `9 × 27 × 28 ÷ 2 = 3,402`, excluding the Heart of Heaven stone. Each tier has nine steps in each of four directions. Level railing panels number 36, 72 and 108 from the top down, totalling 216. Accounts disagree about why the proposed 360 changed, so the film gives the proposal and result only. See the [survey](SOURCES.en.md#ref-c), [Zhou Qian](SOURCES.en.md#ref-y2) and [Book of Changes](SOURCES.en.md#ref-y5).
@@ -41,7 +41,15 @@ A [modern edition of Liang’s commentary](SOURCES.en.md#ref-f6) includes a supp
 
 [Piao Shiyu, “A Study of Surviving Structural Wooden Models in Qing Dynasty” (*Journal of Architecture History*, 2024, issue 3, §1.1 and figs. 1, 3–8)](https://www.jgcm.ac.cn/jah/cn/article/pdf/preview/10.12329/20969368.2024.03011.pdf) documents the Palace Museum's detachable Hall of Prayer timber model, with named and dimensioned labels on the components. The paper does not reproduce all label measurements. The park's published column diameter and height constrain the main columns; tile overlap, rafter spacing, decking courses, bracket profiles and most concealed joints remain procedural inferences, not component-level survey data.
 
-In the completed Guangxu state, the three roofs expose individually selectable pan and barrel tiles by row and course, rafters and deck boards, and bracket components. Earlier periods retain the original sector-level installation animation and component IDs. Tile bedding and backing are still sector-level surfaces. The existing model's `H=5.72` m elevation datum differs from the park's published 5.2 m three-tier terrace height; do not silently move the entire site and established cameras without a survey using the same datum. A verifiable 1:1 reconstruction requires the museum model's labels and on-site profiles and measurements of tilework and joints.
+In the completed Guangxu state, the three roofs expose individually selectable pan and barrel tiles by row and course, rafters and deck boards, and bracket components. Earlier periods retain the original sector-level installation animation and component IDs. Tile bedding and backing are still sector-level surfaces. A verifiable 1:1 reconstruction requires the museum model's labels and on-site profiles and measurements of tilework and joints.
+
+### Where does the measurement end?
+
+[The park authority’s December 2019 entry](SOURCES.en.md#ref-a) reports 5.2 m for the three terraces together. Starting at ground level, the [model terraces](../src/stone.py) rise 1.69, 1.69 and 1.82 m, giving 5.20 m in total. The [hall floor datum](../src/tiantan.py) `H=5.72` m locates the column bases. These dimensions end at different surfaces.
+
+The model adds three risers of 0.174 m. The top tread, excluding the separately drawn paving, reaches 5.722 m, 2 mm above the floor datum. This calculation checks the model internally. The actual rise needs a surveyed section with a common zero. [Compare the accounts](../research/issues/QN-001.md) · [All six research questions](../research/README.md)
+
+The site layout, camera positions and historical animation remain unchanged pending survey evidence. The model makes no claim to survey accuracy.
 
 ## Inscriptions and sound
 

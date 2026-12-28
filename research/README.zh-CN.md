@@ -1,0 +1,68 @@
+# 天坛开放考据
+
+[English](README.md) · [古建工具包](../README.zh-CN.md) · [文献目录](../docs/SOURCES.md) · [图像考据](../docs/atlas/README.md)
+
+**一张剖面图能解开这 52 厘米的疑问吗？** 如果图上标有测绘年代和统一的地面零点，就有机会核对从上层坛面到殿坪的实际高差。找到一页原文、辨认一张老照片、复核一次加法，都是可以参与的工作。无需安装 Blender。
+
+[![原片模型的坛面与殿坪标高，左侧放大显示三级踏跺](../docs/images/research-zh.jpg)](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-001)
+
+## 选一个问题
+
+| 读图与讨论 | 要查什么 | 怎样的线索最有用 |
+| --- | --- | --- |
+| [QN-001](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-001) · [#8](https://github.com/kelaocai/tiantan/issues/8) | 祈年殿前的 52 厘米从哪里来？ | 同时标出坛面、殿前踏跺与柱础的测绘剖面。 |
+| [QN-002](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-002) · [#9](https://github.com/kelaocai/tiantan/issues/9) | 圜丘通高是 5.17 米还是 5.71 米？ | 核查 2006 年版《天坛志》第 30–31 页或带标高的测绘记录。 |
+| [QN-003](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-003) · [#10](https://github.com/kelaocai/tiantan/issues/10) | 三重檐伸出多远，曲线又该怎么画？ | 标明柱心、椽架标高和最外瓦当的剖面。 |
+| [QN-004](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-004) · [#11](https://github.com/kelaocai/tiantan/issues/11) | 一攒斗栱里，哪些尺寸有实据？ | 查验资古建 00000745 的黄签、所在檐层和木样比例。 |
+| [QN-005](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-005) · [#12](https://github.com/kelaocai/tiantan/issues/12) | 雨水怎样穿过汉白玉螭首？ | 修缮剖面，或能看到同一处出水口两端的影像。 |
+| [QN-006](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-006) · [#13](https://github.com/kelaocai/tiantan/issues/13) | 这张约摄于 1945 年的天花照片拍在哪里？ | 同组底片的原始题记，或能辨认井口和构件关系的另一张照片。 |
+
+## 打开读图页
+
+[在线读图](https://kelaocai.github.io/tiantan/research/?lang=zh)，或下载仓库，在浏览器打开 **`docs/atlas/research/index.html`**。在 GitHub 文件页看到的是源码。本地阅读无需账号或服务器，目录、图解与获准展示的图版都在一起。访问外部出处时需要联网。
+
+- 选择标高或半径，或切换到实拍对照。图解说明模型取值，局部构造仅作示意。从殿心量到瓦当得出的是半径，计算出檐时还要扣除相应的支承半径。
+- 可以搜构件、镜号、档案号或图号。按证据标记筛选时，只要课题中有一条判断符合就会列出。课题与具体判断的标记不同时，目录会注明匹配项。
+- 有对应构件的课题可点「定位三维构件」。完整仓库带有三维装配台，小型图册 ZIP 只含图册和考据页。装配台选中构件后，可以从详情回到相关课题。
+- 「分享课题」只复制公开的征集内容，个人草稿、署名和本机路径不随之分享。
+
+## 补一条线索
+
+1. 点「我有新证据」，写下版本、页码、图号、馆藏号或稳定的原始链接，说明年代和位置。尺寸请注明单位、比例、零点和起止点。照片可以补充拍摄角度、焦距和畸变校正情况。
+2. 指明资料支持或质疑哪一条判断，还有哪些限制。同一照片的裁图与原图只算一次观察。受限资料只给出处，请勿上传无权公开的图像或填写私人联系方式。
+3. 预览 Markdown，复制或保存到本机。不同课题的草稿分开保存在本标签页内，刷新后清空。**页面不会代为发帖或创建议题。** 署名留空时考据记录不另列姓名。在 GitHub 公开投稿仍会显示账号。
+4. 点击「打开议题」，在对应的 GitHub 讨论中粘贴草稿并核对后发布。也可以在[文档修订 PR](../CONTRIBUTING.md) 中附上依据。
+
+## 怎样理解五种标记
+
+| 标记 | 哪一点有把握 |
+| --- | --- |
+| 已核实 | 具体原文、观察或计算已经核对。档案题名可以核实，题名所指的地点仍可能存疑。 |
+| 有据复原 | 文献或图像支持这项复原，部分细节仍有取舍。 |
+| 存在异说 | 资料记载不同，或统计与测量的口径可能不同。 |
+| 推定 | 借助相关结构或影像作出的建模判断，仍需直接证据。 |
+| 待考 | 现有材料还不能回答这个问题。 |
+
+更新结论前，先核对原件、年代、适用范围、来源独立性及使用许可。把判断与日期写进 `history`，只在提供者愿意时署名。保留旧说与修订理由。改动几何、材质或机位另做画面对照并单独审阅。[PR #5 的重建档案补充](https://github.com/kelaocai/tiantan/pull/5)提供了进一步检索方向，提到的图纸在核实原件前作为线索保留。
+
+## 维护资料
+
+按[数据格式](schema.json)编辑[课题](questions/)，双语文本沿用图册的 `[中文, 英文]` 顺序。保持课题编号稳定。已有资料复用 [sources.json](../sources.json) 和 [catalog.json](../docs/atlas/catalog.json)，缺少的来源再补到 [references.json](references.json)。使用照片时，前两项放获准展示的图版，后续可以列仅供外链查阅的资料。
+
+讨论尚未获准或尚未创建时，`issue` 保持 null。审核通过并建立对应讨论后再填入数字编号。构建过程离线生成双语议题草稿、读图页数据和三维入口索引，不直接修改生成文件。
+
+```sh
+python3 tools/atlas.py
+python3 tools/atlas.py --check
+python3 -m unittest discover -s tests -p 'test_research.py' -v
+```
+
+检查静态站点时选择新的空目录。第二条命令把装配台放到图册旁边，ZIP 内仍然只含图册和考据页。
+
+```sh
+python3 tools/atlas.py --check --site renders/atlas-preview
+python3 tools/showcase/stage_site.py renders/atlas-preview/explore --revision "$(git rev-parse HEAD)"
+python3 -m http.server 8732 --bind 127.0.0.1 --directory renders/atlas-preview
+```
+
+打开 `http://127.0.0.1:8732/research/?lang=zh#QN-001`。从该页或解压后的本地读图页运行[浏览器检查](../tools/viewer/check-research.js)，覆盖双语、图解、图片署名、筛选、草稿和导航。[原片与工具包的回归检查](../docs/TESTS.md)单独执行。
