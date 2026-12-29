@@ -31,6 +31,27 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("J2764", self.rows["J3856"]["related"])
         self.assertEqual(self.rows["J2764"]["group"], "check")
 
+    def test_reconstruction_notes_share_sources_and_ship_without_facsimiles(self):
+        record = self.rows["M05"]
+        self.assertNotIn("image", record)
+        self.assertEqual(record["size"], [568, 871])
+        self.assertFalse(record["date"])  # No date has been verified on the register.
+        names = ["QING-REBUILD.md", "QING-REBUILD.en.md"]
+        files = set(build(check_only=True))
+        self.assertTrue(set(names) <= files)
+        self.assertFalse(any(p.startswith(("images/M05.", "thumbs/M05.")) for p in files))
+        editions = []
+        for name in names:
+            note = (ATLAS / name).read_text(encoding="utf-8")
+            self.assertNotRegex(note, r"!\[|<img\b")
+            self.assertIn('id="model-1894"', note)
+            self.assertIn(record["source"], note)
+            self.assertIn("#J6352+A02", note)
+            self.assertIn("#M05", note)
+            links = re.findall(r"\]\(<?(https?://[^)>]+)", note)
+            editions.append({url for url in links if "kelaocai.github.io" not in url})
+        self.assertEqual(*editions)
+
     def test_palace_museum_plates(self):
         # Printed page numbers differ from the page order on the website.
         for key, page in (("T02", "007"), ("T06", "011"), ("T07", "012")):

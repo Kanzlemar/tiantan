@@ -6,7 +6,7 @@
 
 **[Explore the motifs](https://kelaocai.github.io/tiantan/motifs/?lang=en)** · [Read the notes and sources](motifs/README.en.md)
 
-**[Guangxu reconstruction · archival research supplement](QING-REBUILD.en.md)** (works register, ritual diagrams and the reported 1894 drawings)
+**[Guangxu reconstruction · archival research supplement](QING-REBUILD.en.md)** (steps, works register, ritual diagrams and inspection order)
 
 Start with [the hall in 1900 and 2024](https://kelaocai.github.io/tiantan/?lang=en#A02+E119), [carved spouts](https://kelaocai.github.io/tiantan/?lang=en#F127+F124) or [gilded pillars](https://kelaocai.github.io/tiantan/?lang=en#I006+I008). The 112 notes cite 82 source pages. View 39 plates here and follow the other links to their publishers. Different crops, prints and frames in a sequence may share a source.
 
@@ -606,9 +606,9 @@ The outer stairways are farther apart on the south side. Use P19 to check orient
 
 Compare the three motifs and fret borders with the side and top views of the corresponding outlets. Check S02 and S03.
 
-**[M05 · Guangxu rebuilding · supplementary works specifications, first page](https://kelaocai.github.io/tiantan/?lang=en#M05) · 568 × 871 px · [Source](https://www.sohu.com/a/1006959531_121124715)**
+**[M05 · Guangxu reconstruction · first page of the works register](https://kelaocai.github.io/tiantan/?lang=en#M05) · 568 × 871 px · [Source](https://www.sohu.com/a/1006959531_121124715)**
 
-Figure 18 in the published excerpt of Cao Peng’s Temple of Heaven, original held by the National Library of China. The page records columns, gallery depths and bracket specifications. It is not the reported 1894 design drawing or a present-day survey. Check the complete original and units.
+Figure 18 in Cao Peng’s excerpt credits the National Library of China. Shelfmark unverified. Before the interior section, the lower, middle and upper entries read 3, 4 and 4 cun. See QN-004. The full register, reported 1894 drawing and site measurements remain to be checked.
 
 **[P19 · Aerial plan of the enclosure](https://kelaocai.github.io/tiantan/?lang=en#P19) · 792 × 1161 px · [Source](https://www.thepaper.cn/newsDetail_forward_6948987)**
 

@@ -25,6 +25,12 @@
       "refs": ["GAZETTEER", "M"],
       "heading": ["原书检索 · 书目已核，内页待查", "Find the book · catalogue checked, pages needed"],
       "text": ["可按《天坛志》、北京出版社、2006 年 3 月、ISBN 7200054925 检索，CiNii 书目号 BA78237930。第 30–31 页来自李文注⑦。馆藏书目只用于确认版本，无法证明书中数字。", "Search for 天坛志, Beijing Publishing House, March 2006, ISBN 7200054925, CiNii BA78237930. Pages 30–31 come from Li’s note 7. The catalogue identifies the edition and does not verify those pages."]
+    },
+    {
+      "status": "verified",
+      "refs": ["QING1"],
+      "heading": ["圜丘三成 · 旧制数值另读", "Three historical heights · keep the original units"],
+      "text": ["《钦定大清会典图（二）》扫描件 CADAL02088210 影像 19，卷一列第一至第三成各高五尺七寸、五尺二寸、五尺，合十五尺九寸。原文的古尺说明指径数。未核尺制和测量端点，不能拿旧数裁定两种现代通高。", "In vol. 1, image 19 of CADAL02088210, tiers one to three are 5 chi 7 cun, 5 chi 2 cun and 5 chi high, totalling 15 chi 9 cun. The note on the ancient ruler concerns diameters. The unit standard and endpoints need checking before comparison with either modern total."]
     }
   ],
   "needs": [
@@ -55,6 +61,10 @@
     {
       "date": "2026-12-29",
       "note": ["核对馆藏书目和 ISBN，保留原书内页待查。", "Checked the catalogue and ISBN. The printed pages remain unverified."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["回查《会典图》卷一影印页，保留原单位，不并入米制读数。", "Checked the scan of vol. 1. Kept the historical units separate from the metric readings."]
     }
   ],
   "issue": 9

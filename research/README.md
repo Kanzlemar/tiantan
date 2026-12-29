@@ -65,7 +65,9 @@ The [example regions](details.json) use the first 12 characters of the previewâ€
 | Inferred | A modelling choice follows from related evidence and awaits direct confirmation. |
 | Open question | The available material does not settle the claim. |
 
-A reviewer checks the original, date, scope, independence and reuse terms before updating an individual claim. Record the decision and date in `history`, with public credit only by request. Preserve superseded readings. A change to geometry, materials or cameras needs separate review with before-and-after frames. [The rebuild research in PR #5](https://github.com/kelaocai/tiantan/pull/5) points to further records. The reported drawing is a lead until the original can be checked.
+A reviewer checks the original, date, scope, independence and reuse terms before updating an individual claim. Record the decision and date in `history`, with public credit only by request. Preserve superseded readings. A change to geometry, materials or cameras needs separate review with before-and-after frames.
+
+[The reconstruction records](../docs/atlas/QING-REBUILD.en.md) locate the step count in a repair table, the three bracket entries in figure 18 and the 1899 inspection order. The reported 1894 drawing still needs an item record and inscription.
 
 ## Maintain the records
 

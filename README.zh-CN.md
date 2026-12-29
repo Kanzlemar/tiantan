@@ -75,6 +75,8 @@ python3 -m gujian inspect examples/assembly.mp4 --showcase -o renders/review
 
 欢迎查证[殿前的高差](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-001)、[圜丘通高的两种记载](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-002)或[一张约摄于 1945 年的天花照片拍在哪里](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-006)。可以[在照片上选一处细节](https://kelaocai.github.io/tiantan/research/?lang=zh&region=F127.7e9a0b5e7efe.1136.720.696.522#QN-005)分享给别人。原图不便公开，提供图号、页码或馆藏号也很有帮助。
 
+[民国修缮表和清代工程做法册](docs/atlas/QING-REBUILD.md)里，能查到殿外白石三级，也能看到三层斗口大小不同。还缺一张标明踏面高差的剖面图，或一张能定位到[木样具体部位的黄签](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-004)。
+
 **[进入开放考据，整理一条线索](https://kelaocai.github.io/tiantan/research/?lang=zh)** · [六个课题与讨论](research/README.zh-CN.md) · [模型怎样使用史料](docs/EVIDENCE.md)
 
 ---
@@ -161,7 +163,7 @@ python3 tt.py demo
 用文本编辑器打开 [edits/workbench.json](edits/workbench.json)，把 `dragon` 下的 `"end": 108` 改成 `"end": 60`，保存后再运行一次 `python3 tt.py demo`。改回 `108` 并重新运行，即可恢复原剪辑。
 
 <details>
-<summary>查复原依据 · 111 条图像考据与 87 条纹样判读</summary>
+<summary>查复原依据 · 112 条图像考据与 87 条纹样判读</summary>
 
 ## 祈年殿图像考据
 
@@ -171,7 +173,7 @@ python3 tt.py demo
 
 **[在线打开图册](https://kelaocai.github.io/tiantan/?lang=zh)** · [GitHub 图文版](docs/atlas/README.md) · [下载离线版](https://kelaocai.github.io/tiantan/tiantan-atlas.zip)
 
-[把 1900 年和 2024 年放在一起看](https://kelaocai.github.io/tiantan/?lang=zh#A02+E119)，或放大看看[石栏下的龙和凤](https://kelaocai.github.io/tiantan/?lang=zh#F127+F124)。图册按部位整理了 111 条中英考据，39 张图版可放大、并排对照。每条都可回查出处，附图各自标明作者与许可。
+[把 1900 年和 2024 年放在一起看](https://kelaocai.github.io/tiantan/?lang=zh#A02+E119)，或放大看看[石栏下的龙和凤](https://kelaocai.github.io/tiantan/?lang=zh#F127+F124)。图册按部位整理了 112 条中英考据，39 张图版可放大、并排对照。每条都可回查出处，附图各自标明作者与许可。
 
 </details>
 

@@ -75,6 +75,8 @@ In the film model, the upper terrace sits **5.20 m** above ground. The column ba
 
 Help check [the height of the steps](https://kelaocai.github.io/tiantan/research/?lang=en#QN-001), [two conflicting totals for the Circular Mound](https://kelaocai.github.io/tiantan/research/?lang=en#QN-002) or [a ceiling photograph dated to around 1945](https://kelaocai.github.io/tiantan/research/?lang=en#QN-006). [Point to a detail in a photograph](https://kelaocai.github.io/tiantan/research/?lang=en&region=F127.7e9a0b5e7efe.1136.720.696.522#QN-005) and share the view. A page or drawing number helps even when the image is restricted.
 
+A [repair table and a Qing works register](docs/atlas/QING-REBUILD.en.md) record three stone steps and different bracket sizes. Can you help locate a section through those steps or a [label on the timber model](https://kelaocai.github.io/tiantan/research/?lang=en#QN-004)?
+
 **[Explore the evidence and contribute](https://kelaocai.github.io/tiantan/research/?lang=en)** · [All six discussions](research/README.md) · [How the model uses historical evidence](docs/EVIDENCE.en.md)
 
 <a id="直接下载三维模型"></a>
