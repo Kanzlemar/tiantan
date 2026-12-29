@@ -34,11 +34,11 @@ Pick one part of the Temple of Heaven. Your coding agent can model it in Python 
 
 **[Browse all open tasks](https://github.com/kelaocai/tiantan/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22)**. Check the comments and assignees first. If nobody has claimed the task, comment “I’ll take G01 and share a first draft by Friday.” Use your own task ID and date. The first claim counts. You can start right away.
 
-**Copy this into your coding agent** and replace the first line with your issue URL. The issue briefs are in Chinese.
+**Copy this into your coding agent** and replace the first line with your issue URL. Each task above includes instructions in English and Chinese.
 
 ```text
 https://github.com/kelaocai/tiantan/issues/20
-Read this issue and the contribution guide. Summarize the brief in English.
+Read the English brief in this issue and the contribution guide.
 Branch from the specified commit. Build only this component and test its parameters.
 Render locally in Blender. Inspect the wireframe, clay and material views and fix any issues.
 List sources, assumptions, reproduction steps and failed checks. Draft a PR for my review before publishing.
