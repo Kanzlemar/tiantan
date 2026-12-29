@@ -40,6 +40,8 @@ async page => {
     const target = {x: box.width * .5, y: box.height * .65};
     await canvas.click({position: target});
     await progress(1);
+    await canvas.click({position: target});
+    await progress(1);
     await click('backBtn');
     await progress(0);
     await tab.locator('.part').first().dragTo(canvas, {targetPosition: target});
@@ -76,6 +78,9 @@ async page => {
     await progress(183);
     await click('fullBtn');
     await progress(184);
+    check(await el('completed').isVisible(), 'Completion call to action');
+    await click('completedBtn');
+    check(await el('explodeBtn').getAttribute('aria-pressed') === 'false', 'Completion action toggles layers');
     await step(13);
     await tab.locator('#quiz button').first().click();
     check(await tab.locator('#quiz .correct').count() === 1, 'Quiz');
