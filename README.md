@@ -18,6 +18,12 @@ Fit 184 units in 21 stages, from the first terrace to the gilded finial. Pause t
 
 Pick one part of the Temple of Heaven. Your coding agent can model it in Python and render previews in Blender on your machine. Review the fit and submit the code and images.
 
+> **Crowdsourcing and revenue-sharing plan**
+>
+> RightOS Technology plans to promote and distribute the work through YouTube and distribution partners, and to license high-resolution images and footage through stock media platforms. If a release featuring your model or render earns revenue, we plan to share that revenue with you and other contributors for as long as the release continues to earn.
+>
+> We plan to track contributions through Git commits and a list of contributions used in each release, and to credit contributors in published files using C2PA. **Before you claim a task**, consider the time and computing resources you’ll provide. Eligibility, calculation methods, rates and payment schedules are still undecided. Claiming a task or having a PR merged does not guarantee payment. The [project license](LICENSE) remains unchanged.
+
 | Level | Component | Claim a task |
 |---|---|---|
 | Beginner | South steps of the Gate of Prayer for Good Harvests | [G01 · #20](https://github.com/kelaocai/tiantan/issues/20) |
