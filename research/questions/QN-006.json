@@ -6,13 +6,19 @@
   "status": "open",
   "period": ["北京 · 档案估年 1945 年 9 月 · JS04-069", "Beijing · estimated September 1945 · JS04-069"],
   "summary": ["档案标题指向祈年殿，图册里的另一张天花图却有相似的单龙。怎样辨认同一座建筑？", "The catalogue names the Hall of Prayer. A single dragon resembles a ceiling in another building. Which details can establish the location?"],
-  "model": ["保留 C33 的原始题名和地点存疑标注。祈年殿藻井另参考可定位的资料。可放大的两张图是现代殿内参照，JS04-069 请到档案馆页面查阅。", "We preserve C33’s catalogue title and flag the location as uncertain. Identifiable views inform the reconstruction. Both zoomable images are modern comparisons. Consult the archive for JS04-069."],
+  "model": ["保留 C33 的原始题名和地点存疑标注。祈年殿藻井另参考可定位的资料。首两张图是现代殿内参照，Z06 为旧影，JS04-069 请到档案馆页面查阅。", "We preserve C33’s catalogue title and flag the location as uncertain. Identifiable views inform the reconstruction. The first two views are modern. Z06 is a historical comparison. Consult the archive for JS04-069."],
   "claims": [
     {
       "status": "verified",
       "refs": ["C33"],
       "heading": ["JS04-069 · 档案题名", "JS04-069 · catalogue title"],
       "text": ["布里斯托大学中国历史照片项目将 JS04-069 归入 Stanfield 家族收藏，题名指向北京天坛祈年殿天花。1945 年 9 月列在“Estimated Date”（估计日期）栏。能核实的是著录，确切日期和建筑归属仍待旁证。", "Historical Photographs of China lists JS04-069 in the Stanfield Family collection. Its title identifies the ceiling of the Hall of Prayer in Beijing. September 1945 appears under “Estimated Date”. The exact date and building identification need corroboration."]
+    },
+    {
+      "status": "verified",
+      "refs": ["Z06"],
+      "heading": ["詹布鲁恩《天坛》 · 第三幅", "Zumbrun’s Temple of Heaven · plate 3"],
+      "text": ["第 6 页图题明确写有祈年殿。可对照井口外缘、井格与柱头的相对位置。该题名只适用于本幅，JS04-069 的地点仍待核实。", "The caption on PDF page 6 names the Hall of Prayer. Compare the rim, ceiling grid and column heads. The caption identifies this plate alone and leaves JS04-069 unresolved."]
     },
     {
       "status": "open",
@@ -25,7 +31,7 @@
     ["同一底片序列的底册、原背题、联系印样或摄影者日记，注明馆藏号。", "A register, verso caption, contact sheet or photographer’s diary for the series, with collection number."],
     ["可定位的同角度影像，标出至少两处可比较的井口和构件关系。", "A securely located view from a similar angle, pointing out at least two matching or differing structural features."]
   ],
-  "plates": ["I007", "I008", "C33", "C34", "T07"],
+  "plates": ["I007", "I008", "C33", "C34", "T07", "Z06"],
   "motifs": ["Z.07", "Z.09"],
   "shots": ["well", "grid"],
   "studio": {

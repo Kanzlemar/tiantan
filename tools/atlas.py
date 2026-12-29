@@ -150,6 +150,14 @@ def md(data, language):
     for t in data["topics"]:
         group = t["id"]
         lines += [f'<a id="group-{group}"></a>', "## " + t["label"][language]]
+        if group == "zumbrun":
+            lines.append(txt(
+                "Z01–Z32 按 PDF 页序排列，Z04–Z30 为 27 幅照片。约 1914 年为画册估年。Z03 将祭典印作 1913 年，"
+                "[书格](https://www.shuge.org/view/temple_of_heaven/)考订为 1914 年。"
+                "[加州大学藏本目录](https://catalog.hathitrust.org/Record/101745333) · [对照祈年殿天花](" + url + "#Z06+I007)",
+                "Z01–Z32 follow the PDF, with 27 photographs on Z04–Z30. The date c. 1914 refers to the album. "
+                "Z03 prints 1913 for the ceremony. [Shuge](https://www.shuge.org/view/temple_of_heaven/) dates it to 1914. "
+                "[University of California copy](https://catalog.hathitrust.org/Record/101745333) · [Compare ceilings](" + url + "#Z06+I007)"))
         group_items = [r for r in items if r["group"] == group]
         for r in sorted(group_items, key=lambda a: "image" not in a):
             k = r["id"]

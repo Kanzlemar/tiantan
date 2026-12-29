@@ -81,6 +81,8 @@ Help check [the height of the steps](https://kelaocai.github.io/tiantan/research
 
 The [repair table](https://kelaocai.github.io/tiantan/research/?lang=en&entry=steps#QN-001) counts three white stone steps. How high was each one? In the [Qing works register](https://kelaocai.github.io/tiantan/research/?lang=en&entry=lower#QN-004), follow the highlighted columns to compare the three tiers of brackets. [Read the reconstruction records](docs/atlas/QING-REBUILD.en.md).
 
+[All 32 pages of Zumbrun’s *Temple of Heaven*](docs/atlas/README.en.md#group-zumbrun) · [Compare the historic and modern ceiling views](https://kelaocai.github.io/tiantan/?lang=en#Z06+I007)
+
 **[Explore the evidence and contribute](https://kelaocai.github.io/tiantan/research/?lang=en)** · [All six discussions](research/README.md) · [How the model uses historical evidence](docs/EVIDENCE.en.md)
 
 <a id="直接下载三维模型"></a>

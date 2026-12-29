@@ -8,11 +8,11 @@
 
 **[Guangxu reconstruction · archival research supplement](QING-REBUILD.en.md)** (steps, works register, ritual diagrams and inspection order)
 
-Start with [the hall in 1900 and 2024](https://kelaocai.github.io/tiantan/?lang=en#A02+E119), [carved spouts](https://kelaocai.github.io/tiantan/?lang=en#F127+F124) or [gilded pillars](https://kelaocai.github.io/tiantan/?lang=en#I006+I008). The 113 notes cite 83 source pages. View 39 plates here and follow the other links to their publishers. Different crops, prints and frames in a sequence may share a source.
+Start with [the hall in 1900 and 2024](https://kelaocai.github.io/tiantan/?lang=en#A02+E119), [carved spouts](https://kelaocai.github.io/tiantan/?lang=en#F127+F124) or [gilded pillars](https://kelaocai.github.io/tiantan/?lang=en#I006+I008). The 145 notes cite 84 source pages. View 71 plates here and follow the other links to their publishers. Different crops, prints and frames in a sequence may share a source.
 
 Unzip the download and open `index.html` offline. Filter by subject, ID or keyword. Pick Compare on two plates, click to zoom and drag to pan.
 
-[Exterior and doors](#group-form) · [Historic views](#group-old) · [Eaves and plaque](#group-eaves) · [Caisson and interior](#group-inside) · [Stonework and spouts](#group-stone) · [Carved ramps](#group-ramp) · [Plans and aerials](#group-plan) · [Studies and details](#group-plate) · [Checks and exclusions](#group-check)
+[Exterior and doors](#group-form) · [Historic views](#group-old) · [Eaves and plaque](#group-eaves) · [Caisson and interior](#group-inside) · [Stonework and spouts](#group-stone) · [Carved ramps](#group-ramp) · [Plans and aerials](#group-plan) · [Studies and details](#group-plate) · [Checks and exclusions](#group-check) · [Zumbrun album](#group-zumbrun)
 
 ## Rights and contributions
 
@@ -741,3 +741,329 @@ The tenth caption moves to the Circular Mound. Its three tiers of dragon heads b
 **[T07 · Excluded · two other caissons, p. 012](https://kelaocai.github.io/tiantan/?lang=en#T07) · 1351 × 1780 px · [Source](https://www.dpm.org.cn/explode/others/208156.html) · [PDF](https://img.dpm.org.cn/Uploads/File/pdf/d2/c4/6b/d2c46b6e421e114a0b175e557043d36c.pdf)**
 
 The captions identify figure 1 as the Imperial Vault of Heaven and figure 2 as the Imperial Garden of the Forbidden City. Neither shows the Hall of Prayer for Good Harvests. For its ceiling, see T06, I007 and P17.
+
+<a id="group-zumbrun"></a>
+
+## Zumbrun album
+
+Z01–Z32 follow the PDF, with 27 photographs on Z04–Z30. The date c. 1914 refers to the album. Z03 prints 1913 for the ceremony. [Shuge](https://www.shuge.org/view/temple_of_heaven/) dates it to 1914. [University of California copy](https://catalog.hathitrust.org/Record/101745333) · [Compare ceilings](https://kelaocai.github.io/tiantan/?lang=en#Z06+I007)
+
+### Z01　Front cover · Hall and central approach
+
+[![Z01 · Front cover · Hall and central approach](thumbs/Z01.webp)](images/Z01.webp)
+
+Temple of Heaven, PDF p. 1. Compare the oval framing of the approach with Z05.
+
+[Z01 · Front cover · Hall and central approach](https://kelaocai.github.io/tiantan/?lang=en#Z01) · 4462 × 3600 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 1](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z02　Inside front cover
+
+[![Z02 · Inside front cover](thumbs/Z02.webp)](images/Z02.webp)
+
+Temple of Heaven, PDF p. 2. Original binding.
+
+[Z02 · Inside front cover](https://kelaocai.github.io/tiantan/?lang=en#Z02) · 4276 × 3585 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 2](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z03　Title page · publication and ceremony dates
+
+[![Z03 · Title page · publication and ceremony dates](thumbs/Z03.webp)](images/Z03.webp)
+
+Temple of Heaven, PDF p. 3. The text prints 23 December 1913. Shuge and Open Museum date the ceremony to 23 December 1914. The album date is approximate.
+
+[Z03 · Title page · publication and ceremony dates](https://kelaocai.github.io/tiantan/?lang=en#Z03) · 4156 × 3476 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 3](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z04　Entrance to the Temple of Heaven
+
+[![Z04 · Entrance to the Temple of Heaven](thumbs/Z04.webp)](images/Z04.webp)
+
+Plate 1 (PDF p. 4). The original English caption appears below the photograph.
+
+[Z04 · Entrance to the Temple of Heaven](https://kelaocai.github.io/tiantan/?lang=en#Z04) · 4114 × 3469 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 4](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z05　Hall of Prayer · central approach and terraces
+
+[![Z05 · Hall of Prayer · central approach and terraces](thumbs/Z05.webp)](images/Z05.webp)
+
+Plate 2 (PDF p. 5). Follow the ramp up to the returns of each balustrade. Perspective prevents direct measurement of step heights.
+
+[Z05 · Hall of Prayer · central approach and terraces](https://kelaocai.github.io/tiantan/?lang=en#Z05) · 4063 × 3468 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 5](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z06　Hall of Prayer · caisson and ceiling grid
+
+[![Z06 · Hall of Prayer · caisson and ceiling grid](thumbs/Z06.webp)](images/Z06.webp)
+
+Plate 3 (PDF p. 6). The caption names the Hall of Prayer. Trace the grid from the caisson to the column heads and compare I007.
+
+[Z06 · Hall of Prayer · caisson and ceiling grid](https://kelaocai.github.io/tiantan/?lang=en#Z06) · 3464 × 4019 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 6](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z07　Hall of Prayer · throne screen and columns
+
+[![Z07 · Hall of Prayer · throne screen and columns](thumbs/Z07.webp)](images/Z07.webp)
+
+Plate 4 (PDF p. 7). Trace where columns obscure the horizontal members above the screen.
+
+[Z07 · Hall of Prayer · throne screen and columns](https://kelaocai.github.io/tiantan/?lang=en#Z07) · 3457 × 4035 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 7](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z08　Hall of Prayer from the park
+
+[![Z08 · Hall of Prayer from the park](thumbs/Z08.webp)](images/Z08.webp)
+
+Plate 5 (PDF p. 8). The original English caption appears below the photograph.
+
+[Z08 · Hall of Prayer from the park](https://kelaocai.github.io/tiantan/?lang=en#Z08) · 3454 × 4015 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 8](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z09　Covered walk · beams and bays
+
+[![Z09 · Covered walk · beams and bays](thumbs/Z09.webp)](images/Z09.webp)
+
+Plate 6 (PDF p. 9). The original English caption appears below the photograph.
+
+[Z09 · Covered walk · beams and bays](https://kelaocai.github.io/tiantan/?lang=en#Z09) · 3452 × 4023 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 9](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z10　Hall of Prayer from the west
+
+[![Z10 · Hall of Prayer from the west](thumbs/Z10.webp)](images/Z10.webp)
+
+Plate 7 (PDF p. 10). The wall hides the base. Compare the three projecting eaves with Z05.
+
+[Z10 · Hall of Prayer from the west](https://kelaocai.github.io/tiantan/?lang=en#Z10) · 3461 × 4025 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 10](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z11　Imperial Vault of Heaven through an arch
+
+[![Z11 · Imperial Vault of Heaven through an arch](thumbs/Z11.webp)](images/Z11.webp)
+
+Plate 8 (PDF p. 11). Compare the single roof framed by the arch with the frontal view in Z13.
+
+[Z11 · Imperial Vault of Heaven through an arch](https://kelaocai.github.io/tiantan/?lang=en#Z11) · 3460 × 4043 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 11](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z12　Entrance to the Imperial Vault
+
+[![Z12 · Entrance to the Imperial Vault](thumbs/Z12.webp)](images/Z12.webp)
+
+Plate 9 (PDF p. 12). The original English caption appears below the photograph.
+
+[Z12 · Entrance to the Imperial Vault](https://kelaocai.github.io/tiantan/?lang=en#Z12) · 4080 × 3460 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 12](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z13　Imperial Vault and its steps
+
+[![Z13 · Imperial Vault and its steps](thumbs/Z13.webp)](images/Z13.webp)
+
+Plate 10 (PDF p. 13). The original English caption appears below the photograph.
+
+[Z13 · Imperial Vault and its steps](https://kelaocai.github.io/tiantan/?lang=en#Z13) · 4072 × 3465 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 13](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z14　Marble terrace and balustrade
+
+[![Z14 · Marble terrace and balustrade](thumbs/Z14.webp)](images/Z14.webp)
+
+Plate 11 (PDF p. 14). The original English caption appears below the photograph.
+
+[Z14 · Marble terrace and balustrade](https://kelaocai.github.io/tiantan/?lang=en#Z14) · 4093 × 3463 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 14](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z15　Circular Mound from the north
+
+[![Z15 · Circular Mound from the north](thumbs/Z15.webp)](images/Z15.webp)
+
+Plate 12 (PDF p. 15). The original English caption appears below the photograph.
+
+[Z15 · Circular Mound from the north](https://kelaocai.github.io/tiantan/?lang=en#Z15) · 4067 × 3467 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 15](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z16　Circular Mound by moonlight
+
+[![Z16 · Circular Mound by moonlight](thumbs/Z16.webp)](images/Z16.webp)
+
+Plate 13 (PDF p. 16). The original English caption appears below the photograph.
+
+[Z16 · Circular Mound by moonlight](https://kelaocai.github.io/tiantan/?lang=en#Z16) · 4082 × 3465 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 16](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z17　Bridge and entrance to the Hall of Abstinence
+
+[![Z17 · Bridge and entrance to the Hall of Abstinence](thumbs/Z17.webp)](images/Z17.webp)
+
+Plate 14 (PDF p. 17). The original English caption appears below the photograph.
+
+[Z17 · Bridge and entrance to the Hall of Abstinence](https://kelaocai.github.io/tiantan/?lang=en#Z17) · 3467 × 4081 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 17](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z18　Hall of Abstinence
+
+[![Z18 · Hall of Abstinence](thumbs/Z18.webp)](images/Z18.webp)
+
+Plate 15 (PDF p. 18). The original English caption appears below the photograph.
+
+[Z18 · Hall of Abstinence](https://kelaocai.github.io/tiantan/?lang=en#Z18) · 4083 × 3464 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 18](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z19　Throne formerly in the Hall of Abstinence
+
+[![Z19 · Throne formerly in the Hall of Abstinence](thumbs/Z19.webp)](images/Z19.webp)
+
+Plate 16 (PDF p. 19). The original English caption appears below the photograph.
+
+[Z19 · Throne formerly in the Hall of Abstinence](https://kelaocai.github.io/tiantan/?lang=en#Z19) · 3466 × 4094 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 19](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z20　Looking east from the Hall of Abstinence
+
+[![Z20 · Looking east from the Hall of Abstinence](thumbs/Z20.webp)](images/Z20.webp)
+
+Plate 17 (PDF p. 20). The original English caption appears below the photograph.
+
+[Z20 · Looking east from the Hall of Abstinence](https://kelaocai.github.io/tiantan/?lang=en#Z20) · 4079 × 3467 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 20](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z21　Entrance to the robing room
+
+[![Z21 · Entrance to the robing room](thumbs/Z21.webp)](images/Z21.webp)
+
+Plate 18 (PDF p. 21). The original English caption appears below the photograph.
+
+[Z21 · Entrance to the robing room](https://kelaocai.github.io/tiantan/?lang=en#Z21) · 4081 × 3459 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 21](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z22　Yuan Shikai in ceremonial robes
+
+[![Z22 · Yuan Shikai in ceremonial robes](thumbs/Z22.webp)](images/Z22.webp)
+
+Plate 19 (PDF p. 22). See Z03 for the ceremony date.
+
+[Z22 · Yuan Shikai in ceremonial robes](https://kelaocai.github.io/tiantan/?lang=en#Z22) · 3466 × 4082 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 22](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z23　Calf for the sacrifice
+
+[![Z23 · Calf for the sacrifice](thumbs/Z23.webp)](images/Z23.webp)
+
+Plate 20 (PDF p. 23). See Z03 for the ceremony date.
+
+[Z23 · Calf for the sacrifice](https://kelaocai.github.io/tiantan/?lang=en#Z23) · 4087 × 3468 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 23](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z24　Ritual attendants
+
+[![Z24 · Ritual attendants](thumbs/Z24.webp)](images/Z24.webp)
+
+Plate 21 (PDF p. 24). See Z03 for the ceremony date.
+
+[Z24 · Ritual attendants](https://kelaocai.github.io/tiantan/?lang=en#Z24) · 4126 × 3480 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 24](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z25　Tablet leaving the altar
+
+[![Z25 · Tablet leaving the altar](thumbs/Z25.webp)](images/Z25.webp)
+
+Plate 22 (PDF p. 25). See Z03 for the ceremony date.
+
+[Z25 · Tablet leaving the altar](https://kelaocai.github.io/tiantan/?lang=en#Z25) · 3485 × 4119 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 25](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z26　Drums, gongs and bells
+
+[![Z26 · Drums, gongs and bells](thumbs/Z26.webp)](images/Z26.webp)
+
+Plate 23 (PDF p. 26). See Z03 for the ceremony date.
+
+[Z26 · Drums, gongs and bells](https://kelaocai.github.io/tiantan/?lang=en#Z26) · 3486 × 4101 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 26](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z27　Flute players and singers
+
+[![Z27 · Flute players and singers](thumbs/Z27.webp)](images/Z27.webp)
+
+Plate 24 (PDF p. 27). See Z03 for the ceremony date.
+
+[Z27 · Flute players and singers](https://kelaocai.github.io/tiantan/?lang=en#Z27) · 4124 × 3495 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 27](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z28　Yuan Shikai leaving the altar
+
+[![Z28 · Yuan Shikai leaving the altar](thumbs/Z28.webp)](images/Z28.webp)
+
+Plate 25 (PDF p. 28). See Z03 for the ceremony date.
+
+[Z28 · Yuan Shikai leaving the altar](https://kelaocai.github.io/tiantan/?lang=en#Z28) · 3500 × 4090 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 28](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z29　Official in ceremonial robes
+
+[![Z29 · Official in ceremonial robes](thumbs/Z29.webp)](images/Z29.webp)
+
+Plate 26 (PDF p. 29). See Z03 for the ceremony date.
+
+[Z29 · Official in ceremonial robes](https://kelaocai.github.io/tiantan/?lang=en#Z29) · 3492 × 4099 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 29](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z30　Looking north across the Circular Mound
+
+[![Z30 · Looking north across the Circular Mound](thumbs/Z30.webp)](images/Z30.webp)
+
+Plate 27 (PDF p. 30). The caption looks north. Compare the reverse approach in Z15.
+
+[Z30 · Looking north across the Circular Mound](https://kelaocai.github.io/tiantan/?lang=en#Z30) · 4095 × 3489 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 30](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z31　Inside back cover · library barcode
+
+[![Z31 · Inside back cover · library barcode](thumbs/Z31.webp)](images/Z31.webp)
+
+Temple of Heaven, PDF p. 31. Original binding.
+
+[Z31 · Inside back cover · library barcode](https://kelaocai.github.io/tiantan/?lang=en#Z31) · 4143 × 3546 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 31](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview
+
+### Z32　Back cover
+
+[![Z32 · Back cover](thumbs/Z32.webp)](images/Z32.webp)
+
+Temple of Heaven, PDF p. 32. Original binding.
+
+[Z32 · Back cover](https://kelaocai.github.io/tiantan/?lang=en#Z32) · 4392 × 3578 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 32](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [Marked public domain](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · WebP preview

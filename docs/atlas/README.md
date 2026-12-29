@@ -8,11 +8,11 @@
 
 **[光绪祈年殿重建 · 图档考据补编](QING-REBUILD.md)**（殿外三级、工程册、会典图和派验谕旨）
 
-从 [1900 年和 2024 年的正面照](https://kelaocai.github.io/tiantan/?lang=zh#A02+E119)看起，或放大[龙凤出水](https://kelaocai.github.io/tiantan/?lang=zh#F127+F124)和[柱身金纹](https://kelaocai.github.io/tiantan/?lang=zh#I006+I008)。这里有 113 条考据，来自 83 个页面。39 张附图可直接打开，其余条目请到来源页看图。同底片、局部与连拍分开编号，编号数量不能当作独立证据数。
+从 [1900 年和 2024 年的正面照](https://kelaocai.github.io/tiantan/?lang=zh#A02+E119)看起，或放大[龙凤出水](https://kelaocai.github.io/tiantan/?lang=zh#F127+F124)和[柱身金纹](https://kelaocai.github.io/tiantan/?lang=zh#I006+I008)。这里有 145 条考据，来自 84 个页面。71 张附图可直接打开，其余条目请到来源页看图。同底片、局部与连拍分开编号，编号数量不能当作独立证据数。
 
 解压后双击 `index.html` 即可离线看图。可按部位、编号或关键词筛选，点两张图的「对照」并排查看。点击可放大，拖动可检查局部。
 
-[全景与门窗](#group-form) · [旧影对读](#group-old) · [外檐与匾额](#group-eaves) · [藻井与内檐](#group-inside) · [望柱与出水](#group-stone) · [御路石与雕法](#group-ramp) · [测绘与航拍](#group-plan) · [档案图解与照片](#group-plate) · [辨误与旁证](#group-check)
+[全景与门窗](#group-form) · [旧影对读](#group-old) · [外檐与匾额](#group-eaves) · [藻井与内檐](#group-inside) · [望柱与出水](#group-stone) · [御路石与雕法](#group-ramp) · [测绘与航拍](#group-plan) · [档案图解与照片](#group-plate) · [辨误与旁证](#group-check) · [詹布鲁恩《天坛》](#group-zumbrun)
 
 ## 图版使用与共建
 
@@ -741,3 +741,329 @@ Attributed to Lai Afong · Cornell University Library, 2527150 · [北京城天�
 **[T07 · 排除 · 皇穹宇与御花园藻井，页 012](https://kelaocai.github.io/tiantan/?lang=zh#T07) · 1351 × 1780 px · [查出处](https://www.dpm.org.cn/explode/others/208156.html) · [PDF](https://img.dpm.org.cn/Uploads/File/pdf/d2/c4/6b/d2c46b6e421e114a0b175e557043d36c.pdf)**
 
 故宫博物院原刊图 1 为北京天坛皇穹宇，图 2 为紫禁城御花园。两图都不能作为祈年殿藻井的依据。祈年殿内景见 T06、I007 和 P17。
+
+<a id="group-zumbrun"></a>
+
+## 詹布鲁恩《天坛》
+
+Z01–Z32 按 PDF 页序排列，Z04–Z30 为 27 幅照片。约 1914 年为画册估年。Z03 将祭典印作 1913 年，[书格](https://www.shuge.org/view/temple_of_heaven/)考订为 1914 年。[加州大学藏本目录](https://catalog.hathitrust.org/Record/101745333) · [对照祈年殿天花](https://kelaocai.github.io/tiantan/?lang=zh#Z06+I007)
+
+### Z01　封面 · 祈年殿与御路
+
+[![Z01 · 封面 · 祈年殿与御路](thumbs/Z01.webp)](images/Z01.webp)
+
+《天坛》PDF 第 1 页。封面椭圆图可与 Z05 对读，注意御路两侧的裁切。
+
+[Z01 · 封面 · 祈年殿与御路](https://kelaocai.github.io/tiantan/?lang=zh#Z01) · 4462 × 3600 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 1](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z02　封二 · 装帧
+
+[![Z02 · 封二 · 装帧](thumbs/Z02.webp)](images/Z02.webp)
+
+《天坛》PDF 第 2 页。保留装帧原貌。
+
+[Z02 · 封二 · 装帧](https://kelaocai.github.io/tiantan/?lang=zh#Z02) · 4276 × 3585 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 2](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z03　扉页 · 出版信息与祭典日期
+
+[![Z03 · 扉页 · 出版信息与祭典日期](thumbs/Z03.webp)](images/Z03.webp)
+
+《天坛》PDF 第 3 页。原文将祭典记为 1913 年 12 月 23 日，书格与开放博物馆考订为 1914 年 12 月 23 日。约 1914 年为画册估年。
+
+[Z03 · 扉页 · 出版信息与祭典日期](https://kelaocai.github.io/tiantan/?lang=zh#Z03) · 4156 × 3476 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 3](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z04　天坛入口
+
+[![Z04 · 天坛入口](thumbs/Z04.webp)](images/Z04.webp)
+
+《天坛》第 1 幅（PDF 第 4 页）。保留原页英文图题。
+
+[Z04 · 天坛入口](https://kelaocai.github.io/tiantan/?lang=zh#Z04) · 4114 × 3469 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 4](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z05　祈年殿正面 · 御路与三层坛台
+
+[![Z05 · 祈年殿正面 · 御路与三层坛台](thumbs/Z05.webp)](images/Z05.webp)
+
+《天坛》第 2 幅（PDF 第 5 页）。沿御路往上看，逐层辨认栏杆转折与檐口。透视照片不能直接量出台阶高度。
+
+[Z05 · 祈年殿正面 · 御路与三层坛台](https://kelaocai.github.io/tiantan/?lang=zh#Z05) · 4063 × 3468 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 5](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z06　祈年殿天花 · 藻井与井格
+
+[![Z06 · 祈年殿天花 · 藻井与井格](thumbs/Z06.webp)](images/Z06.webp)
+
+《天坛》第 3 幅（PDF 第 6 页）。原题明确写有祈年殿。由藻井向外追踪井格与柱头的关系，与 I007 对看。
+
+[Z06 · 祈年殿天花 · 藻井与井格](https://kelaocai.github.io/tiantan/?lang=zh#Z06) · 3464 × 4019 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 6](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z07　祈年殿内 · 宝座屏风与柱列
+
+[![Z07 · 祈年殿内 · 宝座屏风与柱列](thumbs/Z07.webp)](images/Z07.webp)
+
+《天坛》第 4 幅（PDF 第 7 页）。看屏风上方横向构件与前后柱列的遮挡关系。
+
+[Z07 · 祈年殿内 · 宝座屏风与柱列](https://kelaocai.github.io/tiantan/?lang=zh#Z07) · 3457 × 4035 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 7](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z08　从园中望祈年殿
+
+[![Z08 · 从园中望祈年殿](thumbs/Z08.webp)](images/Z08.webp)
+
+《天坛》第 5 幅（PDF 第 8 页）。保留原页英文图题。
+
+[Z08 · 从园中望祈年殿](https://kelaocai.github.io/tiantan/?lang=zh#Z08) · 3454 × 4015 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 8](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z09　长廊 · 梁架与开间
+
+[![Z09 · 长廊 · 梁架与开间](thumbs/Z09.webp)](images/Z09.webp)
+
+《天坛》第 6 幅（PDF 第 9 页）。保留原页英文图题。
+
+[Z09 · 长廊 · 梁架与开间](https://kelaocai.github.io/tiantan/?lang=zh#Z09) · 3452 × 4023 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 9](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z10　自西望祈年殿
+
+[![Z10 · 自西望祈年殿](thumbs/Z10.webp)](images/Z10.webp)
+
+《天坛》第 7 幅（PDF 第 10 页）。墙头遮住台基，三重檐的出挑仍可与正面照对读。
+
+[Z10 · 自西望祈年殿](https://kelaocai.github.io/tiantan/?lang=zh#Z10) · 3461 × 4025 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 10](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z11　门洞中望皇穹宇
+
+[![Z11 · 门洞中望皇穹宇](thumbs/Z11.webp)](images/Z11.webp)
+
+《天坛》第 8 幅（PDF 第 11 页）。门洞框出单檐圆殿，可与 Z13 正面对照。
+
+[Z11 · 门洞中望皇穹宇](https://kelaocai.github.io/tiantan/?lang=zh#Z11) · 3460 × 4043 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 11](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z12　皇穹宇院门
+
+[![Z12 · 皇穹宇院门](thumbs/Z12.webp)](images/Z12.webp)
+
+《天坛》第 9 幅（PDF 第 12 页）。保留原页英文图题。
+
+[Z12 · 皇穹宇院门](https://kelaocai.github.io/tiantan/?lang=zh#Z12) · 4080 × 3460 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 12](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z13　皇穹宇正面与踏跺
+
+[![Z13 · 皇穹宇正面与踏跺](thumbs/Z13.webp)](images/Z13.webp)
+
+《天坛》第 10 幅（PDF 第 13 页）。保留原页英文图题。
+
+[Z13 · 皇穹宇正面与踏跺](https://kelaocai.github.io/tiantan/?lang=zh#Z13) · 4072 × 3465 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 13](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z14　石坛栏板与望柱
+
+[![Z14 · 石坛栏板与望柱](thumbs/Z14.webp)](images/Z14.webp)
+
+《天坛》第 11 幅（PDF 第 14 页）。保留原页英文图题。
+
+[Z14 · 石坛栏板与望柱](https://kelaocai.github.io/tiantan/?lang=zh#Z14) · 4093 × 3463 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 14](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z15　自北接近圜丘
+
+[![Z15 · 自北接近圜丘](thumbs/Z15.webp)](images/Z15.webp)
+
+《天坛》第 12 幅（PDF 第 15 页）。保留原页英文图题。
+
+[Z15 · 自北接近圜丘](https://kelaocai.github.io/tiantan/?lang=zh#Z15) · 4067 × 3467 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 15](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z16　月下圜丘
+
+[![Z16 · 月下圜丘](thumbs/Z16.webp)](images/Z16.webp)
+
+《天坛》第 13 幅（PDF 第 16 页）。保留原页英文图题。
+
+[Z16 · 月下圜丘](https://kelaocai.github.io/tiantan/?lang=zh#Z16) · 4082 × 3465 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 16](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z17　斋宫入口与桥
+
+[![Z17 · 斋宫入口与桥](thumbs/Z17.webp)](images/Z17.webp)
+
+《天坛》第 14 幅（PDF 第 17 页）。保留原页英文图题。
+
+[Z17 · 斋宫入口与桥](https://kelaocai.github.io/tiantan/?lang=zh#Z17) · 3467 × 4081 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 17](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z18　斋宫殿宇
+
+[![Z18 · 斋宫殿宇](thumbs/Z18.webp)](images/Z18.webp)
+
+《天坛》第 15 幅（PDF 第 18 页）。保留原页英文图题。
+
+[Z18 · 斋宫殿宇](https://kelaocai.github.io/tiantan/?lang=zh#Z18) · 4083 × 3464 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 18](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z19　斋宫旧置宝座
+
+[![Z19 · 斋宫旧置宝座](thumbs/Z19.webp)](images/Z19.webp)
+
+《天坛》第 16 幅（PDF 第 19 页）。保留原页英文图题。
+
+[Z19 · 斋宫旧置宝座](https://kelaocai.github.io/tiantan/?lang=zh#Z19) · 3466 × 4094 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 19](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z20　从斋宫向东望
+
+[![Z20 · 从斋宫向东望](thumbs/Z20.webp)](images/Z20.webp)
+
+《天坛》第 17 幅（PDF 第 20 页）。保留原页英文图题。
+
+[Z20 · 从斋宫向东望](https://kelaocai.github.io/tiantan/?lang=zh#Z20) · 4079 × 3467 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 20](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z21　更衣处入口
+
+[![Z21 · 更衣处入口](thumbs/Z21.webp)](images/Z21.webp)
+
+《天坛》第 18 幅（PDF 第 21 页）。保留原页英文图题。
+
+[Z21 · 更衣处入口](https://kelaocai.github.io/tiantan/?lang=zh#Z21) · 4081 × 3459 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 21](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z22　袁世凯身着祭服
+
+[![Z22 · 袁世凯身着祭服](thumbs/Z22.webp)](images/Z22.webp)
+
+《天坛》第 19 幅（PDF 第 22 页）。祭典年份见 Z03。
+
+[Z22 · 袁世凯身着祭服](https://kelaocai.github.io/tiantan/?lang=zh#Z22) · 3466 × 4082 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 22](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z23　祭牛
+
+[![Z23 · 祭牛](thumbs/Z23.webp)](images/Z23.webp)
+
+《天坛》第 20 幅（PDF 第 23 页）。祭典年份见 Z03。
+
+[Z23 · 祭牛](https://kelaocai.github.io/tiantan/?lang=zh#Z23) · 4087 × 3468 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 23](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z24　助祭人员
+
+[![Z24 · 助祭人员](thumbs/Z24.webp)](images/Z24.webp)
+
+《天坛》第 21 幅（PDF 第 24 页）。祭典年份见 Z03。
+
+[Z24 · 助祭人员](https://kelaocai.github.io/tiantan/?lang=zh#Z24) · 4126 × 3480 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 24](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z25　神牌离坛
+
+[![Z25 · 神牌离坛](thumbs/Z25.webp)](images/Z25.webp)
+
+《天坛》第 22 幅（PDF 第 25 页）。祭典年份见 Z03。
+
+[Z25 · 神牌离坛](https://kelaocai.github.io/tiantan/?lang=zh#Z25) · 3485 × 4119 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 25](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z26　鼓、锣与钟
+
+[![Z26 · 鼓、锣与钟](thumbs/Z26.webp)](images/Z26.webp)
+
+《天坛》第 23 幅（PDF 第 26 页）。祭典年份见 Z03。
+
+[Z26 · 鼓、锣与钟](https://kelaocai.github.io/tiantan/?lang=zh#Z26) · 3486 × 4101 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 26](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z27　笛手与歌者
+
+[![Z27 · 笛手与歌者](thumbs/Z27.webp)](images/Z27.webp)
+
+《天坛》第 24 幅（PDF 第 27 页）。祭典年份见 Z03。
+
+[Z27 · 笛手与歌者](https://kelaocai.github.io/tiantan/?lang=zh#Z27) · 4124 × 3495 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 27](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z28　祭毕袁世凯离坛
+
+[![Z28 · 祭毕袁世凯离坛](thumbs/Z28.webp)](images/Z28.webp)
+
+《天坛》第 25 幅（PDF 第 28 页）。祭典年份见 Z03。
+
+[Z28 · 祭毕袁世凯离坛](https://kelaocai.github.io/tiantan/?lang=zh#Z28) · 3500 × 4090 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 28](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z29　身着祭服的官员
+
+[![Z29 · 身着祭服的官员](thumbs/Z29.webp)](images/Z29.webp)
+
+《天坛》第 26 幅（PDF 第 29 页）。祭典年份见 Z03。
+
+[Z29 · 身着祭服的官员](https://kelaocai.github.io/tiantan/?lang=zh#Z29) · 3492 × 4099 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 29](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z30　圜丘北望
+
+[![Z30 · 圜丘北望](thumbs/Z30.webp)](images/Z30.webp)
+
+《天坛》第 27 幅（PDF 第 30 页）。按原题向北看，与从北侧接近圜丘的 Z15 反向对读。
+
+[Z30 · 圜丘北望](https://kelaocai.github.io/tiantan/?lang=zh#Z30) · 4095 × 3489 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 30](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z31　封三 · 馆藏条码
+
+[![Z31 · 封三 · 馆藏条码](thumbs/Z31.webp)](images/Z31.webp)
+
+《天坛》PDF 第 31 页。保留装帧原貌。
+
+[Z31 · 封三 · 馆藏条码](https://kelaocai.github.io/tiantan/?lang=zh#Z31) · 4143 × 3546 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 31](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
+
+### Z32　封底
+
+[![Z32 · 封底](thumbs/Z32.webp)](images/Z32.webp)
+
+《天坛》PDF 第 32 页。保留装帧原貌。
+
+[Z32 · 封底](https://kelaocai.github.io/tiantan/?lang=zh#Z32) · 4392 × 3578 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+
+John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Peking Art Series III, PDF p. 32](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · [来源标为公有领域](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111) · 缩览 / WebP
