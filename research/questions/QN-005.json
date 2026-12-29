@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema.json",
+  "id": "QN-005",
+  "short": ["螭首里的水道", "Inside a stone spout"],
+  "title": ["雨水怎样穿过汉白玉螭首？", "How does rain pass through a stone dragon?"],
+  "period": ["祈谷坛 · 上层石栏", "Altar of Prayer · upper balustrade"],
+  "status": "open",
+  "summary": ["嘴里的开口可以放大看，石头内部的水道却看不到。先确定是哪一层、哪一座坛的出水口。", "The opening in the mouth is visible. The channel inside the stone is hidden. First establish which altar and which tier the photograph shows."],
+  "model": ["原片和光影研究稿按层表现出口形态。网页装配台省略了外围石栏。现有造型供观察外观，不能据此断定进水位置、坡度或内部水路。", "The film and lighting study depict the outlets by tier. The lightweight studio omits the outer balustrades. The model does not establish the inlet, gradient or internal path."],
+  "claims": [
+    {
+      "status": "supported",
+      "refs": ["A", "F127", "F126"],
+      "heading": ["上层螭首 · 可见的外形", "Upper-tier dragon · visible details"],
+      "text": ["公园资料将三层出水装饰自上而下记作螭首、凤首、云朵。F127 与 F126 是同一摄影者的近照，能对读卷鼻、开口与角根。照片未显示内部水道。", "The park identifies dragon heads, phoenix heads and clouds on the upper, middle and lower outlets respectively. Close-ups F127 and F126 by the same photographer show the nose, opening and horn bases. The internal channel is hidden."]
+    },
+    {
+      "status": "open",
+      "refs": ["WATER", "OUTLET", "F125"],
+      "heading": ["石内通道 · 走向未知", "Internal passage · route unknown"],
+      "text": ["出水口的外形和石栏的位置可作定位。正面的黑色孔洞不能给出孔道长度或与坛面接合的做法。", "The outlet and balustrade help locate the feature. A dark opening seen from the front cannot tell us its depth or how it meets the paving."]
+    },
+    {
+      "status": "open",
+      "refs": ["BP11", "REPRINT", "M04"],
+      "heading": ["修缮表能定位哪一件？", "Which carving does the repair table describe?"],
+      "text": ["民国修缮概览第 11 页在“台面墁地”上一行列有石饰残缺和修补。另一影本重印同表。结合 M04 的勾嘴外形，可查修缮痕迹，仍无法对应到 F127 这一处，表内也没有水道剖面。", "The row above terrace paving on p. 11 of the Beiping report records damage and repairs to stone carvings. The other scan reproduces the same table. M04 shows outlet shapes. A location key is needed to match this work to F127, and the table gives no section through the channel."]
+    }
+  ],
+  "needs": [
+    ["标有上层方位、进水口与出水口的修缮剖面或构造记录。", "A repair drawing or description showing orientation, inlet and outlet on the upper tier."],
+    ["同一处螭首的背面、侧面或雨天排水记录，附方位、日期和原始出处。", "Rear, side or rainy-day views of the same spout, with location, date and original source."]
+  ],
+  "plates": ["F127", "F126", "F125", "F124", "M04"],
+  "motifs": ["S.07", "S.08"],
+  "shots": ["slab"],
+  "history": [
+    {
+      "date": "2026-12-28",
+      "note": ["把可见的螭首与未见的水道分开记录。", "Separated the visible spout from the concealed passage."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["按公园原文区分望柱纹饰与出水装饰。", "Distinguished outlet carvings from post decoration following the park entry."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["补入民国修缮表和 M04 勾嘴大样，保留水道走向待查。", "Added the repair table and M04 outlet details. The channel remains unresolved."]
+    }
+  ],
+  "issue": 12
+}

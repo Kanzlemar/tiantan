@@ -1,0 +1,113 @@
+{
+  "$schema": "../schema.json",
+  "id": "QN-001",
+  "short": ["祈年殿的台基", "The Hall’s terraces"],
+  "title": ["祈年殿前的 52 厘米从哪里来？", "Where do the extra 52 cm come from?"],
+  "status": "conflict",
+  "period": ["祈谷坛 · 光绪重建形制与现状", "Altar of Prayer · Guangxu reconstruction and present site"],
+  "summary": ["模型里，从地面量到上层坛面是 5.20 米，量到柱础底却是 5.72 米。实物的两处标高也相差 52 厘米吗？", "In the model the upper terrace sits 5.20 m above grade and the column bases start at 5.72 m. Does a survey of the hall show the same 52 cm difference?"],
+  "model": ["原片以坛台下的地面为零点。三层坛面依次在 1.69、3.38、5.20 米，殿坪基准在 5.72 米，宝顶最高点在 36.80 米。上层坛面到宝顶相差 31.60 米。踏跺的做法仍需现场剖面确认。", "The film sets zero at the foot of the terraces. The levels rise to 1.69, 3.38 and 5.20 m. Column bases start at 5.72 m. The finial reaches 36.80 m, or 31.60 m above the upper terrace. A measured section is still needed at the steps."],
+  "claims": [
+    {
+      "status": "verified",
+      "refs": ["A"],
+      "heading": ["5.20 米 · 三层殿基", "5.20 m · three terraces"],
+      "text": ["北京市公园管理中心 2019 年 12 月的《祈年殿》分别列出殿高 31.6 米、三层殿基合计 5.2 米和通高 36.8 米。这里核实的是原文。", "The park authority’s December 2019 entry gives 31.6 m for the hall, 5.2 m for the three terraces and 36.8 m overall. This verifies the published figures."]
+    },
+    {
+      "status": "conflict",
+      "refs": ["F", "TRAVEL", "PARK"],
+      "heading": ["6 米与 5.6 米 · 两种记载", "6 m and 5.6 m · other accounts"],
+      "text": ["同一机构 2019 年 9 月的介绍写三层石台高 6 米。北京旅游网写祈谷坛三层高 5.6 米。天坛公园另给出坛殿通高约 38 米，指坛与殿的合计。各文的起止点和取整方式待核。", "A September 2019 article from the same authority gives 6 m for the terraces. Visit Beijing gives 5.6 m. The park’s estimate of 38 m covers the terraces and hall together. The endpoints and rounding of each account need checking."]
+    },
+    {
+      "status": "conflict",
+      "refs": ["APRIL", "TRAVEL", "PARK"],
+      "heading": ["同是 38 米，起点在哪里？", "What does 38 m include?"],
+      "text": ["公园管理中心 2019 年 4 月的文章先述石台高 6 米，再写殿高 38 米。北京旅游网也将 38 米写在殿的描述中。天坛公园标为坛殿通高约 38 米。前两处没有交代 38 米的起点，不能自行再加坛高。同一机构多次刊文也不能直接算作多次独立实测。", "In April 2019 the park authority lists a 6 m platform and describes the hall as 38 m high. Visit Beijing also gives 38 m in its description of the hall. The park itself gives about 38 m for the combined height. The first two entries leave the starting point unspecified, so adding the platform again would be unjustified. Repeated descriptions do not establish independent surveys."]
+    },
+    {
+      "status": "verified",
+      "refs": ["BP10", "BP11", "REPRINT", "QING3"],
+      "heading": ["白石三级 · 勘查表写了几级？", "Three white stone steps · what did the inspectors count?"],
+      "text": ["《旧都文物整理第一期实施工程概览》第 11 页「台面墁地」勘查栏记“殿外周圍白石三級”。两个影本是同一张表。第 10 页和《会典图》卷三的九、九、十级指三层祈谷坛的大阶。表中没有单级高度或柱础标高。", "On p. 11 the repair survey lists three white stone steps around the hall under terrace paving. Both scans reproduce one table. The nine, nine and ten steps on p. 10 and in vol. 3 of the Qing diagrams belong to the three altar tiers. No riser height or column-base level is given."]
+    },
+    {
+      "status": "verified",
+      "refs": ["TREAD", "STEPS", "HALL", "POST"],
+      "heading": ["5.72 米 · 模型殿坪基准", "5.72 m · model floor datum"],
+      "text": ["三层坛台合计 5.20 米。程序另画三级踏跺，每级 0.174 米。最上一级踏面在 5.722 米，比柱础底的独立基准 5.720 米高 2 毫米。这个比较只取踏面，不含另画的铺面和中央圆石。", "The terraces total 5.20 m. Three model risers of 0.174 m put the top tread at 5.722 m, 2 mm above the separate 5.720 m column-base datum. The comparison excludes the separately drawn paving and central stone."]
+    },
+    {
+      "status": "verified",
+      "refs": ["HALL", "FINIAL", "TIP"],
+      "heading": ["36.80 米 · 核算原片宝顶", "36.80 m · checking the model finial"],
+      "text": ["原片完工状态下，殿坪标高 5.72 米，加上安装偏移 28.59 米和鎏金宝顶高度 2.49 米，合计 36.80 米。若从上层坛面量起，则是 31.60 米。这里能核实的是模型坐标。", "In the completed film model the floor datum (5.72 m), placement above that datum (28.59 m) and gilded finial height (2.49 m) sum to 36.80 m. Starting at the upper terrace gives 31.60 m. These are model coordinates."]
+    },
+    {
+      "status": "open",
+      "refs": ["A", "STEPS"],
+      "heading": ["实物的 52 厘米 · 待测绘核对", "52 cm at the site?"],
+      "text": ["公园介绍没有单列上层坛面到柱础底的尺寸。现有数据不能证明实物也有这段高差，更不能用它解释各篇介绍之间的差值。", "The park entry gives no separate rise to the column bases. The model offset cannot establish a physical rise or explain the differences between publications."]
+    },
+    {
+      "status": "open",
+      "refs": ["N"],
+      "heading": ["修缮档案 · 哪一年的坛面？", "Repair records · which terrace surface?"],
+      "text": ["2006 年《北京晚报》报道祈谷坛曾改铺水泥方砖，后又恢复金砖墁地。文中还说，马旭初于 1996 年 5 月向天坛捐赠父亲马增祺参与 1935 年大修时的工程手记副本。报道另提图纸，未列清单。要对照不同时期的测量，须注明测的是铺装面还是基层。铺装史本身不能证明高差改变。", "A 2006 Beijing Evening News report describes replacement paving on the altar and the return to traditional bricks. It says that in May 1996 Ma Xuchu donated a copy of his father Ma Zengqi’s notes on the 1935 repairs to the Temple of Heaven. It mentions drawings without an inventory. Distinguish the finished surface from its bedding when comparing surveys. Repaving alone does not establish a change in level."]
+    },
+    {
+      "status": "open",
+      "refs": ["SCAN23", "SCAN24"],
+      "heading": ["扫描工作已报道，剖面尚缺", "A scan was reported. Where is the section?"],
+      "text": ["两篇报道都涉及中轴线实景三维工作，不能算两次独立复测。本站没有取得祈年殿点云、控制点或带标高的剖面，报道所说的记录精度不能移用于模型。", "Both articles describe the central-axis survey programme. They cannot establish two independent measurements. We have no point cloud, control points or levelled section for the hall. The surveyors’ reported precision cannot be attributed to the model."]
+    }
+  ],
+  "needs": [
+    ["一张同时标出地面、上层坛面、殿坪和宝顶的测绘剖面，附图号及测绘年代。", "A dated survey section with a drawing number and levels for grade, upper terrace, hall floor and finial."],
+    ["一组能辨认三级踏跺的侧面照片，注明拍摄位置、镜头参数与同一平面的已知尺度。", "Side views showing the risers, with camera position, lens information and a known length in the same plane."],
+    ["请标明三级白石的方位、各级踏面、上层坛面与柱础底的同基准标高，并说明修缮年代。", "Locate the three steps and provide levels for each tread, the upper terrace and the column bases on one datum, with the repair date."]
+  ],
+  "plates": ["E117", "E119", "I006", "M02"],
+  "motifs": ["S.01"],
+  "shots": ["slab", "tall"],
+  "studio": {
+    "part": "p-b13c21e784a3c4-01",
+    "groups": ["stone", "finial"],
+    "kinds": ["柱础", "殿心 · 黑色金砖"]
+  },
+  "dimensions": {
+    "unit": "m",
+    "tiers": [
+      1.69,
+      1.69,
+      1.82
+    ],
+    "floor": 5.72,
+    "step": 0.174,
+    "tip": 36.8
+  },
+  "history": [
+    {
+      "date": "2026-12-28",
+      "note": ["区分坛面、踏跺与柱础基准，保留现有几何，征集同一零点的剖面。", "Separated the terrace, steps and column-base datum. Geometry retained pending a section with a common zero."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["把踏面计算与待实测的高差分列，标清比较时排除的铺面。", "Separated the calculated tread height from the unsurveyed rise and excluded the paving explicitly."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["补录 2019 年 4 月的表述，区分“殿高”与“坛殿通高”。", "Added the April 2019 wording and distinguished hall height from combined height."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["民国勘查表支持殿外白石三级，52 厘米和每级高度仍待实测。", "Found three steps in the Beiping inspection table. The 52 cm rise and riser heights still need a survey."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["补记 1935 年工程手记副本的捐赠报道，待查登记号、图目与标高基准。", "Added the reported donation of a copy of the 1935 repair notes. The accession, drawings and datum remain open."]
+    }
+  ],
+  "issue": 8
+}

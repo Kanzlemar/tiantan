@@ -1,0 +1,182 @@
+{
+  "QN-001": [
+    {
+      "id": "steps",
+      "label": ["殿外白石", "Hall steps"],
+      "refs": ["BP11", "REPRINT"],
+      "where": ["《旧都文物整理第一期实施工程概览》第 11 页，影像 172。找续表「台面墁地」左侧勘查栏。重印本第 183 页是同一张表。", "Beiping repair report, printed p. 11, image 172. Find 台面墁地 in the left inspection column. The reprint on p. 183 shows the same table."],
+      "finding": ["殿外周圍白石三級", "Three white stone steps around the hall"],
+      "limit": ["表中只记级数，未记每级高度。52 厘米是模型上层坛面到柱础底的高差。", "The entry 殿外周圍白石三級 gives a count only. The 52 cm comes from comparing the upper terrace and the column bases in the model."],
+      "ask": ["三级有记载。每级多高？请补一张能同时看到上层坛面、踏面和柱础底标高的剖面。", "The table gives a count. How high was each step? Look for a section showing the upper terrace, treads and column bases on one datum."]
+    },
+    {
+      "id": "tiers",
+      "label": ["祈谷坛大阶", "Altar stairs"],
+      "refs": ["QING3", "BP10"],
+      "where": ["《钦定大清会典图》卷三，扫描件 CADAL02088210 影像 71 右半，先读「祈穀壇」，再读「祈年殿」。民国修缮概览第 10 页也有阶数。", "Qing ritual diagrams, vol. 3, CADAL02088210, image 71. Read from the right, starting at 祈穀壇 before 祈年殿. Compare p. 10 of the repair report."],
+      "finding": ["上九级 · 中九级 · 下十级", "Nine, nine and ten steps from the top down"],
+      "ask": ["这三组是坛阶。哪张测绘图能同时标明坛阶和殿外白石三级各自的起止处？", "These flights serve the altar. Which survey locates both these flights and the three steps immediately around the hall?"]
+    },
+    {
+      "id": "repairs",
+      "label": ["坛面与手记", "Repair notes"],
+      "refs": ["N"],
+      "where": ["2006 年 4 月 30 日原文化部刊载的《北京晚报》报道。先找「糠皮小火烧出金砖」下的祈谷坛铺地，再找「一家三代」一节的捐赠记述。", "In the Beijing Evening News report carried by the Ministry of Culture on 30 April 2006, find 祈谷坛 under 金砖 for the paving and 一家三代 for the reported donation."],
+      "finding": ["1935 年修缮手记副本待查", "A lead on a copy of the 1935 repair notes"],
+      "limit": ["1996 年是报道所述的捐赠年份。副本内容、图纸清单与标高尚未核见。", "1996 is the reported year of donation. We have yet to see the notes, an inventory of drawings or any levels."],
+      "ask": ["谁能找到马旭初捐赠的登记号或图目？若有剖面，请标明年份和高程起算面。", "Is there an accession record or list of drawings for Ma Xuchu’s donation? For any section, give its date and reference surface."]
+    },
+    {
+      "id": "survey",
+      "label": ["实景扫描", "Field survey"],
+      "refs": ["SCAN23", "SCAN24"],
+      "where": ["查 2023 年的现场报道和 2024 年的技术介绍，找祈年殿与站式扫描仪相关段落。两篇都讲中轴线实景三维工作。", "See the passages on the Hall of Prayer and stationary scanners in the 2023 field report and 2024 technical account of the central-axis project."],
+      "finding": ["扫描有记录，剖面待查", "Scanning documented, section still needed"],
+      "ask": ["能否给出公开的剖面图号、测绘日期和标高基准？不必上传受限点云。", "Can you identify a public section, survey date and vertical datum? Leave restricted point clouds with their custodian."]
+    }
+  ],
+  "QN-002": [
+    {
+      "id": "mound",
+      "label": ["会典旧数", "Qing units"],
+      "refs": ["QING1"],
+      "where": ["《钦定大清会典图》卷一，CADAL02088210 影像 19。从右往左读「圜丘制圓」后各成的「高」。径数的古尺说明另列。", "Qing ritual diagrams, vol. 1, CADAL02088210, image 19. From the right, find 高 for each tier after 圜丘制圓. The note on the ancient ruler concerns diameters."],
+      "finding": ["五尺七寸 ＋ 五尺二寸 ＋ 五尺", "5 chi 7 cun + 5 chi 2 cun + 5 chi"],
+      "ask": ["三成合十五尺九寸。请补可核的高度尺制和量测起止点，暂不折算成米。", "The sum is 15 chi 9 cun. Which ruler and endpoints apply to the heights? Keep the original units until these are known."]
+    },
+    {
+      "id": "gazetteer",
+      "label": ["《天坛志》", "Gazetteer"],
+      "refs": ["M", "GAZETTEER"],
+      "where": ["从李忠义论文第 1 节及注⑦追到北京出版社 2006 年版《天坛志》第 30–31 页。书目号 BA78237930 可确认版本。", "Follow section 1 and note 7 of Li’s paper to 天坛志, Beijing Publishing House, 2006, pp. 30–31. Catalogue BA78237930 identifies the edition."],
+      "finding": ["书目已核，原书内页待查", "Edition located, printed pages still needed"],
+      "ask": ["请按原书分列通高、各层高度和页码，注明是否有勘误。", "Report the total and each tier separately, with page numbers and any errata."]
+    }
+  ],
+  "QN-003": [
+    {
+      "id": "order",
+      "label": ["1899 派验", "1899 order"],
+      "refs": ["EDICT", "C"],
+      "where": ["《光绪朝上谕档》第 25 册第 73 页，影像 91 上栏。第 262 条为面奉谕旨，第 263 条为交工部传文。曹鹏的说法见图十八前。", "Guangxu edicts, vol. 25, p. 73, image 91, upper panel. Entry 262 records the order, 263 its transmission to the Board of Works. Compare Cao immediately before figure 18."],
+      "finding": ["两条记录，同一次派员", "Two entries, one appointment"],
+      "limit": ["上谕能确认光绪二十五年奉派查验。查验完成的日期和结果还缺原件。", "The 1899 order appoints inspectors. We still need the date and outcome of the inspection."],
+      "ask": ["谁能找到熙敬、孙家鼐查验后的覆奏或清册？请区分奉旨日和验毕日。", "Is there a return memorial or inventory from Xijing and Sun Jianai? Distinguish the date of the order from the date of the result."]
+    },
+    {
+      "id": "completion",
+      "label": ["1896 竣工", "1896 completion"],
+      "refs": ["BP10", "C"],
+      "where": ["民国修缮概览第 10 页，影像 171。第（三）节第一段末尾追述光绪十六年重建、二十二年竣工。", "Beiping repair report, p. 10, image 171. The end of the opening paragraph in section III dates rebuilding to Guangxu 16 and completion to year 22."],
+      "finding": ["1890 年兴工，1896 年竣工", "Work began in 1890 and finished in 1896"],
+      "ask": ["民国记述是回顾。能否补光绪二十二年的报竣原件，说明报竣范围？", "The repair report is retrospective. Can you identify the 1896 completion memorial and the work it covered?"]
+    },
+    {
+      "id": "diameter",
+      "label": ["火前与火后", "Before and after"],
+      "refs": ["M05", "PRESS05", "J6352", "A02"],
+      "where": ["曹鹏图十八前的比较段与 2005 年报道谈重建的一段。约 1879 年和 1900 年的旧影可帮助辨认观察部位。", "Compare the paragraph before Cao’s figure 18 with the 2005 account of rebuilding. The photographs from c. 1879 and 1900 help identify landmarks."],
+      "finding": ["说的是哪一圈直径？", "Which diameter was compared?"],
+      "ask": ["平面尺度与外轮廓可能取自不同位置。能否标出同一圈柱心或檐端，并说明照片如何校正？", "A plan dimension and a silhouette may use different boundaries. Mark the same column line or eave tips and explain how the views were corrected."],
+      "pair": ["J6352", "A02"]
+    },
+    {
+      "id": "elevation",
+      "label": ["实测图集", "Elevation"],
+      "refs": ["EXCERPT", "SURVEYBOOK"],
+      "where": ["曹鹏《天坛》公开节录图二十一，图注指向《北京城中轴线古建筑实测图集》。同文节选还刊有祈年殿及祈谷坛立面。", "Figure 21 in Cao’s excerpt credits the survey atlas of Beijing’s central axis. The same article also shows an elevation of the hall and its altar."],
+      "finding": ["图二十一是文章图号", "Figure 21 is the article’s numbering"],
+      "ask": ["请补原图集页码、图签年代和比例尺。不要用扫描图片的像素代替测量值。", "Look for the original plate number, date and scale. Image pixels alone do not determine a measurement."]
+    }
+  ],
+  "QN-004": [
+    {
+      "id": "lower",
+      "label": ["下檐", "Lower tier"],
+      "refs": ["FIG18", "M05"],
+      "where": ["图十八第 4 栏近末起，续入第 5 栏。斗口三寸，单翘单昂，溜金斗科。", "Figure 18, near the foot of column 4 into 5. The entry gives a 3 cun module, single qiao and single ang, with a liujin bracket set."],
+      "finding": ["下檐 · 三寸", "Lower tier · 3 cun"],
+      "ask": ["能否在原册或对应木样上定位下檐的溜金斗科？请注明部位和原尺。", "Where does the lower liujin set sit on the original page or model? Identify its position and ruler."],
+      "columns": [4, 5]
+    },
+    {
+      "id": "middle",
+      "label": ["中檐", "Middle tier"],
+      "refs": ["FIG18", "M05"],
+      "where": ["图十八第 5 栏中下段。斗口四寸，单翘重昂。后文「内里」另记中檐，须分开读。", "Figure 18, lower half of column 5. The entry gives 4 cun, single qiao and double ang. The later interior passage mentions the middle tier separately."],
+      "finding": ["中檐 · 四寸", "Middle tier · 4 cun"],
+      "ask": ["请用完整页或构件图标出这段与内里中檐对应的不同位置。", "Can a full page or detail drawing distinguish the two positions described for the middle tier?"],
+      "columns": [5]
+    },
+    {
+      "id": "upper",
+      "label": ["上檐", "Upper tier"],
+      "refs": ["FIG18", "M05"],
+      "where": ["第 5 栏末「上」接第 6 栏首「檐」。斗口四寸，重翘重昂。后文另有上檐龙井周围的做法。", "The final 上 in column 5 joins 檐 at the top of 6. The module reads 4 cun with double qiao and double ang. The central well is discussed separately."],
+      "finding": ["上檐 · 四寸", "Upper tier · 4 cun"],
+      "ask": ["请对照同部位的剖面和黄签，别把龙井周围的尺寸套到整层。", "Can you match a section and a label for this position? Keep measurements around the central well separate."],
+      "columns": [5, 6]
+    },
+    {
+      "id": "labels",
+      "label": ["大木木样", "Timber model"],
+      "refs": ["WOOD"],
+      "where": ["朴世禺论文第 116 页列文物号，117 页图 4、5、6 按上、中、下檐排列。请先核对图号，再找黄签。", "The object number appears on p. 116 of Piao’s paper. Figures 4, 5 and 6 on p. 117 show the upper, middle and lower eaves respectively."],
+      "finding": ["故宫木样 · 资古建 00000745", "Palace Museum · 资古建 00000745"],
+      "ask": ["这是论文所列的木样文物号。哪张黄签能对应到这一层的具体构件？", "This number belongs to the model in the paper. Which label corresponds to an identifiable piece on a specific tier?"]
+    },
+    {
+      "id": "lei",
+      "label": ["雷廷昌", "Lei Tingchang"],
+      "refs": ["LEI"],
+      "where": ["何蓓洁、王其亨《皇帝的建筑师——清代样式雷世家》，《紫禁城》总第 289 期第 27 页，PDF 第 11 页。读左下「雷思起去世后」起的一段。", "He Beijie and Wang Qiheng, Forbidden City, no. 289, p. 27 (PDF page 11). Near the lower left, find the paragraph beginning 雷思起去世后."],
+      "finding": ["雷廷昌参与祈年殿重建设计", "Lei Tingchang worked on the hall’s reconstruction"],
+      "limit": ["页上插图是正阳门箭楼。这段文字没有指明展品所用的 1894 年图纸。", "The illustration shows the Zhengyangmen archery tower. This passage does not identify the reported 1894 drawing used for the exhibition model."],
+      "ask": ["哪条馆藏目录能把祈年殿图名、年代、署名与档号对应起来？", "Which catalogue entry links a drawing of the hall with its date, attribution and shelfmark?"]
+    },
+    {
+      "id": "exhibit",
+      "label": ["展品比例", "Fair model"],
+      "refs": ["PRESS24", "PRESS25"],
+      "where": ["对照 2024 年深圳文博会现场报道和 2025 年回顾。两篇都写底径 3.6 米，高度分别为 1.5 米和 1.6 米。", "Compare the 2024 Shenzhen fair report with the 2025 retrospective. Both give a 3.6 m base diameter. The reported heights are 1.5 m and 1.6 m respectively."],
+      "finding": ["同届展会 · 1∶30 与 1∶25", "One fair · 1:30 and 1:25"],
+      "ask": ["请查展签、编号和底座是否计高。1894 年图纸另需题签与档号，展品比例不能用来反推殿高。", "Check the exhibit label, object ID and whether the base was included. The reported 1894 drawing needs its own inscription and shelfmark. Neither ratio establishes the hall height."]
+    }
+  ],
+  "QN-005": [
+    {
+      "id": "stone",
+      "label": ["石饰修缮", "Stone repairs"],
+      "refs": ["BP11", "REPRINT"],
+      "where": ["民国修缮概览第 11 页勘查表，在「台面墁地」上一行，左右对读勘查与施工栏。重印本第 183 页可辅助辨字。", "On p. 11 of the Beiping report, look one row above 台面墁地. Read across from inspection to work carried out. Consult the second scan on p. 183 for difficult characters."],
+      "finding": ["有修补记录，位置待查", "Repairs recorded, location unknown"],
+      "ask": ["能否找到标着方位、层次和修缮编号的图纸，把表里的石饰与现场某一件对应起来？", "Is there a repair key with orientation, tier and item numbers to match one carving to the site?"]
+    },
+    {
+      "id": "outlets",
+      "label": ["勾嘴大样", "Spout details"],
+      "refs": ["M04"],
+      "where": ["《天坛》节录的柱头及勾嘴大样，对照三组侧面和顶面。先辨所在坛层。", "Find the post cap and spout details in the excerpt of 天坛. Compare the side and top views of the three groups, starting with the tier."],
+      "finding": ["看得见外形，水道仍未明", "Outline visible, channel unresolved"],
+      "ask": ["请补带方位的进水口与出水口剖面，注明对应坛层及修缮年代。", "Look for an oriented section from inlet to outlet with tier and repair date."]
+    }
+  ],
+  "QN-006": [
+    {
+      "id": "js04-069",
+      "label": ["档案著录", "Catalogue"],
+      "refs": ["C33"],
+      "where": ["布里斯托大学中国历史照片项目，Stanfield 家族收藏。核对 JS04-069 的题名和 Estimated Date 栏。", "Historical Photographs of China, Stanfield Family collection. Compare the title and Estimated Date fields for JS04-069."],
+      "finding": ["JS04-069 · 约 1945 年 9 月", "JS04-069 · c. September 1945"],
+      "ask": ["著录给的是估年。是否有原背题或联系印样能同时说明相册顺序与拍摄地点？", "The date is an estimate. Is there a verso caption or contact sheet linking the sequence to a specific building?"]
+    },
+    {
+      "id": "caissons",
+      "label": ["图注核对", "Captions"],
+      "refs": ["T07PAGE", "C34"],
+      "where": ["《藻井》原刊第 012 页图 1 和图 2。第一幅题为皇穹宇，第二幅题为紫禁城御花园。", "See figures 1 and 2 on printed p. 012 of 藻井. The captions identify the Imperial Vault of Heaven and the Forbidden City’s Imperial Garden respectively."],
+      "finding": ["单龙相似，不能据此定址", "A single dragon cannot settle the location"],
+      "ask": ["请标出至少两处井格、井口和相邻构件的相同或不同之处。", "Identify at least two structural matches or differences in the coffers, rim and adjacent members."]
+    }
+  ]
+}

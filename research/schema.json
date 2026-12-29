@@ -1,0 +1,214 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Gujian open research question",
+  "description": "Every language pair is [Simplified Chinese, English]. Source keys resolve in references.json or the visual atlas.",
+  "$defs": {
+    "pair": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "status": {
+      "type": "string",
+      "enum": ["verified", "supported", "conflict", "inferred", "open"]
+    }
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "const": "../schema.json"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^QN-[0-9]{3}$"
+    },
+    "short": {
+      "$ref": "#/$defs/pair"
+    },
+    "title": {
+      "$ref": "#/$defs/pair"
+    },
+    "period": {
+      "$ref": "#/$defs/pair"
+    },
+    "summary": {
+      "$ref": "#/$defs/pair"
+    },
+    "model": {
+      "$ref": "#/$defs/pair"
+    },
+    "status": {
+      "$ref": "#/$defs/status"
+    },
+    "issue": {
+      "type": ["integer", "null"],
+      "minimum": 1
+    },
+    "claims": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "heading": {
+            "$ref": "#/$defs/pair"
+          },
+          "text": {
+            "$ref": "#/$defs/pair"
+          },
+          "status": {
+            "$ref": "#/$defs/status"
+          },
+          "refs": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z][A-Z0-9]*$"
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          }
+        },
+        "required": ["heading", "text", "status", "refs"]
+      }
+    },
+    "needs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/pair"
+      }
+    },
+    "plates": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]{1,2}[0-9]{2,4}$"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "motifs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]\\.[0-9]{2}$"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9_-]+$"
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "studio": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "part": {
+          "type": "string",
+          "pattern": "^p-[a-f0-9]{14}-[0-9]+$"
+        },
+        "groups": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z]+$"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "kinds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^.+$"
+          },
+          "uniqueItems": true,
+          "minItems": 0
+        }
+      },
+      "required": ["part", "groups", "kinds"]
+    },
+    "dimensions": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "unit": {
+          "const": "m"
+        },
+        "tiers": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "floor": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "tip": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "step": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "radii": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "reported": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      },
+      "required": [
+        "unit"
+      ]
+    },
+    "history": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "note": {
+            "$ref": "#/$defs/pair"
+          },
+          "credit": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": ["date", "note"]
+      }
+    }
+  },
+  "required": ["$schema", "id", "short", "title", "status", "period", "summary", "model", "claims", "needs", "plates", "motifs", "shots", "history", "issue"]
+}
