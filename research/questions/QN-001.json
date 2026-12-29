@@ -52,6 +52,12 @@
     },
     {
       "status": "open",
+      "refs": ["N"],
+      "heading": ["修缮档案 · 哪一年的坛面？", "Repair records · which terrace surface?"],
+      "text": ["2006 年《北京晚报》报道祈谷坛曾改铺水泥方砖，后又恢复金砖墁地。文中还说，马旭初于 1996 年 5 月向天坛捐赠父亲马增祺参与 1935 年大修时的工程手记副本。报道另提图纸，未列清单。要对照不同时期的测量，须注明测的是铺装面还是基层。铺装史本身不能证明高差改变。", "A 2006 Beijing Evening News report describes replacement paving on the altar and the return to traditional bricks. It says that in May 1996 Ma Xuchu donated a copy of his father Ma Zengqi’s notes on the 1935 repairs to the Temple of Heaven. It mentions drawings without an inventory. Distinguish the finished surface from its bedding when comparing surveys. Repaving alone does not establish a change in level."]
+    },
+    {
+      "status": "open",
       "refs": ["SCAN23", "SCAN24"],
       "heading": ["扫描工作已报道，剖面尚缺", "A scan was reported. Where is the section?"],
       "text": ["两篇报道都涉及中轴线实景三维工作，不能算两次独立复测。本站没有取得祈年殿点云、控制点或带标高的剖面，报道所说的记录精度不能移用于模型。", "Both articles describe the central-axis survey programme. They cannot establish two independent measurements. We have no point cloud, control points or levelled section for the hall. The surveyors’ reported precision cannot be attributed to the model."]
@@ -97,6 +103,10 @@
     {
       "date": "2026-12-29",
       "note": ["民国勘查表支持殿外白石三级，52 厘米和每级高度仍待实测。", "Found three steps in the Beiping inspection table. The 52 cm rise and riser heights still need a survey."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["补记 1935 年工程手记副本的捐赠报道，待查登记号、图目与标高基准。", "Added the reported donation of a copy of the 1935 repair notes. The accession, drawings and datum remain open."]
     }
   ],
   "issue": 8

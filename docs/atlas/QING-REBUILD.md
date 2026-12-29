@@ -6,6 +6,8 @@
 
 ## 三级台阶和 52 厘米
 
+[去勘查表找「白石三級」 →](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=steps#QN-001)
+
 [《北平市统计览要》所附《旧都文物整理第一期实施工程概览》](<https://commons.wikimedia.org/wiki/File:NLC416-01jh000981-15_%E5%8C%97%E5%B9%B3%E5%B8%82%E7%B5%B1%E8%A8%88%E8%A6%BD%E8%A6%81.pdf?page=146>)中，〈天坛各部分修缮工程〉第（三）节把两组台阶分开写了。
 
 | 位置 | 影印本定位 | 能核到什么 |
@@ -14,9 +16,15 @@
 | 殿身周围 | [第 11 页，影像 172](<https://commons.wikimedia.org/wiki/File:NLC416-01jh000981-15_%E5%8C%97%E5%B9%B3%E5%B8%82%E7%B5%B1%E8%A8%88%E8%A6%BD%E8%A6%81.pdf?page=172>)，续表「台面墁地」勘查栏 · [另一影本第 183 页，影像 187](<https://commons.wikimedia.org/wiki/File:SSID-12418200_%E6%B0%91%E5%9C%8B%E5%8F%B2%E6%96%99%E5%8F%A2%E5%88%8A_157_%E6%94%BF%E6%B2%BB%C2%B7%E6%94%BF%E6%AC%8A%E6%A9%9F%E6%A7%8B.pdf?page=187>) | 记有「殿外周圍白石三級」，并提到局部松动粉裂。两份影印对应同一张表。 |
 | 栏板、须弥座等 | 同一续表，紧邻「台面墁地」的上一行 | 勘查和施工栏谈到龙凤等石饰的残缺与修补。表中没有定位某一座上层螭首或画出石内水道。 |
 
-「三级」有文献可对照。表内找不到每级 0.174 米的标注，也没有上层坛面与柱础底共用的标高。原片用 5.20 米和 5.72 米两个基准，三级踏面算到 5.722 米。那 2 毫米只存在于这次模型坐标比较中。请在 [QN-001](https://kelaocai.github.io/tiantan/research/?lang=zh&compare=upper.floor#QN-001) 补同一零点的剖面，在 [QN-005](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-005) 补有方位的排水详图。
+「三级」有文献可对照。表内找不到每级 0.174 米的标注，也没有上层坛面与柱础底共用的标高。原片用 5.20 米和 5.72 米两个基准，三级踏面算到 5.722 米。那 2 毫米只存在于这次模型坐标比较中。请在 [QN-001](https://kelaocai.github.io/tiantan/research/?lang=zh&compare=upper.floor#QN-001) 补同一零点的剖面，在 [QN-005](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=stone#QN-005) 补有方位的排水详图。
+
+**哪一年的坛面？** 原文化部 2006 年 4 月 30 日刊载的[《北京晚报》报道](<https://www.mct.gov.cn/whzx/tpxw/200604/t20060430_828301.htm>)把院内城砖与祈谷坛的金砖分开写。文中说坛上 1971 年大部改铺水泥方砖，后又恢复金砖。对照测绘图时，请注明修缮年代及铺装面或基层。更换铺装本身不能证明标高变了。
+
+同文「一家三代」一节记马旭初于 1996 年 5 月捐赠父亲马增祺参与 1935 年大修时的工程手记副本，又谈到图纸与彩画。报道没有逐件列出图纸，尚不知有无台阶剖面。[查找捐赠登记和图目 →](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=repairs#QN-001)
 
 ## 重建经历了哪些阶段？
+
+[查 1899 年派验的两条记录 →](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=order#QN-003)
 
 | 时间 | 记录及其限度 |
 | --- | --- |
@@ -34,11 +42,11 @@
 
 | 部位 | 长栏 | 斗口 | 翘昂及附记 |
 | --- | --- | --- | --- |
-| 下檐 | 4–5 | 三寸 | 单翘单昂，溜金斗科 |
-| 中檐 | 5 | 四寸 | 单翘重昂 |
-| 上檐 | 5 末至 6 | 四寸 | 重翘重昂 |
+| 下檐 | [4–5](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=lower#QN-004) | 三寸 | 单翘单昂，溜金斗科 |
+| 中檐 | [5](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=middle#QN-004) | 四寸 | 单翘重昂 |
+| 上檐 | [5 末至 6](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=upper#QN-004) | 四寸 | 重翘重昂 |
 
-同页后文另记内里与龙井周围。以上读数不能通用于整层，也不能倒推出每件榫卯、柱心至瓦当的距离或现状毫米数。请向 [QN-004](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-004) 提供完整页、原尺制、所在檐层和斗科位置，最好能与故宫大木木样对应黄签及同部位实测互校。故宫木样的文物号不可移作本册档号。
+同页后文另记内里与龙井周围。以上读数不能通用于整层，也不能倒推出每件榫卯、柱心至瓦当的距离或现状毫米数。请向 [QN-004](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=labels#QN-004) 提供完整页、原尺制、所在檐层和斗科位置，最好能与故宫大木木样对应黄签及同部位实测互校。故宫木样的文物号不可移作本册档号。
 
 查书可用[天津大学著作目录](<https://arch.tju.edu.cn/info/1293/5871.htm>)和[馆藏书目 BD12117000](<https://ci.nii.ac.jp/ncid/BD12117000>)。王其亨主编，曹鹏编著，中国建筑工业出版社，2021 年，ISBN 9787112245604。转载年份、书籍出版年和档册形成年各有含义。
 
@@ -46,12 +54,12 @@
 
 按《钦定大清会典图（二）》扫描件 **CADAL02088210** 定位，影像序号适用于这一份文件。[卷一](<https://www.shidianguji.com/book/CADAL02088209/chapter/1lddecwyzda9f>)、[卷三](<https://www.shidianguji.com/book/CADAL02088209/chapter/1lddecymcu6fv>)的识典整理文本可供搜索，网页书号与分册扫描号有别。转写中的书名、坛名和断句有误读，以下以图版为准。[同名书目](<https://ci.nii.ac.jp/ncid/BB13846362?l=en>)只作检索入口，版次仍须比对。
 
-- **南面圜丘**。卷一《天坛总图》见影像 [3](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=3>)、[4](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=4>)，《圜丘坛图》见 [17](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=17>)、[18](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=18>)。[影像 19](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=19>)列第一至第三成高五尺七寸、五尺二寸、五尺，合十五尺九寸。原文另注径数用古尺。旧数没有直接给出现代测量端点，不能裁定 [QN-002 的 5.17 米与 5.71 米](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-002)。
+- **南面圜丘**。卷一《天坛总图》见影像 [3](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=3>)、[4](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=4>)，《圜丘坛图》见 [17](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=17>)、[18](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=18>)。[影像 19](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=19>)列第一至第三成高五尺七寸、五尺二寸、五尺，合十五尺九寸。原文另注径数用古尺。旧数没有直接给出现代测量端点，不能裁定 [QN-002 的 5.17 米与 5.71 米](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=mound#QN-002)。
 - **北面祈谷坛**。卷三礼三[目录 68](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=68>)把建筑图与祭祀位次、陈设图分列。《祈谷坛祈年殿图》左右两半见 [69](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=69>)、[70](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=70>)。[影像 71](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=71>)分别叙坛和殿。坛阶自上而下为九、九、十级。圆殿向南，青琉璃瓦三重檐，内外各十二柱，另有龙井柱四根。礼制图可查形制，未标隐藏接头做法。
 
 ## 火前、火后和现状怎样比较？
 
-[约 1879 年旧影 J6352 与 1900 年 A02 并看](https://kelaocai.github.io/tiantan/?lang=zh#J6352+A02)。前者为斜向，后者为正面。曹鹏说重建沿用平面尺度，高度、出檐、屋面举折及匾额有差异。[2005 年首都之窗报道的转载](<https://news.sina.com.cn/c/2005-06-17/12386199358s.shtml>)则称对照照片可见直径略增，但未指明测的是哪一圈，也没给出标尺与校正方法。平面轴线和屋面外缘可能对应不同的直径。欢迎在 [QN-003](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-003) 提供两期同基准图纸。网页上的原片与光影实验是两套建模取值，不能当成火前火后的复原。
+[约 1879 年旧影 J6352 与 1900 年 A02 并看](https://kelaocai.github.io/tiantan/?lang=zh#J6352+A02)。前者为斜向，后者为正面。曹鹏说重建沿用平面尺度，高度、出檐、屋面举折及匾额有差异。[2005 年首都之窗报道的转载](<https://news.sina.com.cn/c/2005-06-17/12386199358s.shtml>)则称对照照片可见直径略增，但未指明测的是哪一圈，也没给出标尺与校正方法。平面轴线和屋面外缘可能对应不同的直径。欢迎在 [QN-003](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=diameter#QN-003) 提供两期同基准图纸。网页上的原片与光影实验是两套建模取值，不能当成火前火后的复原。
 
 - [曹鹏节录](<https://www.sohu.com/a/1006959531_121124715>)把早期天坛测绘推定在中轴线测绘第三期，起于 1944 年 3 月。[M01](https://kelaocai.github.io/tiantan/?lang=zh#M01) 对应文章图二十一。单张图的测绘日期和图集出版日期均须另核。
 - 文中所列 1998–1999 年测绘对象有圜丘等，2005–2006 年明确提到补测祈年殿组群，2015–2017 年复测天坛重要建筑。未核图签之前，不给 [M02 南立面](https://kelaocai.github.io/tiantan/?lang=zh#M02)、[M03 平面](https://kelaocai.github.io/tiantan/?lang=zh#M03)、[M04 栏柱与勾嘴大样](https://kelaocai.github.io/tiantan/?lang=zh#M04)指定测绘年份。
@@ -60,6 +68,10 @@
 <a id="model-1894"></a>
 
 ## 1894 年图纸的线索来自哪里？
+
+**雷廷昌参与了什么工作？** 何蓓洁、王其亨[《皇帝的建筑师——清代样式雷世家》](<https://www.dpm.org.cn/building/talk/250824.html>)，载《紫禁城》2019 年 2 月号（总第 289 期）。[印本第 27 页，PDF 第 11 页](<https://img.dpm.org.cn/Uploads/File/2019/11/30/u5de202f76fc9d.pdf#page=11>)左下记雷思起去世后，雷廷昌任样式房掌案，参与祈年殿重建设计。该页插图为正阳门箭楼。要把展品用图定为 1894 年雷廷昌所作，尚需祈年殿图纸本身的题签、署名与馆藏记录。
+
+[定位雷廷昌一段](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=lei#QN-004) · [对照同届展会的两组报道 →](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=exhibit#QN-004)
 
 | 刊载日期与出处 | 所指展品 | 比例 | 报道所写的直径与高度 |
 | --- | --- | --- | --- |

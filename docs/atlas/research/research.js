@@ -49,6 +49,9 @@
     const ref = refs[k], p = photos.get(k);
     return link(ref ? ref.url : p.source, k + ' · ' + text(ref ? ref.label : p.title) + ' ↗', 'cite');
   }
+  const guide = window.sourceGuide?.({photos, refs, node, say, text, source, link, badge, atlasURL});
+  const entries = q => guide?.entries(q) || [];
+  let entry, invalidEntry = false;
   function language() {
     document.documentElement.lang = en ? 'en' : 'zh-CN';
     document.querySelector('nav').setAttribute('aria-label', say('图册导航','Atlas navigation'));
@@ -86,6 +89,7 @@
       if (state && !labels.has(state)) continue;
       const corpus = [q.id,q.title,q.short,q.summary,q.period,q.model,q.needs,q.plates,q.motifs,
         q.studio?.part,q.shots,...q.shots.map(id => String(shots[id]).padStart(2,'0')),
+        ...entries(q).flatMap(r => [r.id,r.label,r.finding,r.where,r.ask]),
         ...q.claims.flatMap(c => [c.heading,c.text,...c.refs,...c.refs.map(k=>refs[k]?.label)]),
         ...q.plates.map(k=>photos.get(k).title),...labels.values(),...[...labels].map(k=>status[k])].join(' ').toLowerCase();
       if (!needle.every(term => corpus.includes(term))) continue;
@@ -197,37 +201,58 @@
     caption.append(link(atlasURL(q.plates.slice(0,2).join('+')),
       say('在图册中并排放大 →','Compare and zoom in the atlas →')));
   }
+  function selectView(q, name, selection, fromMode=false) {
+    mode = name;
+    entry = selection;
+    detail = null;
+    invalidDetail = invalidEntry = false;
+    saveView();
+    illustration(q);
+    const bar = selection && !fromMode ? $('visual') : $('modes');
+    bar.querySelector('[aria-pressed=true]').focus({preventScroll:true});
+  }
   function illustration(q) {
+    const statusLine = $('entry-status');
+    if (statusLine) statusLine.textContent = entry ? text(entry.finding) : '';
     const warning = $('detail-warning');
     if (warning) {
       warning.hidden = !invalidDetail;
       warning.textContent = invalidDetail ? say('局部链接与本题图版、版本或坐标不符，已回到课题原图。',
         'This detail could not be matched to the plate, version or coordinates. Showing the original view.') : '';
     }
+    const notice = $('entry-warning');
+    if (notice) {
+      notice.hidden = !invalidEntry;
+      notice.textContent = invalidEntry ? say('原文定位与课题不符或链接含多个选择，已显示默认视图。',
+        'The passage does not match this topic or the link has multiple selections. Showing the default view.') : '';
+    }
     $('figure-id').replaceChildren(q.id, node('span','  /  '+say('图解与对照','Visual study')));
-    const canSwitch = q.dimensions && q.plates.length >= 2;
     const comparable = comparison && window.OPEN_RESEARCH.comparisons[q.id];
     const labels = {diagram:say('模型示意','Diagram'), photos:say('实拍对照','Photographs'),
+      sources:say('查原文','Sources'),
       compare:q.id==='QN-003'?say('檐线对读','Compare roofs'):say('标高对读','Compare levels')};
     $('modes').replaceChildren();
-    if (canSwitch || comparable) {
-      for (const name of ['diagram',...(comparable?['compare']:[]),...(canSwitch?['photos']:[])]) {
+    const modes = [];
+    if (q.dimensions) modes.push('diagram');
+    if (comparable) modes.push('compare');
+    if (q.plates.length >= 2) modes.push('photos');
+    if (entries(q).length) modes.push('sources');
+    if (modes.length > 1) {
+      for (const name of modes) {
         const b = node('button',labels[name]);
         b.dataset.mode = name;
         b.setAttribute('aria-pressed',String(mode === name));
-        b.onclick = () => {
-          mode = name;
-          detail = null;
-          invalidDetail = false;
-          saveView();
-          illustration(q);
-          $('modes').querySelector('[aria-pressed=true]').focus({preventScroll:true});
-        };
+        b.onclick = () => selectView(q, name, name === 'sources' ? entry || entries(q)[0] : null, true);
         $('modes').append(b);
       }
     }
     measurement = '';
-    if (mode === 'compare') comparison.show($('visual'),$('caption'),q,en,selectedPair,(key,summary)=>{
+    if (entry) guide.show($('visual'),$('caption'),q,entry,{
+      change:r=>selectView(q,'sources',r), contribute:()=>dialog(false), share:()=>dialog(true),
+      supplement: q.id === 'QN-006' ? null :
+        (file?'../':repo+'/blob/main/docs/atlas/')+'QING-REBUILD'+(en?'.en':'')+'.md'
+    });
+    else if (mode === 'compare') comparison.show($('visual'),$('caption'),q,en,selectedPair,(key,summary)=>{
       selectedPair=key;
       measurement=summary;
       saveView(key);
@@ -238,6 +263,10 @@
   function saveView(key) {
     if (file) return;
     const url=new URL(location.href);
+    if (entry) {
+      url.hash = current.id;
+      url.searchParams.set('entry',entry.id);
+    } else url.searchParams.delete('entry');
     if (key) url.searchParams.set('compare',key);
     else url.searchParams.delete('compare');
     if (detail) {
@@ -248,10 +277,23 @@
   }
   function notes(q) {
     $('claims').replaceChildren();
-    for (const c of q.claims) {
+    for (const [i,c] of q.claims.entries()) {
       const box = node('section',null,'claim');
       box.append(badge(c.status),node('h4',text(c.heading)),node('p',text(c.text)),
         ...c.refs.map(source));
+      const passages = entries(q).filter(r => r.claim === i);
+      if (passages.length) {
+        const links = node('div',null,'passages');
+        for (const r of passages) {
+          const b = node('button',say('查原文 · ','Locate · ')+text(r.label)+' ↑');
+          b.onclick = () => {
+            selectView(q,'sources',r);
+            $('illustration').scrollIntoView({block:'start'});
+          };
+          links.append(b);
+        }
+        box.append(links);
+      }
       $('claims').append(box);
     }
     $('model').textContent = text(q.model);
@@ -286,13 +328,17 @@
     if (current !== q) {
       const query = new URLSearchParams(file && current ? '' : location.search);
       const key = query.get('compare'), area = query.getAll('region');
-      detail = area.length === 1 && !query.has('compare') && location.hash === '#'+q.id
+      const locators = query.getAll('entry');
+      entry = locators.length === 1 && !area.length && !query.has('compare') && location.hash === '#'+q.id
+        ? guide?.read(q,locators[0]) : null;
+      invalidEntry = locators.length > 0 && !entry;
+      detail = !locators.length && area.length === 1 && !query.has('compare') && location.hash === '#'+q.id
         ? regions?.read(q,area[0]) : null;
-      invalidDetail = area.length > 0 && !detail;
-      selectedPair = !area.length && comparison?.valid(q.id,key) ? key : null;
-      mode = selectedPair ? 'compare' : detail || !q.dimensions ? 'photos' : 'diagram';
+      invalidDetail = !invalidEntry && area.length > 0 && !detail;
+      selectedPair = !locators.length && !area.length && comparison?.valid(q.id,key) ? key : null;
+      mode = entry ? 'sources' : selectedPair ? 'compare' : detail || !q.dimensions ? 'photos' : 'diagram';
       // A deep link already has its selection. Write its URL only once the topic is active.
-      if (!selectedPair && !detail) saveView();
+      if (!selectedPair && !detail && !entry) saveView();
     }
     if ($('draft').open) $('draft').close();
     current = q;
@@ -317,13 +363,18 @@
   }
 
   function readerURL() {
-    const query = detail ? '&region='+regions.serialize(detail) : measurement ? '&compare='+selectedPair : '';
+    const query = entry ? '&entry='+entry.id : detail ? '&region='+regions.serialize(detail) :
+      measurement ? '&compare='+selectedPair : '';
     return 'https://kelaocai.github.io/tiantan/research/?lang='+locale()+query+'#'+current.id;
   }
   function draftText() {
     const q = current;
     const parts = ['# '+q.id+' · '+text(q.title), text(q.period)+' · '+text(status[q.status])];
     const reader = readerURL();
+    if (entry) {
+      parts.push(guide.citation(q,entry));
+      if (!sharing && q.issue) parts.push(reader);
+    }
     if (detail) {
       parts.push(regions.citation(detail));
       if (q.id === 'QN-006') parts.push(say('此处标注的是现代参照图。档案照片 JS04-069 请查阅原著录。',
@@ -335,7 +386,7 @@
       if (!sharing && q.issue) parts.push(reader);
     }
     if (sharing) {
-      parts.push(text(q.summary),...q.needs.map(a=>'- '+text(a)));
+      if (!entry) parts.push(text(q.summary),...q.needs.map(a=>'- '+text(a)));
       // Only reviewed topics use the canonical online reader, even from the offline atlas.
       if (q.issue) parts.push(reader);
       else parts.push(repo);
