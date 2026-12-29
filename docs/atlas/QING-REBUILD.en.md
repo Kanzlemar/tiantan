@@ -22,6 +22,26 @@ The record supports the count of three. It supplies neither the model's 0.174 m 
 
 In the section headed 一家三代 the report says Ma Xuchu donated a copy of his father Ma Zengqi’s notes on the 1935 repairs in May 1996. It mentions drawings and decorative painting without listing the drawings. We do not know whether they include a section through the steps. [Look for the accession and inventory →](https://kelaocai.github.io/tiantan/research/?lang=en&entry=repairs#QN-001)
 
+<a id="hall-057"></a>
+
+## Can page 057 explain the model’s 52 cm rise?
+
+[M06](https://kelaocai.github.io/tiantan/?lang=en#M06) links to photo 01 in [Yixiaotang’s 祈年殿](<https://mp.weixin.qq.com/s/d2IigO335K_fsxJxx6OWyQ>). The archived post names the WeChat account 人生就是流动的水 and gives 10 February 2026 as the publication date. WeChat may require verification. We read the photographs and have yet to check a printed copy. The images remain with the source.
+
+**Identify the drawing first.** Check the running title, the printed page number 057 and the caption 祈年殿正立面图 (front elevation of the hall). [CiNii Books BD12117000](<https://ci.nii.ac.jp/ncid/BD12117000>) and [Tianjin University’s bibliography](<https://arch.tju.edu.cn/info/1293/5871.htm>) identify the edition. Wang Qiheng was chief editor and Cao Peng edited *The Temple of Heaven* (天坛), in the temple architecture series of 中国古建筑测绘大系, China Architecture & Building Press, September 2021, ISBN 9787112245604. Neither publication date tells us when the survey took place. Page 057 belongs to this book. Figure 21 in [M01](https://kelaocai.github.io/tiantan/?lang=en#M01) belongs to a separate article.
+
+| Photo in post | Subject | What to check |
+| --- | --- | --- |
+| 01 | Hall elevation, p. 057 | The levels and horizontal dimensions come from one page. |
+| 02–04 | Central section, side and front elevations of the Gate of Prayer | Photo 02 cuts through the gate. We still need a section through the hall. |
+| 05–06 | Great Sacrifice altar diagram and historical illustrations, pp. 008 and 004 | Captions and historical layouts. |
+| 07 | Hall and Altar of Prayer together | Compare the hall and its three terraces. This and [M02](https://kelaocai.github.io/tiantan/?lang=en#M02) come from the same volume and do not establish two independent surveys. |
+| 08 | Imperial Vault of Heaven | A different building. |
+
+**[Read the levels](https://kelaocai.github.io/tiantan/research/?lang=en&entry=levels-057#QN-001)**. At lower right the upper label reads 0.000. The lower digits appear to read 0.480, with the sign unclear. If the unit is metres, the gap would be 48 cm. The model measures 52 cm from the upper terrace to the column bases. Check the drawing’s datum, both surfaces and the date of the paving before comparing them. A matching section with its title, page and survey year would help.
+
+**[Check the dimension line](https://kelaocai.github.io/tiantan/research/?lang=en&entry=width-057#QN-003)**. The total appears to read 30882. Adding the segments from the centre outwards gives `12586 + 2 × (3400 + 2412 + 1736 + 796 + 804) = 30882`. The sum checks the transcription only. Please identify the unit and both extension lines in the legend and plan. The scale bar cannot remove perspective in the photograph, and the total alone cannot establish an eave radius.
+
 ## What happened when?
 
 [Read the two entries for the 1899 order →](https://kelaocai.github.io/tiantan/research/?lang=en&entry=order#QN-003)

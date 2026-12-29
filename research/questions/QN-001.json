@@ -33,6 +33,12 @@
       "text": ["《旧都文物整理第一期实施工程概览》第 11 页「台面墁地」勘查栏记“殿外周圍白石三級”。两个影本是同一张表。第 10 页和《会典图》卷三的九、九、十级指三层祈谷坛的大阶。表中没有单级高度或柱础标高。", "On p. 11 the repair survey lists three white stone steps around the hall under terrace paving. Both scans reproduce one table. The nine, nine and ten steps on p. 10 and in vol. 3 of the Qing diagrams belong to the three altar tiers. No riser height or column-base level is given."]
     },
     {
+      "status": "open",
+      "refs": ["M06", "SURVEYBOOK"],
+      "heading": ["第 057 页 · 两个标高各指哪里？", "Page 057 · which surfaces do the two levels mark?"],
+      "text": ["一笑堂《祈年殿》正文第 01 张拍到《天坛》第 057 页《祈年殿正立面图》。右下上行可辨 0.000，下行数字暂读 0.480，正负号需核原书。若标高以米计，两处相差 48 厘米。还不能把它们对应到模型的上层坛面和柱础底，也不能据此认定模型高了 4 厘米。", "Photo 01 in Yixiaotang’s 祈年殿 shows the hall elevation on p. 057 of 天坛. At lower right the upper label reads 0.000. The lower digits appear to read 0.480, with the sign unclear. If the levels are in metres, the gap would be 48 cm. Until we identify both surfaces, this cannot establish a 4 cm error in the model’s 52 cm rise."]
+    },
+    {
       "status": "verified",
       "refs": ["TREAD", "STEPS", "HALL", "POST"],
       "heading": ["5.72 米 · 模型殿坪基准", "5.72 m · model floor datum"],
@@ -68,7 +74,7 @@
     ["一组能辨认三级踏跺的侧面照片，注明拍摄位置、镜头参数与同一平面的已知尺度。", "Side views showing the risers, with camera position, lens information and a known length in the same plane."],
     ["请标明三级白石的方位、各级踏面、上层坛面与柱础底的同基准标高，并说明修缮年代。", "Locate the three steps and provide levels for each tread, the upper terrace and the column bases on one datum, with the repair date."]
   ],
-  "plates": ["E117", "E119", "I006", "M02"],
+  "plates": ["E117", "E119", "I006", "M02", "M06"],
   "motifs": ["S.01"],
   "shots": ["slab", "tall"],
   "studio": {
@@ -107,6 +113,10 @@
     {
       "date": "2026-12-29",
       "note": ["补记 1935 年工程手记副本的捐赠报道，待查登记号、图目与标高基准。", "Added the reported donation of a copy of the 1935 repair notes. The accession, drawings and datum remain open."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["补入《天坛》第 057 页翻拍。两处标高所指的面待核，保留模型的 52 厘米。", "Added the photograph of p. 057 of 天坛. The surfaces remain unidentified. The model retains its 52 cm rise."]
     }
   ],
   "issue": 8

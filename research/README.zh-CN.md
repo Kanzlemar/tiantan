@@ -22,6 +22,7 @@
 每个课题都能点**查原文**。先选一条，按印本页码、影像号或图号找到出处，再点**引用这条补证**。草稿会带上定位、出处链接和待查问题。点**分享这一条**时，自己写的笔记不会带出去。两项操作都能离线完成，打开外部原页需要联网。
 
 - [殿外白石三级](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=steps#QN-001)见于同一张勘查表的两份影印。再看[祈谷坛大阶](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=tiers#QN-001)，两组台阶各在哪里？
+- [一笑堂分享的《天坛》第 057 页](../docs/atlas/QING-REBUILD.md#hall-057)有两处可以帮忙核读。右下的[两个标高](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=levels-057#QN-001)分别指哪一层表面？图底的[横向尺寸](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=width-057#QN-003)量到哪里？
 - [重建前后，直径变了吗？](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=diameter#QN-003)并排打开两张旧影，找一个两边都能认出的构件，留意拍摄角度的差别。
 - [图十八下檐](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=lower#QN-004)从右起第 4 栏读到第 5 栏。[故宫文物号](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=labels#QN-004)对应的是另一件大木木样。
 

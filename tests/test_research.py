@@ -148,6 +148,40 @@ class ResearchTests(unittest.TestCase):
             self.assertIn("M05", question["plates"][2:])
             self.assertEqual(question["status"], "inferred")
 
+    def test_hall_elevation_is_one_link_only_plate_with_two_open_readings(self):
+        plate = self.plates["M06"]
+        self.assertEqual(plate["source"], "https://mp.weixin.qq.com/s/d2IigO335K_fsxJxx6OWyQ")
+        self.assertEqual(plate["size"], [1280, 960])
+        self.assertNotIn("image", plate)
+        self.assertFalse(plate["date"])  # The publication dates do not date the drawing.
+        self.assertTrue(all("057" in title for title in plate["title"]))
+        self.assertNotEqual(plate["source"], self.plates["M01"]["source"])
+        index = research.read(research.RESEARCH / "locators.json")
+        guides = research.source_locators(self.questions, self.plates, index, atlas.PRIVATE)
+        linked = {key for key, q in self.questions.items() if "M06" in q["plates"]}
+        self.assertEqual(linked, {"QN-001", "QN-003"})
+        for key, slug, value in (("QN-001", "levels-057", "0.480"), ("QN-003", "width-057", "30882")):
+            q = self.questions[key]
+            self.assertIn("M06", q["plates"][2:])
+            entry, = (r for r in guides[key] if "M06" in r["refs"])
+            self.assertEqual(entry["id"], slug)
+            self.assertEqual(entry["refs"], ["M06", "SURVEYBOOK"])
+            self.assertEqual(q["claims"][entry["claim"]]["status"], "open")
+            for i in (0, 1):
+                self.assertIn(value, entry["finding"][i])
+                self.assertIn("057", entry["where"][i])
+                self.assertTrue(entry["limit"][i])
+        readings = research.read(research.RESEARCH / "readings.json")
+        for rows in readings.values():
+            self.assertFalse({"M06", "SURVEYBOOK"} & {r["source"] for r in rows})
+        for name in ("QING-REBUILD.md", "QING-REBUILD.en.md"):
+            note = (atlas.ATLAS / name).read_text(encoding="utf-8")
+            self.assertIn(plate["source"], note)
+            self.assertIn(self.refs["SURVEYBOOK"]["url"], note)
+            self.assertIn("9787112245604", note)
+            self.assertIn("0.480", note)
+            self.assertIn("30882", note)
+
     def test_mound_and_roof_numbers(self):
         mound = self.questions["QN-002"]["dimensions"]
         self.assertAlmostEqual(sum(mound["tiers"]), 5.17)

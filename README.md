@@ -71,7 +71,7 @@ Open **`renders/review/index.html`**. Select a frame, step through its neighbour
 
 ## Where do the extra 52 cm come from?
 
-In the film model, the upper terrace sits **5.20 m** above ground. The column bases start at **5.72 m**. Three steps rise 52.2 cm, ending 2 mm above that datum. Does a measured section of the actual hall show the same rise?
+In the film model, the upper terrace sits **5.20 m** above ground. The column bases start at **5.72 m**. Three steps rise 52.2 cm, ending 2 mm above that datum. Do the [two level marks on page 057 of *The Temple of Heaven*](https://kelaocai.github.io/tiantan/research/?lang=en&entry=levels-057#QN-001) refer to the same surfaces? A measured section could tell us.
 
 [![Section of the model with the three terraces, the 5.72 m floor datum and an enlarged view of the steps.](docs/images/research-en.jpg)](https://kelaocai.github.io/tiantan/research/?lang=en#QN-001)
 

@@ -24,7 +24,7 @@
     return el;
   }
 
-  function show(root, caption, q, en, choice, onChange) {
+  function show(root, caption, q, en, choice, onChange, locate) {
     const pick = pair => pair[Number(en)];
     const t = (zh,english) => en ? english : zh;
     const data = comparisons[q.id], roof=!!data.radii, mound=q.id==='QN-002';
@@ -105,10 +105,13 @@
       context.replaceChildren();
       const info=create('div',null,'pair-explain'), list=create('div',null,'pair-readings');
       context.append(info,list);
+      // An open reading belongs beside the explanation, never in the measurement rows.
+      const guide=roof ? locate?.('width-057') : span==='upper.floor' ? locate?.('levels-057') : null;
       if (roof) {
         info.append(create('h4',t('同一比例，俯视两条檐线','Two eave plans to the same scale')),
           create('p',t('实线为原片，虚线为研究版。半径从殿心量起。两版均为模型，不能据此认定实物出檐或修缮前后的变化。',
             'Solid circles show the film. Dashed circles show the lighting study. Both radii start at the hall axis. Neither establishes the actual overhang or a change to the building.')));
+        if (guide) info.append(guide);
         list.append(citation('ROOF'),citation('STUDY'));
         return;
       }
@@ -121,6 +124,7 @@
       if (span==='floor.tread') note=t('2 毫米是两套建模取值之间的差距。最上一级踏面不含另绘的铺面。实物高差待测。','This 2 mm gap comes from separate modelling choices. The tread excludes the additional paving. The real rise is unknown.');
       if (mound && span==='ground.upper') note=t('两种通高相差 54 厘米。分层数值相加得到 5.17 米。转引的 5.71 米需复查《天坛志》2006 年版第 30–31 页。','The totals differ by 54 cm. The tiers add to 5.17 m. Check the quoted 5.71 m against the 2006 gazetteer, pp. 30–31.');
       info.append(create('p',note));
+      if (guide) info.append(guide);
       if (!mound && ['ground.upper','ground.tip'].includes(span)) info.append(citation('APRIL'));
       for (const row of rows) {
         const item=create('div',null,'pair-row');

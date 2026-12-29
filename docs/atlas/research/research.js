@@ -211,6 +211,18 @@
     const bar = selection && !fromMode ? $('visual') : $('modes');
     bar.querySelector('[aria-pressed=true]').focus({preventScroll:true});
   }
+  function passageLinks(q, passages) {
+    const links = node('div',null,'passages');
+    for (const r of passages) {
+      const b = node('button',say('查原文 · ','Locate · ')+text(r.label)+' ↑');
+      b.onclick = () => {
+        selectView(q,'sources',r);
+        $('illustration').scrollIntoView({block:'start'});
+      };
+      links.append(b);
+    }
+    return links;
+  }
   function illustration(q) {
     const statusLine = $('entry-status');
     if (statusLine) statusLine.textContent = entry ? text(entry.finding) : '';
@@ -250,12 +262,16 @@
     if (entry) guide.show($('visual'),$('caption'),q,entry,{
       change:r=>selectView(q,'sources',r), contribute:()=>dialog(false), share:()=>dialog(true),
       supplement: q.id === 'QN-006' ? null :
-        (file?'../':repo+'/blob/main/docs/atlas/')+'QING-REBUILD'+(en?'.en':'')+'.md'
+        (file?'../':repo+'/blob/main/docs/atlas/')+'QING-REBUILD'+(en?'.en':'')+'.md'+
+        (!file && entry.refs.includes('M06') ? '#hall-057' : '')
     });
     else if (mode === 'compare') comparison.show($('visual'),$('caption'),q,en,selectedPair,(key,summary)=>{
       selectedPair=key;
       measurement=summary;
       saveView(key);
+    }, slug=>{
+      const passage=guide?.read(q,slug);
+      return passage && passageLinks(q,[passage]);
     });
     else if (mode === 'photos') photoPair(q);
     else window.drawSection($('visual'), $('caption'), q, en, questions);
@@ -282,18 +298,7 @@
       box.append(badge(c.status),node('h4',text(c.heading)),node('p',text(c.text)),
         ...c.refs.map(source));
       const passages = entries(q).filter(r => r.claim === i);
-      if (passages.length) {
-        const links = node('div',null,'passages');
-        for (const r of passages) {
-          const b = node('button',say('查原文 · ','Locate · ')+text(r.label)+' ↑');
-          b.onclick = () => {
-            selectView(q,'sources',r);
-            $('illustration').scrollIntoView({block:'start'});
-          };
-          links.append(b);
-        }
-        box.append(links);
-      }
+      if (passages.length) box.append(passageLinks(q,passages));
       $('claims').append(box);
     }
     $('model').textContent = text(q.model);
