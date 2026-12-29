@@ -46,6 +46,8 @@ python3 tt.py render 56 --bare -w 960
 
 ## 光绪复建固定机位延时短片
 
+[观看短片](https://kelaocai.github.io/tiantan/assemble/?lang=zh&watch=1) · [跳到拼装练习](#离线祈年殿拼装游戏)
+
 这是以现有光绪复建时序制作的约 24 秒**程序化施工演绎**，不是逐步施工影像或实测级 1:1 记录。前段从旧址清理、立柱起步，后段依次呈现脚手架、大木、斗栱、椽望、琉璃瓦和落成态。整段只用一个固定外景机位（取原第 89 镜落成时的视角），不改变原有 91 镜，也不覆盖可编辑场景。源场景的台基与前段残迹属于既有时间轴；若要展示真正未建台基的现场，须另建考据场景。
 
 ```sh
@@ -56,7 +58,9 @@ python3 tools/construction_ambience.py
 python3 tools/encode_construction_timelapse.py --sound renders/timelapse_sound.wav
 ```
 
-连续施工的 53 个关键状态输出在 `renders/祈年殿_营造延时帧/`，完成后才生成时间映射 `timing.json`；中断后再次执行渲染脚本会跳过已完成图片。短片为 960×540、24 帧/秒；每个施工状态按延时摄影节奏保持约 0.4 秒，末帧延长。声音由项目代码合成，不引用现场录音。图片和视频属于本地生成物，不纳入 Git。这个短片不展示所有隐蔽榫卯的真实安装动作或施工人员的逐步操作。
+基础版在 `renders/祈年殿_营造延时帧/` 拍摄 53 个状态，分辨率 960×540。前 52 个状态各约 0.4 秒，末尾留 3.2 秒。两档默认成片都是 24 秒、24 帧/秒，共 576 帧。风声与敲击声由代码合成。施工顺序取自原片的程序演绎，画面省略了大量隐蔽榫卯的安装动作。图片和视频不纳入源码分支。
+
+在 Blender 命令末尾加 `-- --states 1 19 29 38 53` 可先抽拍五个状态，编号从 1 开始。若已有 `--`，只追加后面的参数。去掉 `--states` 和编号再跑全套，即可复用已拍帧。脚本核对场景、时钟、设备、渲染参数、图片序号和内容，完整运行后才写 `timing.json`。编码器也可读取旧版仅有来源指纹的整套帧。
 
 强机可另外制作不覆盖预览帧的高清版本。默认 1920×1080、48 次 Cycles 采样、209 个施工状态和 24 秒成片；`--profile high` 要求 Cycles 支持的 GPU，否则会明确报错并可显式加 `--device cpu`。显存不足时先用 `--width 1280 --samples 24`，再视实际速度提高；`--width 3840 --samples 64` 是更昂贵的 4K 可选档，不代表更准确的建筑测绘。
 
@@ -177,7 +181,9 @@ python3 tools/package_components.py
 
 ## 离线祈年殿拼装游戏
 
-生成完整场景数据后，运行 `python3 tools/export_temple_game.py`，双击
+[开始拼装](https://kelaocai.github.io/tiantan/assemble/?lang=zh)。点金色安装位、拖放构件或用按钮安装。选工序可以先预览，再回到当前进度。点 **下载离线版** 即可保存游戏。短片按需加载，六个时间点都能跳到相关工序。教学分组与影片时序有差别。考据链接会打开相应问题，供核查模型假设。
+
+运行 `python3 tt.py world` 生成完整场景数据，再运行 `python3 tools/export_temple_game.py`，双击
 `renders/祈年殿_古建拼装游戏.html` 即可在支持 WebGL 2 与
 `DecompressionStream` 的现代浏览器中离线游玩。页面内嵌 Three.js、
 中文字体子集与压缩后的原场景构件几何，不需要服务器或外部资源。
@@ -187,3 +193,16 @@ python3 tools/package_components.py
 三重檐屋面仅用灰背扇区作教学代理，不包含上万片琉璃瓦、隐藏榫卯或逐件测绘，
 不能将游戏当作实测 1:1 数字孪生。生成的 HTML 属于媒体文件，不随源码提交；
 源码内的 Three.js 与 Noto Sans SC 子集各自遵守 `tools/assets/` 下的许可文件。
+
+### 在新目录验收网页
+
+线上短片使用 53 个状态、1920×1080，前 52 个状态各采样 12 次，最后一个状态采样 48 次。安装 FFmpeg 和 ffprobe 后，从上面导出的 Blender 工程开始运行以下命令。没有兼容 GPU 时可改用 `--device cpu`。最后一条命令只创建本地目录，保留已有文件。
+
+```sh
+blender -b renders/tiantan.blend --python-exit-code 1 -P tools/render_construction_timelapse.py -- --device gpu --width 1920 --samples 12 --output renders/web-frames
+python3 tools/construction_ambience.py
+python3 tools/encode_construction_timelapse.py --frames renders/web-frames --sound renders/timelapse_sound.wav --output renders/construction.mp4
+python3 tools/export_temple_game.py --site renders/site/assemble --film renders/construction.mp4 --revision "$(git rev-parse HEAD)"
+```
+
+用 `python3 -m http.server 8010 --bind 127.0.0.1 --directory renders/site` 启动本地预览，打开 `http://127.0.0.1:8010/assemble/?lang=zh`。发布时将整个 `assemble/` 放在 `explore/` 旁边。参见[浏览器复查](TESTS.md#检查拼装游戏和复建短片)。

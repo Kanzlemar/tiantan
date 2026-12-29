@@ -25,6 +25,12 @@ The [assembly loop](examples/assembly.mp4), its WebP preview and the [viewer](do
 
 The pinned [Three.js licence](docs/explore/THREE.txt) also applies to OrbitControls and GLTFLoader. Its copyright notice is embedded in `three.min.js` and travels with each standalone HTML viewer. The [Cinematic City Blender](https://github.com/Prithvi-Web/cinematic-city-blender) project informed the presentation of a procedural scene through a short camera move.
 
+## Assembly game and reconstruction film
+
+The [assembly game](https://kelaocai.github.io/tiantan/assemble/?lang=en) regroups and recolors selected geometry from the public model. The exported HTML includes the project licence, the [MIT licence for Three.js r150.1](tools/assets/three-LICENSE) and the [SIL OFL 1.1 for the Noto Sans SC subset](tools/assets/NotoSansSC-OFL.txt). Rights to the RightOS mark are reserved.
+
+The [24-second reconstruction](https://kelaocai.github.io/tiantan/assemble/?lang=en&watch=1) renders the project's construction timeline from the viewpoint of shot 89. A [local script](tools/construction_ambience.py) synthesizes the wind and knocks. The public model leaves the inscription blank as described below.
+
 ## Film excerpt
 
 The [roof construction clip](examples/roof.mp4) comes from the 11-minute mobile edition of *Building the Temple of Heaven · Timber, Stone and Light*, produced by Wu Kelin (吴坷麟) with technical support from RightOS (权序科技). It retains shots 52–59, subtitles, references and the RightOS mark. All audio tracks were removed. The excerpt covers 05:27–06:21, or 1,296 frames. The [homepage animation](docs/images/roof.webp) uses reduced, accelerated images from shots 56 and 57.
@@ -41,7 +47,7 @@ The two [light and material comparisons](docs/daylight/README.en.md) and the lat
 
 ## Fonts and inscriptions
 
-Typesetting uses Xiaomi [MiSans](https://hyperos.mi.com/font/zh/). Read the [official FAQ](https://hyperos.mi.com/font/zh/faq) and supplied licence. Fonts load locally and are excluded from the repository. Subtitle typography and plaque lettering are separate production steps.
+The film uses Xiaomi [MiSans](https://hyperos.mi.com/font/zh/). Read the [official FAQ](https://hyperos.mi.com/font/zh/faq) and supplied licence. MiSans loads locally and is excluded from the repository. The component catalogue and game ship separate Noto subsets. See the [catalogue licence](tools/assets/NotoSansCJK-LICENSE) and [game font licence](tools/assets/NotoSansSC-OFL.txt). Subtitle typography and plaque lettering are separate production steps.
 
 Public models leave unprovided lettering blank. The following records help study the originals. If reusing photographs or adaptations, check applicable permissions, attribution, change notices and share-alike obligations.
 

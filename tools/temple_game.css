@@ -1,0 +1,149 @@
+:root {
+  --paper: #fbfaf6; --ink: #19343b; --muted: #536768; --line: #d7ded9;
+  --accent: #ac3927; --ocean: #16343e; --gold: #f9cc82; --wash: #f6efe5;
+  font: 15px/1.48 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", TempleCJK, sans-serif;
+  color: var(--ink); background: var(--paper);
+}
+* {box-sizing: border-box}
+[hidden] {display: none !important}
+body, h1, h2, p {margin: 0}
+body {display: flex; flex-direction: column; height: 100vh; height: 100dvh}
+button, select {font: inherit; color: inherit; cursor: pointer; background: transparent; border: 1px solid #bccbc7; padding: 8px 13px; border-radius: 6px; font-size: 14px; font-weight: 550; line-height: 1.35}
+button:not(:disabled):hover, select:hover {background: #eaf0ec}
+button:disabled {opacity: .46; cursor: default}
+a, footer button {color: var(--accent); text-underline-offset: 3px}
+a:hover {color: #782012}
+button:focus-visible, a:focus-visible, select:focus-visible, #canvas:focus-visible {outline: 3px solid #2a8ca4; outline-offset: -3px}
+header, .brand, .tools, .section-head, .toolbar, .actions {display: flex; align-items: center}
+header {border-bottom: 1px solid var(--line); min-height: 66px; padding: 10px 24px; gap: 18px}
+.brand {font: bold 27px/1 Georgia,serif; letter-spacing: -.9px; gap: 10px}
+.brand img {object-fit: contain}
+.subtitle {border-left: 1px solid #c1ceca; padding-left: 18px; font-size: 14px; color: var(--muted)}
+.tools {margin-left: auto; gap: 10px}
+#watchBtn {display: inline-flex; gap: 7px; align-items: center; color: var(--accent); border-color: #d3aea2; background: #fff9f3}
+#watchBtn span:first-child {font-size: 10px}
+#language {min-width: 56px}
+.shell {flex: 1; min-height: 0; display: grid; grid-template-columns: clamp(217px,19vw,288px) minmax(0,1fr) clamp(274px,23vw,351px)}
+.side {padding: 22px; overflow: auto; scrollbar-width: thin; scrollbar-color: #c3d1cd transparent}
+.left, .right {display: flex; flex-direction: column}
+h2 {font-size: 15px; font-weight: 660; line-height: 1.45}
+.section-head {justify-content: space-between; font-variant-numeric: tabular-nums}
+.section-head span {font-size: 13px; color: var(--muted)}
+.track {background: var(--line); margin: 12px 0 16px; height: 3px; flex-shrink: 0}
+#bar {display: block; background: var(--accent); height: 100%; width: 0}
+#chapters {overflow: auto; scrollbar-width: thin; margin: 0 -9px}
+.chapter {border: 0; width: 100%; text-align: left; display: flex; align-items: center; padding: 0 9px; min-height: clamp(34px,4.1vh,47px); font-size: 13px; gap: 11px; font-variant-numeric: tabular-nums}
+.chapter .num {color: var(--muted); font-size: 11px; width: 15px; flex-shrink: 0}
+.chapter small {margin-left: auto; color: var(--muted); font-size: 11px; white-space: nowrap}
+.chapter.active, .chapter.active .num, .chapter.active small {color: var(--accent); background: var(--wash); font-weight: bold}
+.chapter.done small, .part.done {color: #2d6b59}
+#mobilePhase {display: none}
+.viewport {min-width: 0; min-height: 0; position: relative; background: var(--ocean); color: white; --strip: 62px; overflow: hidden}
+#canvas, .viewtop, .zoom, .hint, #loading, .toolbar {position: absolute}
+#canvas {inset: 0 0 var(--strip); touch-action: none; overflow: hidden; cursor: grab; background: radial-gradient(ellipse at 53% 31%, #355561, #16303b 78%)}
+#canvas:active {cursor: grabbing}
+canvas {display: block; width: 100%; height: 100%}
+.viewtop {pointer-events: none; top: clamp(18px,3.6vh,42px); left: 5%; right: 76px; text-shadow: 0 1px 4px #0e2438}
+.viewport:before {content: ""; pointer-events: none; position: absolute; inset: 0 0 auto; height: 28%; z-index: 1; background: linear-gradient(#112b39b8,transparent)}
+.viewtop, .zoom {z-index: 2}
+.part.done:disabled {opacity: .82}
+#stageLabel {color: var(--gold); text-transform: uppercase; font-size: 12px; font-weight: 650; letter-spacing: 1.65px}
+h1 {font: 500 clamp(23px,2.55vw,40px)/1.18 Georgia,"Songti SC",serif; letter-spacing: -.6px; margin-top: 5px}
+.zoom {top: 22px; right: 20px; display: grid; gap: 6px}
+.viewport button {border-color: #ffffff4d; font-weight: 500; color: #f1f3ef; padding: 8px 11px}
+.viewport button:not(:disabled):hover, .viewport button[aria-pressed=true] {background: #ffffff18; color: var(--gold); border-color: #f9cc82aa}
+.zoom button {font-size: 21px; width: 36px; height: 36px; line-height: 1; padding: 2px; background: #0e293455}
+.hint {pointer-events: none; z-index: 1; bottom: calc(var(--strip) + 18px); left: 50%; transform: translateX(-50%); width: max-content; max-width: 93%; background: #102733eb; border: 1px solid #ffffff24; border-radius: 7px; padding: 9px 15px; font-size: 13px; text-align: center; color: #fff8e7}
+#toast {color: var(--gold)}
+#loading {inset: 30% 10%; display: grid; place-content: center; text-align: center; pointer-events: none}
+.toolbar {height: var(--strip); bottom: 0; left: 0; right: 0; padding: 0 14px; gap: 7px; justify-content: center; border-top: 1px solid #ffffff25; background: #112a35}
+.toolbar button {white-space: nowrap; font-size: 13px}
+#fullBtn {margin-left: auto}
+.right {gap: 22px}
+#tray {display: grid; align-content: start; gap: 5px; margin: 12px 0; overflow: auto; scrollbar-width: thin; max-height: clamp(116px,27vh,354px)}
+.part {font-size: 13px; text-align: left; display: flex; align-items: center; border: 1px solid var(--line); padding: 10px; gap: 10px; font-weight: 500}
+.part:before {content:""; width: 10px; height: 10px; border: 1px solid currentColor; transform: rotate(45deg); margin: 0 3px; flex-shrink: 0}
+.part.selected {color: #902e1e; border-color: #c78570; background: #fcf1e3}
+.part.selected:before {background: #ebb35d; border-color: #b16b2d}
+.part.done:before {content:"✓"; border: none; line-height: .9; transform: none; font-weight: 700}
+.actions {gap: 7px}
+.actions button {flex: 1; padding: 11px 5px; font-size: 13px; white-space: nowrap}
+.primary, #currentBtn {background: var(--accent); color: white; border-color: var(--accent)}
+.primary:not(:disabled):hover, #currentBtn:not(:disabled):hover {background: #882b1c}
+#currentBtn {width: 100%}
+#compareHall {display: block; padding: 11px 6px; border-radius: 6px; background: var(--accent); color: #fff; text-align: center; font-size: 14px; text-decoration: none}
+#compareHall:hover {background: #882b1c}
+.lesson, #quiz, footer {border-top: 1px solid var(--line); padding-top: 18px}
+.lesson p, #quiz {color: #344f53; font-size: 14px; line-height: 1.55}
+.lesson p {margin: 8px 0}
+#question {display: block; font-size: 13px; font-weight: 550}
+#quiz strong {display: block; margin-bottom: 8px}
+#quiz button {width: 100%; text-align: left; font-size: 13px; margin-top: 4px}
+#quiz .correct {background: #e2eee4; border-color: #508466}
+#quiz .wrong {background: #fae8e1; border-color: #b77567}
+#quiz p {margin-top: 8px}
+footer {margin-top: auto; color: var(--muted); font-size: 12px; line-height: 1.6}
+footer p {margin-bottom: 9px}
+footer a, footer button {display: inline-block; margin-right: 10px; padding: 3px 0; border: none; text-decoration: underline; font-size: inherit; font-weight: 550}
+dialog {background: var(--paper); color: var(--ink); border-radius: 12px; padding: clamp(18px,3vw,32px); width: min(92vw,540px); max-height: 90dvh; border: 0}
+dialog::backdrop {background: #081d27ba}
+dialog form {float: right}
+dialog h2 {font: bold 22px/1.22 Georgia,serif; max-width: calc(100% - 116px); min-height: 38px; margin-bottom: 14px; text-wrap: balance}
+dialog p, dialog a {clear: both; margin: 12px 0; font-size: 14px}
+#movie, #licenses {width: min(94vw,950px)}
+video {width: 100%; display: block; background: #142733; max-height: 58dvh; aspect-ratio: 16/9}
+#cues {display: flex; flex-wrap: wrap; gap: 5px; margin: 12px 0}
+#cues button {padding: 7px 9px; font-size: 12px; font-variant-numeric: tabular-nums}
+#cues [aria-current] {background: #f7ebdf; color: var(--accent); border-color: #d3a693}
+#relatedBtn {border: none; color: var(--accent); padding: 5px 0; font-size: 14px}
+pre {white-space: pre-wrap; overflow-wrap: anywhere; font-size: 12px}
+@media (max-width: 1120px) {
+  .side {padding: 16px}
+  .chapter {font-size: 12px; gap: 7px}
+  .toolbar {gap: 4px; padding: 0 8px}
+  .toolbar button {padding: 9px 7px; font-size: 12px}
+}
+@media (max-width: 975px) {
+  .shell {grid-template-columns: minmax(0,1fr) 268px; grid-template-rows: auto minmax(0,1fr)}
+  .left {grid-column: 1/-1; display: flex; flex-direction: row-reverse; justify-content: space-between; align-items: center; padding: 10px 16px; position: relative}
+  #mobilePhase {display: block; max-width: 70%}
+  #chapters, .left h2 {display: none}
+  .track {position: absolute; bottom: 0; left: 0; right: 0; margin: 0; height: 2px}
+  .right {grid-column: 2; grid-row: 2}
+  .subtitle {display: none}
+}
+@media (max-width: 698px), (max-height: 520px) {
+  dialog h2 {font-size: 18px; padding-top: 4px; max-width: calc(100% - 98px)}
+  dialog form button {font-size: 12px; padding: 8px}
+  body {height: auto}
+  .shell {display: block}
+  header {min-height: 54px; padding: 9px 13px; gap: 5px}
+  .brand {font-size: 21px; gap: 6px}
+  .brand img {width: 25px; height: 25px}
+  .subtitle {display: none}
+  .tools {gap: 5px}
+  .tools button, #language {font-size: 12px; min-width: 0; padding: 8px}
+  .left {position: relative; flex-direction: row-reverse; align-items: center; justify-content: space-between; padding: 8px 14px}
+  #mobilePhase {display: block; max-width: 72%; font-size: 13px}
+  #chapters, .left h2 {display: none}
+  .track {position: absolute; inset: auto 0 0; margin: 0; height: 2px}
+  .viewport {height: clamp(337px,50svh,522px); --strip: 54px}
+  #stageLabel {font-size: 10px}
+  .viewtop {top: 12px}
+  h1 {font-size: 21px; margin-top: 1px}
+  .zoom {top: 11px; right: 12px}
+  .zoom button {width: 32px; height: 32px}
+  .hint {font-size: 12px; padding: 6px 11px; bottom: calc(var(--strip) + 10px)}
+  .toolbar {padding: 0 7px; gap: 4px; justify-content: space-between}
+  .toolbar button {padding: 9px 5px; font-size: 12px; flex: auto}
+  .right {gap: 18px; padding: 15px}
+  #tray {max-height: 90px; grid-template-columns: repeat(2,minmax(0,1fr)); margin: 8px 0}
+  #tray .part:only-child {grid-column: 1/-1}
+  .part {font-size: 12px; padding: 9px 7px; gap: 6px}
+}
+@media (max-width: 374px) {
+  header {padding: 7px}
+  .brand {font-size: 18px}
+  .tools button, #language, .toolbar button {padding: 8px 4px; font-size: 11px}
+  .toolbar {gap: 2px; padding: 0 4px}
+}
