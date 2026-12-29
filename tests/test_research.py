@@ -408,6 +408,89 @@ class ResearchTests(unittest.TestCase):
             with self.subTest(invalid=invalid), self.assertRaises(ValueError):
                 checked(row | invalid)
 
+    def test_guides_follow_the_cited_claim_and_preserve_open_questions(self):
+        rows = research.read(research.RESEARCH / "locators.json")
+        guides = research.source_locators(self.questions, self.plates, rows, atlas.PRIVATE)
+        self.assertEqual(guides.keys(), self.questions.keys())
+        slots = self.validate(self.questions)
+        for key, entries in guides.items():
+            q = self.questions[key]
+            for row in entries:
+                claim = q["claims"][row["claim"]]
+                self.assertLessEqual(set(row["refs"]), set(claim["refs"]))
+                self.assertNotIn("status", row)
+            draft = research.draft(q | {"issue": None}, self.refs, self.plates, slots, locators=entries)
+            self.assertNotIn("&entry=", draft)
+            if q["issue"]:
+                issue = (research.RESEARCH / "issues" / f"{key}.md").read_text(encoding="utf-8")
+                for lang in ("en", "zh"):
+                    link = f"{research.WEB}research/?lang={lang}&entry={entries[0]['id']}#{key}"
+                    self.assertIn(link, issue)
+
+        bracket = {e["id"]: e for e in guides["QN-004"]}
+        self.assertEqual([bracket[k]["columns"] for k in ("lower", "middle", "upper")],
+                         [[4, 5], [5], [5, 6]])
+        claims = self.questions["QN-004"]["claims"]
+        self.assertEqual(claims[bracket["labels"]["claim"]]["refs"], ["WOOD"])
+        self.assertEqual(claims[bracket["exhibit"]["claim"]]["status"], "conflict")
+        for key, status in (("QN-001", "verified"), ("QN-005", "open")):
+            table = next(r for r in guides[key] if "BP11" in r["refs"])
+            self.assertEqual(self.questions[key]["claims"][table["claim"]]["status"], status)
+        self.assertEqual(guides["QN-006"][0]["refs"], ["C33"])
+
+    def test_published_source_links_resolve_in_the_requested_language(self):
+        guides = research.read(research.RESEARCH / "locators.json")
+        valid = {key: {r["id"] for r in entries} for key, entries in guides.items()}
+        root = research.RESEARCH.parent
+        targets = set()
+        for lang, suffix, atlas_suffix in (("zh", ".zh-CN", ""), ("en", "", ".en")):
+            seen = set()
+            for page in (root / f"README{suffix}.md", research.RESEARCH / f"README{suffix}.md",
+                         atlas.ATLAS / f"QING-REBUILD{atlas_suffix}.md"):
+                data = page.read_text(encoding="utf-8")
+                matches = re.findall(r"research/\?lang=(\w+)&entry=([^#)]+)#(QN-\d{3})", data)
+                self.assertTrue(matches, page)
+                for locale, entry, key in matches:
+                    self.assertEqual(lang, locale, page)
+                    self.assertIn(entry, valid[key], page)
+                    seen.add((key, entry))
+            if targets:
+                self.assertEqual(seen, targets)
+            targets = seen
+
+    def test_guides_reject_ambiguous_or_unrelated_sources(self):
+        row = research.read(research.RESEARCH / "locators.json")["QN-001"][0]
+        for bad in ({"wrong": [row]}, {"QN-001": []}, {"QN-001": [row, row]}, {"QN-004": [row]}):
+            with self.assertRaises(ValueError):
+                research.source_locators(self.questions, self.plates, bad, atlas.PRIVATE)
+        for change in ({"refs": []}, {"refs": ["BP11", "BP11"]}, {"refs": ["BP11", "SCAN23"]},
+                       {"label": ["缺译文"]}, {"where": ["<a>", "locator"]}, {"id": "x&lang=zh"},
+                       {"limit": ["其一", ""]}, {"finding": ["私有", "file:///private/photo"]},
+                       {"status": "verified"}, {"url": "https://example.com"}, {"columns": [1]}):
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                research.source_locators(self.questions, self.plates, {"QN-001": [row | change]}, atlas.PRIVATE)
+        q = copy.deepcopy(self.questions["QN-001"])
+        q["claims"].extend([{"refs": row["refs"]}, {"refs": row["refs"]}])
+        with self.assertRaisesRegex(ValueError, "one claim"):
+            research.source_locators({q["id"]: q}, self.plates, {q["id"]: [row]}, atlas.PRIVATE)
+
+    def test_guides_reject_uncredited_pairs_and_impossible_columns(self):
+        raw = research.read(research.RESEARCH / "locators.json")
+        row = next(e for e in raw["QN-003"] if "pair" in e)
+        for ids in (["A02"], ["A02", "A02"], ["J6352", "M05"], ["J6352", "E119"]):
+            with self.subTest(ids=ids), self.assertRaises(ValueError):
+                failed = {"QN-003": [row | {"pair": ids}]}
+                research.source_locators(self.questions, self.plates, failed, atlas.PRIVATE)
+        bad = copy.deepcopy(self.plates)
+        bad["J6352"]["image"].pop("licenseUrl")
+        with self.assertRaises(ValueError):
+            research.source_locators(self.questions, bad, raw, atlas.PRIVATE)
+        row = raw["QN-004"][0]
+        for cols in ([], [0], [10], [True], [4.0], [4, 4], [4, 6], [5, 4]):
+            with self.subTest(cols=cols), self.assertRaises(ValueError):
+                failed = {"QN-004": [row | {"columns": cols}]}
+                research.source_locators(self.questions, self.plates, failed, atlas.PRIVATE)
+
     def test_public_bundle_is_offline_and_in_sync(self):
         files = research.build(self.catalog, True, atlas.PRIVATE)
         self.assertEqual(set(files), {"research/" + x for x in (*research.STATIC, "records.js")})
@@ -421,6 +504,10 @@ class ResearchTests(unittest.TestCase):
         self.assertEqual(payload["questions"], list(self.questions.values()))
         self.assertEqual(payload["details"], research.read(research.RESEARCH / "details.json"))
         self.assertIn('src="detail.js"', page)
+        self.assertLess(page.index('src="locator.js"'), page.index('src="research.js"'))
+        self.assertEqual(payload["locators"], research.source_locators(
+            self.questions, self.plates, research.read(research.RESEARCH / "locators.json"), atlas.PRIVATE
+        ))
         studio = (research.STUDIO / "index.html").read_text(encoding="utf-8")
         topics = json.loads(
             re.search(r'id="research-links" type="application/json">(.*?)</script>', studio)[1]

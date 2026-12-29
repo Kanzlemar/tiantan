@@ -17,6 +17,14 @@
 | [QN-005](https://kelaocai.github.io/tiantan/research/?lang=en#QN-005) · [#12](https://github.com/kelaocai/tiantan/issues/12) | How does rain pass through a stone dragon? | A repair section or views of both ends of the same spout. |
 | [QN-006](https://kelaocai.github.io/tiantan/research/?lang=en#QN-006) · [#13](https://github.com/kelaocai/tiantan/issues/13) | Which ceiling appears in this photograph dated to around 1945? | A caption from the negative series or a second view with identifiable framing. |
 
+## Find a passage
+
+Open **Sources** on any question. Choose a passage, follow the printed page and image number to the original, then use **Cite in a draft**. The draft includes the locator, links and the question that still needs an answer. **Share this passage** leaves out your notes. Both work offline. Opening an external source needs a connection.
+
+- [Three steps](https://kelaocai.github.io/tiantan/research/?lang=en&entry=steps#QN-001) appear in two scans of one inspection table. Compare [the altar stairs](https://kelaocai.github.io/tiantan/research/?lang=en&entry=tiers#QN-001) to see which steps belong to the hall.
+- [Did the diameter change?](https://kelaocai.github.io/tiantan/research/?lang=en&entry=diameter#QN-003) Open both photographs and find a feature visible in each. Their viewpoints differ.
+- [Read the lower eave entry](https://kelaocai.github.io/tiantan/research/?lang=en&entry=lower#QN-004) in columns 4 and 5. The numbered strip counts from the right. The [museum object number](https://kelaocai.github.io/tiantan/research/?lang=en&entry=labels#QN-004) identifies a timber model.
+
 ## Recalculate an interval
 
 [![The three terraces in the model beside three published heights. The actual survey endpoints remain open.](../docs/images/comparison-en.jpg)](https://kelaocai.github.io/tiantan/research/?lang=en&compare=ground.upper#QN-001)
@@ -70,6 +78,8 @@ A reviewer checks the original, date, scope, independence and reuse terms before
 [The reconstruction records](../docs/atlas/QING-REBUILD.en.md) locate the step count in a repair table, the three bracket entries in figure 18 and the 1899 inspection order. The reported 1894 drawing still needs an item record and inscription.
 
 ## Maintain the records
+
+In [locators.json](locators.json), keep each passage ID stable. Its references must match one claim exactly or identify one claim by a unique subset. The reader inherits the claim’s status and the original links. Give the location, the reading, any limitation and a specific request for further evidence. Only credited previews may form a photo pair. The [source guide check](../tools/viewer/check-locators.js) exercises both languages, citations, invalid links, privacy and the atlas route.
 
 Edit [questions](questions/) using the [schema](schema.json). Pairs are `[Chinese, English]` as in the atlas. Keep IDs stable. Existing references reuse [sources.json](../sources.json) and [catalog.json](../docs/atlas/catalog.json). Add only missing sources to [references.json](references.json). When a question uses plates, put two licensed previews first. Additional records may be links only.
 

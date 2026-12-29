@@ -6,6 +6,8 @@ Reviewed on 29 December 2026. **A Republican-era repair table records three whit
 
 ## Three steps and a 52 cm difference
 
+[Find the three steps in the inspection table →](https://kelaocai.github.io/tiantan/research/?lang=en&entry=steps#QN-001)
+
 [The first-phase report on conservation in the former capital, 舊都文物整理第一期實施工程概覽](<https://commons.wikimedia.org/wiki/File:NLC416-01jh000981-15_%E5%8C%97%E5%B9%B3%E5%B8%82%E7%B5%B1%E8%A8%88%E8%A6%BD%E8%A6%81.pdf?page=146>), is bound here with the *Statistical Survey of Beiping* (北平市統計覽要). Section III of the Temple of Heaven repairs distinguishes two sets of steps.
 
 | Location | Where to look | What the record supports |
@@ -14,9 +16,11 @@ Reviewed on 29 December 2026. **A Republican-era repair table records three whit
 | Immediately around the hall | [Printed p. 11, image 172](<https://commons.wikimedia.org/wiki/File:NLC416-01jh000981-15_%E5%8C%97%E5%B9%B3%E5%B8%82%E7%B5%B1%E8%A8%88%E8%A6%BD%E8%A6%81.pdf?page=172>), inspection column for terrace paving (台面墁地) · [second reproduction, p. 183, image 187](<https://commons.wikimedia.org/wiki/File:SSID-12418200_%E6%B0%91%E5%9C%8B%E5%8F%B2%E6%96%99%E5%8F%A2%E5%88%8A_157_%E6%94%BF%E6%B2%BB%C2%B7%E6%94%BF%E6%AC%8A%E6%A9%9F%E6%A7%8B.pdf?page=187>) | The row describes three white stone steps around the hall and mentions displacement and cracking. Both scans reproduce one table. |
 | Balustrade and masonry base | Previous row of that table | The inspection and repair columns mention damaged stone carvings including dragons and phoenixes. They do not identify an individual upper-tier spout or show its hidden passage. |
 
-The record supports the count of three. It supplies neither the model's 0.174 m riser nor a common datum for the upper terrace and the column bases. In the film the datums are 5.20 and 5.72 m, while the top tread reaches 5.722 m. The 2 mm difference comes from model coordinates alone. Please add sections with a shared zero to [QN-001](https://kelaocai.github.io/tiantan/research/?lang=en&compare=upper.floor#QN-001) and oriented drainage details to [QN-005](https://kelaocai.github.io/tiantan/research/?lang=en#QN-005).
+The record supports the count of three. It supplies neither the model's 0.174 m riser nor a common datum for the upper terrace and the column bases. In the film the datums are 5.20 and 5.72 m, while the top tread reaches 5.722 m. The 2 mm difference comes from model coordinates alone. Please add sections with a shared zero to [QN-001](https://kelaocai.github.io/tiantan/research/?lang=en&compare=upper.floor#QN-001) and oriented drainage details to [QN-005](https://kelaocai.github.io/tiantan/research/?lang=en&entry=stone#QN-005).
 
 ## What happened when?
+
+[Read the two entries for the 1899 order →](https://kelaocai.github.io/tiantan/research/?lang=en&entry=order#QN-003)
 
 | Date | Record and limits |
 | --- | --- |
@@ -34,11 +38,11 @@ Read the long columns from right to left. Start at 祈年殿 and omit the short 
 
 | Tier | Column | Bracket module (斗口) | Arm arrangement |
 | --- | --- | --- | --- |
-| Lower | 4–5 | 3 cun | Single *qiao*, single *ang*, liujin set (单翘单昂，溜金斗科) |
-| Middle | 5 | 4 cun | Single *qiao*, double *ang* (单翘重昂) |
-| Upper | End of 5 into 6 | 4 cun | Double *qiao*, double *ang* (重翘重昂) |
+| Lower | [4–5](https://kelaocai.github.io/tiantan/research/?lang=en&entry=lower#QN-004) | 3 cun | Single *qiao*, single *ang*, liujin set (单翘单昂，溜金斗科) |
+| Middle | [5](https://kelaocai.github.io/tiantan/research/?lang=en&entry=middle#QN-004) | 4 cun | Single *qiao*, double *ang* (单翘重昂) |
+| Upper | [End of 5 into 6](https://kelaocai.github.io/tiantan/research/?lang=en&entry=upper#QN-004) | 4 cun | Double *qiao*, double *ang* (重翘重昂) |
 
-The page discusses the interior and the central well separately. These readings cannot determine every joint on a tier, the projection from column axis to tile end or present measurements in millimetres. For [QN-004](https://kelaocai.github.io/tiantan/research/?lang=en#QN-004), please identify the full page, ruler, tier and bracket position. A corresponding yellow label on the Palace Museum model and a measurement at the site would help. The museum model’s object number belongs to that model alone.
+The page discusses the interior and the central well separately. These readings cannot determine every joint on a tier, the projection from column axis to tile end or present measurements in millimetres. For [QN-004](https://kelaocai.github.io/tiantan/research/?lang=en&entry=labels#QN-004), please identify the full page, ruler, tier and bracket position. A corresponding yellow label on the Palace Museum model and a measurement at the site would help. The museum model’s object number belongs to that model alone.
 
 Locate the book through [Tianjin University](<https://arch.tju.edu.cn/info/1293/5871.htm>) or [catalogue BD12117000](<https://ci.nii.ac.jp/ncid/BD12117000>). Wang Qiheng, series editor, Cao Peng, author, China Architecture & Building Press, 2021, ISBN 9787112245604. Distinguish the web posting, book publication and creation of the manuscript.
 
@@ -46,12 +50,12 @@ Locate the book through [Tianjin University](<https://arch.tju.edu.cn/info/1293/
 
 These image numbers refer to the scan of 欽定大清會典圖（二）, **CADAL02088210**. The searchable texts of [vol. 1](<https://www.shidianguji.com/book/CADAL02088209/chapter/1lddecwyzda9f>) and [vol. 3](<https://www.shidianguji.com/book/CADAL02088209/chapter/1lddecymcu6fv>) use a different book identifier. Their transcriptions contain errors in titles, names and punctuation. We checked the images below. The [catalogue entry](<https://ci.nii.ac.jp/ncid/BB13846362?l=en>) helps locate editions but does not identify this copy.
 
-- **Circular Mound, south.** Vol. 1 places the site plan at images [3](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=3>) and [4](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=4>), and the mound at [17](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=17>) and [18](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=18>). [Image 19](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=19>) gives the heights of tiers one to three as 5 chi 7 cun, 5 chi 2 cun and 5 chi, totalling 15 chi 9 cun. The note on the ancient ruler refers to diameters. The historic figures lack modern survey endpoints and cannot resolve [5.17 versus 5.71 m in QN-002](https://kelaocai.github.io/tiantan/research/?lang=en#QN-002).
+- **Circular Mound, south.** Vol. 1 places the site plan at images [3](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=3>) and [4](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=4>), and the mound at [17](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=17>) and [18](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=18>). [Image 19](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=19>) gives the heights of tiers one to three as 5 chi 7 cun, 5 chi 2 cun and 5 chi, totalling 15 chi 9 cun. The note on the ancient ruler refers to diameters. The historic figures lack modern survey endpoints and cannot resolve [5.17 versus 5.71 m in QN-002](https://kelaocai.github.io/tiantan/research/?lang=en&entry=mound#QN-002).
 - **Altar of Prayer, north.** The [vol. 3 contents, image 68](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=68>) distinguish the architectural plate from diagrams of ritual positions and offerings. See the two halves at [69](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=69>) and [70](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=70>). [Image 71](<https://commons.wikimedia.org/wiki/File:CADAL02088210_%E6%AC%BD%E5%AE%9A%E5%A4%A7%E6%B8%85%E6%9C%83%E5%85%B8%E5%9C%96%EF%BC%88%E4%BA%8C%EF%BC%89.djvu?page=71>) records nine, nine and ten steps on the three terrace tiers from top to bottom. It describes a south-facing round hall, three blue-glazed roofs, two rings of twelve columns and four central dragon-well columns. This description gives no details of concealed joints.
 
 ## Comparing pre-fire, rebuilt and present-day profiles
 
-[Compare J6352 (c. 1879) and A02 (1900)](https://kelaocai.github.io/tiantan/?lang=en#J6352+A02). The first view is oblique and the second frontal. Cao reports unchanged plan dimensions but differences in height, overhang, roof slopes and the plaque. [A 2005 account credited to Beijing’s municipal portal](<https://news.sina.com.cn/c/2005-06-17/12386199358s.shtml>) describes a slightly larger diameter based on photographs. It gives no reference circle, scale or correction method. A column line and a roof edge can have different diameters. Please bring drawings with shared reference points from both periods to [QN-003](https://kelaocai.github.io/tiantan/research/?lang=en#QN-003). The film and lighting study compare modelling choices. Neither pairing assigns the two profiles to historical periods.
+[Compare J6352 (c. 1879) and A02 (1900)](https://kelaocai.github.io/tiantan/?lang=en#J6352+A02). The first view is oblique and the second frontal. Cao reports unchanged plan dimensions but differences in height, overhang, roof slopes and the plaque. [A 2005 account credited to Beijing’s municipal portal](<https://news.sina.com.cn/c/2005-06-17/12386199358s.shtml>) describes a slightly larger diameter based on photographs. It gives no reference circle, scale or correction method. A column line and a roof edge can have different diameters. Please bring drawings with shared reference points from both periods to [QN-003](https://kelaocai.github.io/tiantan/research/?lang=en&entry=diameter#QN-003). The film and lighting study compare modelling choices. Neither pairing assigns the two profiles to historical periods.
 
 - [Cao’s account](<https://www.sohu.com/a/1006959531_121124715>) tentatively places the early Temple of Heaven surveys in the third phase of the central-axis project, beginning in March 1944. [M01](https://kelaocai.github.io/tiantan/?lang=en#M01) corresponds to figure 21. We still need the individual survey date and the publication date of its atlas.
 - The 1998–99 list includes the Circular Mound. The account specifies additional surveys of the Hall of Prayer group in 2005–06 and repeat surveys of important buildings in 2015–17. Check the title blocks before dating [M02, south elevation](https://kelaocai.github.io/tiantan/?lang=en#M02), [M03, plan](https://kelaocai.github.io/tiantan/?lang=en#M03) or [M04, post caps and outlets](https://kelaocai.github.io/tiantan/?lang=en#M04).
@@ -60,6 +64,8 @@ These image numbers refer to the scan of 欽定大清會典圖（二）, **CADAL
 <a id="model-1894"></a>
 
 ## Where does the 1894 attribution come from?
+
+[Compare the two reports on the same fair →](https://kelaocai.github.io/tiantan/research/?lang=en&entry=exhibit#QN-004)
 
 | Publication and date | Model discussed | Scale | Reported dimensions |
 | --- | --- | --- | --- |

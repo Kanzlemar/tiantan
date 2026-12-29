@@ -30,7 +30,7 @@ STATUS = {
     "inferred": ["推定", "Inferred"],
     "open": ["待考", "Open question"],
 }
-STATIC = ("index.html", "research.css", "research.js", "section.js", "compare.js", "detail.js")
+STATIC = ("index.html", "research.css", "research.js", "section.js", "compare.js", "detail.js", "locator.js")
 
 
 def check(ok, context):
@@ -325,7 +325,52 @@ def validate(questions, atlas, motifs, refs, private, dims):
     return {name: read(ROOT / "shots" / name / "shot.json")["slot"] for name in sorted(used)}
 
 
-def draft(q, refs, atlas, slots, details=None):
+def source_locators(questions, atlas, index, private):
+    """Attach each reading to one existing claim. Keep URLs and evidence labels there."""
+    check(isinstance(index, dict) and index.keys() <= questions.keys(), "Unknown locator topic")
+    check(not private.search(js(index)), "Non-public locator data")
+    result = {}
+    fields = {"id", "refs", "label", "where", "finding", "ask"}
+    for key, rows in index.items():
+        check(isinstance(rows, list) and rows, key)
+        seen = set()
+        result[key] = []
+        for row in rows:
+            check(isinstance(row, dict) and fields <= row.keys() <= fields | {"columns", "pair", "limit"}, key)
+            slug = row["id"]
+            check(plain(slug) and re.fullmatch(r"[a-z][a-z0-9-]{0,39}", slug) and slug not in seen, key)
+            seen.add(slug)
+            for field in ("label", "where", "finding", "ask"):
+                check(pair(row[field]), f"{key} {slug} {field}")
+            if "limit" in row:
+                check(pair(row["limit"]) and "columns" not in row, f"{key} {slug} limit")
+            refs = row["refs"]
+            check(isinstance(refs, list) and refs and all(map(plain, refs)) and len(set(refs)) == len(refs), slug)
+            # Prefer the claim citing precisely this source set (e.g. WOOD alone).
+            # Some readings, such as the two scans of one repair table, cite a subset.
+            cited = [set(c["refs"]) for c in questions[key]["claims"]]
+            matches = [i for i, keys in enumerate(cited) if set(refs) == keys]
+            if not matches:
+                matches = [i for i, keys in enumerate(cited) if set(refs) < keys]
+            check(len(matches) == 1, f"{key} {slug} must identify one claim")
+            if "columns" in row:
+                # Only this published image uses our right-to-left nine-column key.
+                cols = row["columns"]
+                check("FIG18" in refs and "M05" in refs and isinstance(cols, list) and cols, slug)
+                check(all(type(i) is int and 1 <= i <= 9 for i in cols), slug)
+                check(cols == list(range(cols[0], cols[-1] + 1)), slug)
+            if "pair" in row:
+                ids = row["pair"]
+                check(isinstance(ids, list) and len(ids) == 2 and ids[0] != ids[1], slug)
+                for k in ids:
+                    check(plain(k) and k in refs and k in questions[key]["plates"], slug)
+                    image = atlas.get(k, {}).get("image")
+                    check(image and image.get("licenseUrl") and image.get("author"), slug)
+            result[key].append(dict(row, claim=matches[0]))
+    return result
+
+
+def draft(q, refs, atlas, slots, details=None, locators=()):
     """A bilingual, reviewable Markdown draft. Never make an issue on build."""
 
     def citation(k):
@@ -338,7 +383,7 @@ def draft(q, refs, atlas, slots, details=None):
     lines = [f"# {q['id']} · {q['title'][1]} · {q['title'][0]}"]
     if q["issue"]:
         lines.append(f"[Discussion / 讨论]({REPO}/issues/{q['issue']})")
-        lines.extend(reader_links(q, details or {}))
+        lines.extend(reader_links(q, details or {}, locators))
         lines.append("Please add sources in a comment below. / 欢迎在本议题下留言补充证据。")
     else:
         lines.append("**Draft · Discussion pending review / 议题草稿 · 审核后再公开讨论**")
@@ -385,7 +430,7 @@ def draft(q, refs, atlas, slots, details=None):
     return "\n\n".join(lines) + "\n"
 
 
-def reader_links(q, details):
+def reader_links(q, details, locators=()):
     key = q["id"]
 
     def links(en, zh, query=""):
@@ -402,6 +447,9 @@ def reader_links(q, details):
         region = ".".join([plate, example["version"], *map(str, example["box"])])
         zh, en = example["label"]
         yield links(f"Inspect {plate} · {en}", f"放大 {plate} · {zh}", "&region=" + region)
+    if locators:
+        zh, en = locators[0]["label"]
+        yield links(f"Find the source · {en}", f"查原文 · {zh}", "&entry=" + locators[0]["id"])
 
 
 def emit(path, text, check_only):
@@ -444,8 +492,10 @@ def build(catalogue, check_only, private):
         emit(page, html, check_only)
     docs = RESEARCH / "issues"
     details = photo_details(questions, atlas, read(RESEARCH / "details.json"), private)
+    locators = source_locators(questions, atlas, read(RESEARCH / "locators.json"), private)
     for key, q in questions.items():
-        emit(docs / (key + ".md"), draft(q, refs, atlas, slots, details), check_only)
+        body = draft(q, refs, atlas, slots, details, locators.get(key))
+        emit(docs / (key + ".md"), body, check_only)
     check({p.stem for p in docs.glob("QN-*.md")} == questions.keys(), "Stale discussion draft")
     selected = sorted({m for q in questions.values() for m in q["motifs"]})
     readings = read(RESEARCH / "readings.json")
@@ -458,6 +508,7 @@ def build(catalogue, check_only, private):
         "profile": profile,
         "comparisons": comparisons(questions, refs, readings),
         "details": details,
+        "locators": locators,
         "motifs": {k: motifs[k] for k in selected},
     }
     emit(ATLAS / "research/records.js", "window.OPEN_RESEARCH = " + js(records) + ";\n", check_only)

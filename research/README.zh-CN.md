@@ -17,6 +17,14 @@
 | [QN-005](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-005) · [#12](https://github.com/kelaocai/tiantan/issues/12) | 雨水怎样穿过汉白玉螭首？ | 修缮剖面，或能看到同一处出水口两端的影像。 |
 | [QN-006](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-006) · [#13](https://github.com/kelaocai/tiantan/issues/13) | 这张约摄于 1945 年的天花照片拍在哪里？ | 同组底片的原始题记，或能辨认井口和构件关系的另一张照片。 |
 
+## 查原文
+
+每个课题都能点**查原文**。先选一条，按印本页码、影像号或图号找到出处，再点**引用这条补证**。草稿会带上定位、出处链接和待查问题。点**分享这一条**时，自己写的笔记不会带出去。两项操作都能离线完成，打开外部原页需要联网。
+
+- [殿外白石三级](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=steps#QN-001)见于同一张勘查表的两份影印。再看[祈谷坛大阶](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=tiers#QN-001)，两组台阶各在哪里？
+- [重建前后，直径变了吗？](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=diameter#QN-003)并排打开两张旧影，找一个两边都能认出的构件，留意拍摄角度的差别。
+- [图十八下檐](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=lower#QN-004)从右起第 4 栏读到第 5 栏。[故宫文物号](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=labels#QN-004)对应的是另一件大木木样。
+
 ## 亲手复算一段高差
 
 [![三层殿基的模型标高与三条不同记载并排显示，实测起止点仍待核实。](../docs/images/comparison-zh.jpg)](https://kelaocai.github.io/tiantan/research/?lang=zh&compare=ground.upper#QN-001)
@@ -70,6 +78,8 @@
 [重建图档补编](../docs/atlas/QING-REBUILD.md)可查修缮表所列的级数、图十八的三段斗口和 1899 年派验谕旨。所传 1894 年图纸仍待单件目录与题签。
 
 ## 维护资料
+
+在 [locators.json](locators.json) 里保持每条定位的编号稳定。引用集合应与某条判断完全一致，或由其中一组出处唯一定位到该判断。读图页沿用原判断的证据标记和原始链接。分别写明去哪里找、读到什么、局限在哪里、还缺哪一项证据。并排看图只使用有授权和署名的预览。[原文定位检查](../tools/viewer/check-locators.js)覆盖两种语言、引用、错误链接、笔记隐私和图册入口。
 
 按[数据格式](schema.json)编辑[课题](questions/)，双语文本沿用图册的 `[中文, 英文]` 顺序。保持课题编号稳定。已有资料复用 [sources.json](../sources.json) 和 [catalog.json](../docs/atlas/catalog.json)，缺少的来源再补到 [references.json](references.json)。使用照片时，前两项放获准展示的图版，后续可以列仅供外链查阅的资料。
 
