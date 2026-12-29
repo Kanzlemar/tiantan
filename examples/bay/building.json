@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "name": "Timber bay",
+  "type": "bay",
+  "parameters": {
+    "span": 3.2,
+    "column_height": 3.15,
+    "doukou": 0.066
+  }
+}

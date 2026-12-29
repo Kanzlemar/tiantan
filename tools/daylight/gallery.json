@@ -1,0 +1,87 @@
+{
+  "marble": {
+    "short": ["三重檐", "Three eaves"],
+    "title": ["白石栏上的三重檐", "Three eaves above the balustrade"],
+    "lead": ["站到祈年殿东北侧，视线从白石栏杆越过朱红隔扇，一直落到蓝瓦托起的金顶。", "From the north-east, follow the white stone rail past the vermilion doors to the gold finial above the blue tiles."],
+    "notes": {
+      "M": ["看下檐向阳的一面。相邻瓦垄有细微的明暗差，到了圆弧尽头，反光慢慢收窄。", "Watch the sunlit side of the lowest roof. Highlights vary between courses and narrow as the tiles curve away."],
+      "L": ["保留日光方向，让云天参与屋面的反射。先看屋顶，再看石栏下的阴影。", "The sun stays fixed. The sky changes the reflections on the roof and the fill beneath the stone rail."],
+      "B": ["把白线拖过三道檐口。瓦面的反光随朝向变化，石栏下仍能看到沿出水口留下的水痕。", "Move the divider across all three roofs. The blue glaze catches the sky at different angles. Runoff marks remain visible below the spouts."]
+    },
+    "limit": ["这是一处虚拟低机位。南面实拍用来核对三层屋檐的比例，坛面平面图用来核对方位。照片和渲染的拍摄位置不同。", "This is a low virtual viewpoint. A photograph from the south informed roof proportions. A site plan informed orientation. Neither is a matched camera."],
+    "ids": ["E117", "M03", "F120"]
+  },
+  "rafter": {
+    "feature": "M",
+    "short": ["瓦垄与椽头", "Tiles and rafters"],
+    "title": ["一排蓝瓦，几道亮边", "Light along the blue tiles"],
+    "lead": ["瓦垄向上收拢，圆瓦当和尖滴水在檐口相间。把白线拖过迎光的那一排。", "The rows converge uphill. Round end tiles alternate with pointed drip tiles. Sweep the divider across the sunlit row."],
+    "notes": {
+      "M": ["只在釉层加细小起伏，微调每片瓦的粗糙度。留意一排白色高光的宽窄。", "A fine ripple sits in the glaze coat. Slight differences in roughness change the width of the highlights."],
+      "L": ["天光在弧面上铺开。圆瓦当的亮边和椽头背面的阴影都受这层环境光影响。", "The reflected sky spreads over the curved faces. Compare the bright rim of each tile and the shaded tips of the rafters."],
+      "B": ["放大看圆瓦当边缘。亮点由釉面和天空共同决定，瓦当的雕纹轮廓在两边完全对齐。", "Zoom in on an end tile. The sheen comes from both glaze and sky. The carved contours stay aligned on either side."]
+    },
+    "limit": ["照片能辨认圆瓦当、滴水、方飞椽和圆椽头的次序。微小起伏与釉层厚薄按视觉效果估计。", "Photographs establish the order of tiles, drip ends and rafters. The fine relief and glaze response are visual estimates."],
+    "ids": ["F120", "E171", "C15"]
+  },
+  "crown": {
+    "short": ["宝顶", "Finial"],
+    "title": ["宝顶上的两种反光", "Two finishes on the finial"],
+    "lead": ["上半部是金色曲面，下半部是蓝琉璃。看同一片天空落在两种材料上有什么不同。", "Gilding above, blue glaze below. Compare the way the same sky appears in two different materials."],
+    "notes": {
+      "M": ["金面保留细小斑驳。束腰上的花纹凹处更暗，圆珠和蓝釉莲瓣各有一圈窄亮边。", "Fine mottling stays visible on the metal. Recesses in the waist darken, while the beads and glazed petals catch narrow rims of light."],
+      "L": ["对照金顶的上半弧。云天改变大块反射的明暗，直射光的方向保持不变。", "Look at the upper curve. The sky changes broad reflections while the direction of direct sunlight stays fixed."],
+      "B": ["从金顶的亮斑看到束腰上的细纹，再看下方蓝釉。两种材料的高光在不同位置收住。", "Follow the glint down from the gilt dome to the chased band, then to the blue glaze. Each highlight falls away differently."]
+    },
+    "limit": ["依据正面与斜仰照片确定轮廓和分层。束腰背面的纹样为推绘，金属微表面来自通用材质样本。", "Front and oblique photographs inform the silhouette and tiers. The far side of the band is inferred. The metal texture uses a general surface sample."],
+    "ids": ["E125", "C12", "C15"]
+  },
+  "angle": {
+    "short": ["朱漆隔扇", "Lattice doors"],
+    "title": ["隔扇开处见朱漆", "Vermilion in the doorway"],
+    "lead": ["画面右侧是朝向太阳的隔扇，打开的门扇斜对着院子。两片朱漆接到的光不同。", "The panel on the right faces the sun. The open leaf turns towards the courtyard. Both are red lacquer, seen at different angles."],
+    "notes": {
+      "M": ["看斜开的门框和细窄棱角。边缘的反光略有变化，漆膜下的木纹依然透得出来。", "Look at the narrow edges of the open leaf. Their sheen shifts slightly, with the timber grain still visible beneath the lacquer."],
+      "L": ["一道门把日光分成明暗两块。比较背光的朱柱和门环边缘，观察环境光怎样进入门洞。", "The door divides sun and shade. Compare the red post in shadow with the edge of the metal ring to see how daylight enters."],
+      "B": ["让分界线经过门环。漆面、金属和背后的暗部各有不同的反光强度。", "Move the divider across the handle. The lacquer, metal and shaded recess behind it each reflect a different amount of light."]
+    },
+    "limit": ["开间与格眼参照实拍。格扇的开启角度为本次取景设置，钉位与局部卷草按形制补绘。", "The bay layout and lattice follow photographs. The opening angle is staged for this shot. Pins and parts of the scrollwork are inferred."],
+    "ids": ["E125", "C03", "P06"]
+  },
+  "chi": {
+    "short": ["螭首出水", "Stone spout"],
+    "title": ["水走过的地方", "Where water runs"],
+    "lead": ["沿着螭首的嘴往下看，石面上有一条深色水痕。换了材质和灯光，它依然留在原处。", "Follow the mouth of the carved spout down to a dark streak on the stone. Its position stays fixed throughout the comparison."],
+    "notes": {
+      "M": ["短距离的凹处遮罩让眼窝、嘴沿和石缝略微加深。大块白石仍保留原来的底色。", "A short-range cavity mask darkens the eye, lip and joints. The broad stone faces retain their underlying colour."],
+      "L": ["看螭首下颌与台壁相接的地方。天空光改变暗面的反差，直射阳光下的投影方向不变。", "Look where the underside of the jaw meets the terrace wall. Sky fill changes the contrast in shadow without turning the cast shadow."],
+      "B": ["放大嘴沿和石缝，比较凹处的层次。原有水痕与新加的局部遮蔽分开控制。", "Zoom in on the lip and stone joints. Runoff weathering and local shading are controlled independently."]
+    },
+    "limit": ["参考上成螭首的两张近照。出水口、卷云和墙面水痕按照片判读，水痕分布没有按实物逐点测量。", "Two close views of the upper terrace informed the mouth, cloud scrolls and runoff. The streaks are interpreted from photographs and have no point-by-point survey."],
+    "ids": ["F127", "F126", "S04"]
+  },
+  "shaft": {
+    "short": ["殿内仰视", "Looking up"],
+    "title": ["从四根柱子望向井心", "From four columns to the centre"],
+    "lead": ["从殿心向上看，四角的柱子托起方框，视线穿过彩枋和斗栱，最后收进一个圆。", "Look up from the floor. Four columns frame a square. Painted beams and brackets draw the eye into a circle."],
+    "notes": {
+      "M": ["固定灯光，只改变漆面棱边和金箔凹处。看四周彩枋上的纹样能否与背景分开。", "With the lights held constant, compare the edges of lacquer and the recesses of gilding against the painted beams."],
+      "L": ["用有方向的柔光模拟门窗透光和梁架反弹光。画面中心变亮时，外圈仍留有层层暗部。", "Shaped area lights stand in for window light and bounce from the timber frame. The centre brightens while shadows remain around the outer rings."],
+      "B": ["先看四角的柱头，再看正中的金色圆心。两个区域的亮度变化不同，曝光保持一致。", "Compare the column heads in the corners with the golden centre. Their brightness changes by different amounts at the same exposure."]
+    },
+    "limit": ["井口与柱位参照殿内中轴及仰视照片。室内使用辅助面光模拟反射，照度没有经过现场测量。", "Interior photographs inform the column positions and opening. Area lights approximate bounce. The illuminance is not a field measurement."],
+    "ids": ["I007", "I024", "B01"]
+  },
+  "mirror": {
+    "short": ["龙凤明镜", "Dragon and phoenix"],
+    "title": ["龙凤之间的金色起伏", "Gilded relief at the centre"],
+    "lead": ["镜头移到藻井正下方。放大井心，顺着龙身的鳞片和凤尾的羽管寻找光线。", "The camera is now directly beneath the central relief. Magnify the dragon scales and the shafts of the phoenix feathers."],
+    "notes": {
+      "M": ["观察金色云头边缘。凹处更暗，鳞片和羽管的凸面仍能接住亮光。", "Look around the gilt cloud curls. The recesses darken while scales and raised feather shafts still catch the light."],
+      "L": ["只改变面光的边界和强度。对照蓝色圆枋上的反光和井心的亮斑。", "Only the shape and strength of the fill lights change. Compare the reflection on the blue ring with the glints in the centre."],
+      "B": ["让分界线穿过龙头。金箔的反射和雕刻阴影在同一处相遇，能看清细纹的高低。", "Pass the divider over the dragon’s head. Highlights on the gilding and shadows in the carving reveal the relief together."]
+    },
+    "limit": ["龙凤轮廓依据正仰影像重绘，原始资料只作参照。鳞爪、羽纹、雕刻深度及遮挡面包含视觉推断。", "The contours were redrawn from upward views. Scales, claws, feather detail, carving depth and occluded areas include visual interpretation."],
+    "ids": ["I007", "P17", "B01"]
+  }
+}

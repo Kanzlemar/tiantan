@@ -1,0 +1,75 @@
+{
+  "width": 2048,
+  "assets": {
+    "images/marble-A.webp": {
+      "bytes": 399028,
+      "sha256": "8c95158bd100dcf51bd8da55c7cb18ede0394ae5d9fb4fbea5a926eb017cf32d",
+      "sourcePNG": "3c7a56a4e5fb8745816d430e503e24b5aafb3cb310b9f827fa75fded024091ee"
+    },
+    "images/marble-M.webp": {
+      "bytes": 415756,
+      "sha256": "ca750c059887263d7b6a64e9a2034beb86198b128b74de5c62ede772f1c7cccd",
+      "sourcePNG": "3122d5428a66488d8d91ac191f5d71544634a746d6ca4cea9ed865618a25019c"
+    },
+    "images/marble-L.webp": {
+      "bytes": 391758,
+      "sha256": "f3b0bb9a500c0b427b636ab7c82d81aa065731dd0d25471903d9a6013bc8ac20",
+      "sourcePNG": "40f2ab2a8ca91576ff2b39f36e09a6074fcce428599f8b37f76c70a59d513e32"
+    },
+    "images/marble-B.webp": {
+      "bytes": 409272,
+      "sha256": "c174d54fb1dd3deb876c96bd6ab0bc3a391f38da90f4c7c84a5b89dd7b5fdeaf",
+      "sourcePNG": "a40c60e3bb657cdff1cb8e265e8266b3ad16be9dc06bd6fe87f0682f7b3cdf8e"
+    },
+    "thumbs/marble.webp": {
+      "bytes": 15040,
+      "sha256": "bb0fe06db7fad1854f52cc935c1e59cdbee8bf6b9f33d6e3daa7cc4bac0a6bf9"
+    },
+    "full/marble.webp": {
+      "bytes": 3297886,
+      "sha256": "2ff1b78033d79737ab821cd90d0036f0864cd36041f0050787f2c56129decdc3"
+    },
+    "images/rafter-A.webp": {
+      "bytes": 491830,
+      "sha256": "c7900071343b9968f9ac828cabcb56775265538b769b63ea585d6abdc7078d65",
+      "sourcePNG": "a01d8a631f6b41507726ca6fbfdacfa01cb60431f1ca9e87b0205b801206aad8"
+    },
+    "images/rafter-M.webp": {
+      "bytes": 506158,
+      "sha256": "ebc71da292cb4649b935fd7740503c3d22dd2de228039b165586ec298a056da4",
+      "sourcePNG": "010d95d3fa44d5cca6670ea1f2280fc96b0e9de481f4fd4660d563bd4ab34121"
+    },
+    "images/rafter-L.webp": {
+      "bytes": 484760,
+      "sha256": "b130d4ebaab392799ce5f10ef056660eb80cc58c44e7162ae64e474871a91b67",
+      "sourcePNG": "0c77f9d45d6d1b65755829f61e7dc9308668414d37fa9e864ee961211e94680d"
+    },
+    "images/rafter-B.webp": {
+      "bytes": 496862,
+      "sha256": "3d4706f682e7fee8b71910a826d1950acda37309d1fe9193fd89b49de65f4f5d",
+      "sourcePNG": "feaada6a46e0f1fe759bde5ee8c1e498b091bf4f54a4118701ae20fca89d0025"
+    },
+    "thumbs/rafter.webp": {
+      "bytes": 26746,
+      "sha256": "4f0326c1fd5a83a265e27d9f379fb5d2b8207713030d9701b17c2ad95eacd88b"
+    },
+    "full/rafter.webp": {
+      "bytes": 1933248,
+      "sha256": "dd08aca47267fa342cade1dffc8adb732b56783ebf9c3fe197bb85cae2b53ae1"
+    },
+    "full/rafter-M.webp": {
+      "bytes": 2000392,
+      "sha256": "6d8caca5e30c0bd529e94f5437d7e8db232131fbcf3fa02c94baf0bf2025d985"
+    },
+    "images/angle-B.webp": {
+      "bytes": 581622,
+      "sha256": "687e82280cfd7049af2e3c986df3b027e2e65c49216053b3838c9371e12c1b0b",
+      "sourcePNG": "ae9f6ab78142292ac95d46165183b615506c601a773c1fc551728028539082a0"
+    },
+    "full/angle.webp": {
+      "bytes": 2498310,
+      "sha256": "4f5b5838c6bd2a8e1cb1568b0130bfbd90c8d36b158c4921fc0e6a25f2074f9e",
+      "sourcePNG": "ae9f6ab78142292ac95d46165183b615506c601a773c1fc551728028539082a0"
+    }
+  }
+}

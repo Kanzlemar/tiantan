@@ -1,59 +1,125 @@
-# 天坛营造记 · 木石与天光
+# Gujian · Chinese architecture in Python
 
-**简体中文** · [English](README.en.md)
+[简体中文](README.zh-CN.md) · [**Explore in 3D**](https://kelaocai.github.io/tiantan/explore/?lang=en) · [Build a pavilion](#build-a-pavilion) · [Open research](research/README.md) · [Toolkit guide](docs/TOOLKIT.en.md) · [Original film project](README.en.md)
 
-祈年殿的屋檐伸出这么远，靠什么托住？这部开源三维纪录片带你从第一根柱子看起，一直看到蓝瓦铺上屋顶。你也可以挑一镜，自己改、自己剪。
+**What holds up three roofs of blue tile?** Lift the roofs off Beijing’s Hall of Prayer, follow the rafters back to a bracket set, then use the same seven pieces in a building of your own.
 
-**[在 YouTube 播放《天坛营造记 · 木石与天光》](https://www.youtube.com/watch?v=YMZwzL-V8iw)**
+[![A camera passes under the blue eaves, pulls back as the three roofs separate and returns as the hall closes. Open the assembly in 3D.](docs/images/assembly.webp)](https://kelaocai.github.io/tiantan/explore/?lang=en&model=hall&open=80)
 
-[![祈年殿的檩木连成环，椽子排开，望板依次铺上。点击下载正片节选。](docs/images/roof.webp)](examples/roof.mp4?raw=true)
+[Download the 15-second loop · 1080p, silent](examples/assembly.mp4?raw=true) · [Step into frame 105](https://kelaocai.github.io/tiantan/explore/?lang=en&frame=105) · [Look up at the ceiling](https://kelaocai.github.io/tiantan/explore/?lang=en&view=inside) · [Watch the 11-minute documentary](https://www.youtube.com/watch?v=YMZwzL-V8iw)
 
-**[下载 54 秒节选](examples/roof.mp4?raw=true)**（720p，7.9 MB，中文字幕，无声） · [在 X 看 11 分钟有声正片（共 5 段）](https://x.com/kelaocai/status/2134939030064369868)
+In the 3D viewer, choose **Watch 15 s** and pause anywhere. **Explore this frame in 3D** puts you at the camera position from the film. Orbit around the exposed timber, or click a tile to see its source ID.
 
-## 直接下载三维模型
+## Build a pavilion
 
-| 下载 | 大小 | 适合用途 |
-|---|---:|---|
-| [Blender 完整动画工程](https://github.com/kelaocai/tiantan/releases/download/v1.0.0/Tiantan-Blender-v1.0.0.zip) | 400 MB | 91 台相机，10 分钟营造动画。解压后用 Blender 5.3 打开 `Tiantan.blend`。 |
-| [轻量 GLB](https://github.com/kelaocai/tiantan/releases/download/v1.0.0/Tiantan-Lite-v1.0.0.glb) | 28.6 MB | 浏览落成后的静态建筑群。查看器需支持 `EXT_mesh_gpu_instancing`。 |
-| [独立构件包](https://github.com/kelaocai/tiantan/releases/download/v1.0.0/Tiantan-Components-v1.0.0.zip) | 314 MB | 10 份可单独打开的 Blender 文件，从一组斗栱到整座祈年殿。 |
-
-[版本说明与校验值](https://github.com/kelaocai/tiantan/releases/tag/v1.0.0) · [模型许可 · CC BY 4.0](LICENSE-CONTENT.md)
-
-## 直接看分镜，免安装
-
-[打开全部 91 个分镜](docs/SHOTS.md)，对照画面看解说、查出处。想看屋顶怎么搭，可以从[第 52 镜](docs/SHOTS.md#11从斗口到屋檐)开始。点镜名看工程文件，点资料编号查原始出处。
-
-## 在电脑上试一试
-
-[下载项目 ZIP](https://github.com/kelaocai/tiantan/archive/refs/heads/feat/tiantan.zip) 并解压。在包含 `tt.py` 的文件夹里打开终端。以下示例使用 Python 3.10–3.12，Windows 上可将 `python3` 换成 `py`。
-
-### 打开离线分镜台
-
-只需 Python。运行下面这条命令，再双击生成的 `renders/index.html`。
+From a checkout of this repository with Python 3.10 or newer, run
 
 ```sh
-python3 tt.py desk
+python3 -m gujian init my-pavilion
+python3 -m gujian build my-pavilion --animate
 ```
 
-顶部可切换中英文。点「分镜」，搜「龙须」或 `dragon whiskers`，选第 64 镜。打开「逐镜校注」查看复原依据，或[试试选段和导出笔记](docs/EDITING.md#使用离线分镜台)。
+Open **`my-pavilion/out/index.html`** in a recent browser. It works offline. The same directory contains a GLB with a five-second assembly loop and a JSON file listing **40 components and 61 connections**. Python’s standard library is enough for this step.
 
-### 剪一段自己的样片
+Change `"sides": 6` to `"sides": 8` in `building.json` and run the second command again. The post spacing, beams, rails and roof change together. Try `"tiles": "blue"` or `"railings": false` next.
 
-装好 [FFmpeg](https://ffmpeg.org/download.html)（含 ffprobe 和 libx264）后运行下方命令。项目自带三个镜头，无需安装 Blender。
+<a href="https://kelaocai.github.io/tiantan/explore/?lang=en&amp;model=bracket&amp;open=65"><img src="docs/images/bracket.jpg" alt="Seven pieces of the film’s bracket set, separated in fitting order" width="49%"></a>
+<a href="https://kelaocai.github.io/tiantan/explore/?lang=en&amp;model=pavilion"><img src="docs/images/pavilion.jpg" alt="Generated hexagonal pavilion with green tiles, upturned corners and an open entrance" width="49%"></a>
+
+| Start with | What to try |
+|---|---|
+| [A **dougong** bracket set](examples/bracket/building.json) | [Select the second projecting arm](https://kelaocai.github.io/tiantan/explore/?lang=en&model=bracket&open=80&part=arm-2). Follow its support or [find the same piece under the eaves](https://kelaocai.github.io/tiantan/explore/?lang=en&model=hall&open=75&view=joint&part=p-730536fc51ee5e-02&focus=1). |
+| [A timber bay](examples/bay/building.json) | Change the span between two posts. [Fit two of the film’s bracket sets to a new bay](examples/reuse.py). |
+| [A pavilion](examples/pavilion/building.json) | [Lift the roof](https://kelaocai.github.io/tiantan/explore/?lang=en&model=pavilion&open=72). Compare four, six or eight sides in your own project. |
+| [The Hall of Prayer](https://kelaocai.github.io/tiantan/explore/?lang=en&view=joint) | Select any of 39,294 addressable parts in a lightweight view of the documentary model. Download the GLB or open the full film project below. |
+
+## Assemble with named joints
+
+A column carries a local `base` and `top`. Attach it to a footing and its position follows the footing. A beam can specify two supports. Gujian checks that both ends line up before adding it.
+
+```python
+from gujian import Assembly, Column, Footing, HallBracket, save
+
+frame = Assembly("One column")
+frame.add("stone", Footing())
+frame.attach("post", Column(height=3.2), "stone")
+HallBracket(scale=0.48).install(frame, parent="post")
+save(frame, "one-column", animate=True)
+```
+
+[Parameters, installation frames and Blender export](docs/TOOLKIT.en.md) · [Python API](gujian) · [Showcase camera and timing](tools/showcase/shot.json)
+
+The pavilion is a design study. Its dimensions and simplified brackets are editable. The seven-piece example comes from the documentary’s close-up. The kit checks geometric alignment and makes no structural safety assessment.
+
+## Review the shot as it renders
+
+At frame **105** the camera is under the eaves. At **190** the three roofs are apart. See both in the first **14 key poses**. The next pass adds 41 frames for a 3 fps preview of the full 15 seconds. Resume to fill in 6, 12 and 24 fps.
+
+[![Offline review of the Hall, with key poses and a timeline of image changes](docs/images/render-review.webp)](docs/RENDERING.en.md)
+
+Try the reviewer on the included film with Pillow, FFmpeg and ffprobe. No Blender render is needed.
 
 ```sh
+python3 -m gujian inspect examples/assembly.mp4 --showcase -o renders/review
+```
+
+Open **`renders/review/index.html`**. Select a frame, step through its neighbours or open its 3D camera. [Render in passes, resume a job and compare against reference frames](docs/RENDERING.en.md)
+
+## Where do the extra 52 cm come from?
+
+In the film model, the upper terrace sits **5.20 m** above ground. The column bases start at **5.72 m**. Three steps rise 52.2 cm, ending 2 mm above that datum. Does a measured section of the actual hall show the same rise?
+
+[![Section of the model with the three terraces, the 5.72 m floor datum and an enlarged view of the steps.](docs/images/research-en.jpg)](https://kelaocai.github.io/tiantan/research/?lang=en#QN-001)
+
+[Check the 52 cm rise](https://kelaocai.github.io/tiantan/research/?lang=en&compare=upper.floor#QN-001) · [Inspect the 2 mm gap](https://kelaocai.github.io/tiantan/research/?lang=en&compare=floor.tread#QN-001) · [Overlay the eave plans](https://kelaocai.github.io/tiantan/research/?lang=en&compare=lower#QN-003)
+
+Help check [the height of the steps](https://kelaocai.github.io/tiantan/research/?lang=en#QN-001), [two conflicting totals for the Circular Mound](https://kelaocai.github.io/tiantan/research/?lang=en#QN-002) or [a ceiling photograph dated to around 1945](https://kelaocai.github.io/tiantan/research/?lang=en#QN-006). [Point to a detail in a photograph](https://kelaocai.github.io/tiantan/research/?lang=en&region=F127.7e9a0b5e7efe.1136.720.696.522#QN-005) and share the view. A page or drawing number helps even when the image is restricted.
+
+The [repair table](https://kelaocai.github.io/tiantan/research/?lang=en&entry=steps#QN-001) counts three white stone steps. How high was each one? In the [Qing works register](https://kelaocai.github.io/tiantan/research/?lang=en&entry=lower#QN-004), follow the highlighted columns to compare the three tiers of brackets. [Read the reconstruction records](docs/atlas/QING-REBUILD.en.md).
+
+**[Explore the evidence and contribute](https://kelaocai.github.io/tiantan/research/?lang=en)** · [All six discussions](research/README.md) · [How the model uses historical evidence](docs/EVIDENCE.en.md)
+
+<a id="直接下载三维模型"></a>
+
+## The original Temple of Heaven project
+
+[![Hall of Prayer and marble terrace. Open the full 6000 × 4000 still.](docs/daylight/images/marble-B.webp)](docs/daylight/full/marble.webp?raw=true)
+
+**[Watch on YouTube](https://www.youtube.com/watch?v=YMZwzL-V8iw)** · [Five parts on X](https://x.com/kelaocai/status/2134939030064369868) · [54-second roof sequence](examples/roof.mp4?raw=true) · [91 shots with sources](docs/SHOTS.en.md)
+
+The original **`tt.py`** workbench, its 20 chapters and the 10-minute editable cut remain independent. The published film is the 11-minute edition. [Open the film guide](README.en.md) or [read it in Chinese](README.zh-CN.md#film).
+
+[Blender scene · 400 MB](https://github.com/kelaocai/tiantan/releases/download/v1.0.0/Tiantan-Blender-v1.0.0.zip) · [Temple complex GLB · 28.6 MB](https://github.com/kelaocai/tiantan/releases/download/v1.0.0/Tiantan-Lite-v1.0.0.glb) · [Ten Blender components · 314 MB](https://github.com/kelaocai/tiantan/releases/download/v1.0.0/Tiantan-Components-v1.0.0.zip) · [Checksums](https://github.com/kelaocai/tiantan/releases/tag/v1.0.0)
+
+<a id="如果这一镜由你来拍"></a>
+
+### Look closer
+
+<a href="https://kelaocai.github.io/tiantan/daylight/?lang=en&amp;mode=M#rafter"><img src="docs/daylight/images/rafter-M.webp" width="52%" alt="Compare glazed tiles, drip ends and rafters under the same light"></a>
+<a href="docs/daylight/full/angle.webp?raw=true"><img src="docs/daylight/images/angle-B.webp" width="46.2%" alt="Vermilion lattice doors, full-size still"></a>
+
+[Compare materials and sunlight](https://kelaocai.github.io/tiantan/daylight/?lang=en#marble) · [1900 and 2024 side by side](https://kelaocai.github.io/tiantan/?lang=en#A02+E119) · [Dragon and phoenix motifs](https://kelaocai.github.io/tiantan/motifs/?lang=en) · [中文全景](https://kelaocai.github.io/tiantan/daylight/?lang=zh#marble) · <a href="https://kelaocai.github.io/tiantan/daylight/?lang=zh&amp;mode=M#rafter">中文檐下对照</a>
+
+<a id="一键开箱"></a>
+<a id="在电脑上试一试"></a>
+<a id="打开离线分镜台"></a>
+<a id="剪一段自己的样片"></a>
+
+### Try the film tools
+
+```sh
+python3 tt.py check
+python3 tt.py desk
 python3 tt.py demo
 ```
 
-打开 `renders/workbench.mp4`，就能看到一段约 10.7 秒的样片，画面从屋顶的木板切到藻井里的盘龙和凤凰。中文字幕在同名的 `.srt` 文件里。
+Open `renders/index.html` to explore the bilingual storyboard. The last command uses FFmpeg, ffprobe and libx264 to edit three bundled clips into `renders/workbench.mp4`. [Change the cut](README.en.md#make-your-first-cut) · [Move a camera](docs/SCENE.en.md#move-the-camera-in-blender)
 
-**试着让凤凰提前两秒出现。** 用文本编辑器打开 [edits/workbench.json](edits/workbench.json)，把 `dragon` 下的 `"end": 108` 改成 `"end": 60`，保存后再运行一次 `python3 tt.py demo`。改回 `108` 并重新运行，即可恢复原剪辑。
+<a id="祈年殿图像考据"></a>
+<a id="继续创作"></a>
 
-## 继续创作
+## Contribute
 
-[改字幕与剪辑](docs/EDITING.md) · [在 Blender 里调整机位](docs/SCENE.md#在-blender-中调整机位) · [核对史料](docs/EVIDENCE.md) · [参与共建](CONTRIBUTING.md)
+Try changing a component, or point out a detail that needs better evidence. Include the project parameters, a part ID or shot number, and a reference image where relevant. [Contributing](CONTRIBUTING.en.md) · [Checks](docs/TESTS.en.md) · [Historical evidence](docs/EVIDENCE.en.md)
 
-开源工程包含建模代码、镜头和文稿，对应 **10 分钟版（20 章、91 镜）**。完整成片、配音、配乐、字体文件及第三方原图未随仓库发布。部分施工过程依据史料推演。
-
-制作方法受 Krish Nerkar 的 [sagrada-familia](https://github.com/krishnerkar/sagrada-familia) 启发。代码采用 [MIT](LICENSE)，原创图形和文字采用 [CC BY 4.0](LICENSE-CONTENT.md)。[使用范围及致谢](NOTICE.md)
+[MIT](LICENSE) covers code. [CC BY 4.0](LICENSE-CONTENT.en.md) covers original models, artwork and text. Third-party material has separate terms. [Credits and usage notes](NOTICE.en.md)

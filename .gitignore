@@ -67,3 +67,25 @@ Thumbs.db
 # 手机版正片的无声节选与首页动图
 !/examples/roof.mp4
 !/docs/images/roof.webp
+
+# 图册仅提交带逐图来源、许可和校验值的公开浏览图
+!/docs/atlas/images/*.webp
+!/docs/atlas/thumbs/*.webp
+!/docs/atlas/motifs/studies/*.webp
+
+# 祈年殿的同机位对照图、静帧和导航缩图，原图与本机工作文件保留在仓库外
+!/docs/daylight/images/*.webp
+!/docs/daylight/thumbs/*.webp
+!/docs/daylight/full/*.webp
+
+# Toolkit development and local film work
+/work/
+/.playwright-cli/
+/tools/viewer/node_modules/
+*.egg-info/
+/dist/
+/examples/*/out/
+!/examples/assembly.mp4
+!/docs/images/assembly.webp
+!/docs/images/render-review.webp
+!/docs/explore/quanxu_logo.png
