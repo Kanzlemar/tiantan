@@ -80,7 +80,7 @@ Play `renders/workbench.mp4` to see a 10.7-second sequence of the roof boards, d
 Open [edits/workbench.json](edits/workbench.json) in a text editor. Under `dragon`, change `"end": 108` to `"end": 60`, save and rerun `python3 tt.py demo`. Change it back to `108` and rerun the command to restore the original cut.
 
 <details>
-<summary>Explore the evidence · 112 atlas notes and 87 motif studies</summary>
+<summary>Explore the evidence · 113 atlas notes and 87 motif studies</summary>
 
 ## Visual atlas of the Hall of Prayer
 
@@ -90,7 +90,7 @@ Which comes first, the dragons or the phoenixes? Move one bay to the side and th
 
 **[Open the interactive atlas](https://kelaocai.github.io/tiantan/?lang=en)** · [Browse on GitHub](docs/atlas/README.en.md) · [Download the offline ZIP](https://kelaocai.github.io/tiantan/tiantan-atlas.zip)
 
-Compare [the hall in 1900 and 2024](https://kelaocai.github.io/tiantan/?lang=en#A02+E119) or zoom in on [the dragon and phoenix spouts](https://kelaocai.github.io/tiantan/?lang=en#F127+F124). Explore 112 bilingual notes by subject, with sources for every entry and 39 credited plates you can view side by side.
+Compare [the hall in 1900 and 2024](https://kelaocai.github.io/tiantan/?lang=en#A02+E119) or zoom in on [the dragon and phoenix spouts](https://kelaocai.github.io/tiantan/?lang=en#F127+F124). Explore 113 bilingual notes by subject, with sources for every entry and 39 credited plates you can view side by side.
 
 </details>
 

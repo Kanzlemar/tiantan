@@ -115,6 +115,34 @@ async page => {
     check((await plate.getAttribute('href')).includes('&entry=lower#'),'Atlas route');
     await plate.click();
     check(await el(active).getAttribute('data-entry')==='lower','Atlas to figure');
+    for (const lang of ['en','zh']) {
+      for (const [id,slug] of [['QN-001','levels-057'],['QN-003','width-057']]) {
+        await tab.goto(new URL('../index.html?lang='+lang+'#M06',base).href);
+        check(!await el('#panes img').count(),'Restricted plate embedded');
+        const route=el('#panes .question[href$="'+id+'"]');
+        check((await route.getAttribute('href')).endsWith('lang='+lang+'&entry='+slug+'#'+id),'Page 057 route');
+        await route.click();
+        check(await el(active).getAttribute('data-entry')===slug,'Wrong reading of page 057');
+        check(await el('#entry-page .badge.open').count()===1,'Reading must stay open');
+        check((await el('#caption a').getAttribute('href')).endsWith(
+          'QING-REBUILD'+(lang==='en'?'.en':'')+'.md'+(file?'':'#hall-057')),'Supplement link');
+        await el('[data-mode=compare]').click();
+        check(!await el('.pair-row').count(),'Provisional value in measurement rows');
+        if (id==='QN-001') {
+          await el('[data-pair="floor.tread"]').click();
+          check(!await el('.pair-explain .passages').count(),'Unrelated reading');
+          await el('[data-pair="upper.floor"]').click();
+          await el('.pair-reverse').click();
+          check(await el('#pair-result strong').textContent()==='0.52 m','Model rise changed');
+        }
+        await el('.pair-explain .passages button').click();
+        check(await el(active).getAttribute('data-entry')===slug,'Comparison to source');
+        await el('#entry-share').click();
+        const citation=await el('#preview').inputValue();
+        check(citation.includes('&entry='+slug+'#'+id) && !citation.includes('&compare='),'Mixed source and model');
+        await el('#close').click();
+      }
+    }
     check(!errors.length,errors.join(', '));
     return {cases,invalid:invalid.length,privacy:'OK',errors};
   } finally { await tab.close(); }

@@ -10,6 +10,15 @@
       "ask": ["三级有记载。每级多高？请补一张能同时看到上层坛面、踏面和柱础底标高的剖面。", "The table gives a count. How high was each step? Look for a section showing the upper terrace, treads and column bases on one datum."]
     },
     {
+      "id": "levels-057",
+      "label": ["057 页标高", "Levels · p. 057"],
+      "refs": ["M06", "SURVEYBOOK"],
+      "where": ["一笑堂《祈年殿》正文第 01 张。按 ISBN 9787112245604 查曹鹏编著《天坛》第 057 页《祈年殿正立面图》，看右下方最靠近踏跺的两个标高符号。", "Photo 01 in Yixiaotang’s 祈年殿. In Cao Peng’s 天坛 (ISBN 9787112245604), turn to the hall elevation on p. 057. Find the two level marks at lower right beside the steps."],
+      "finding": ["上行 0.000，下行暂读 0.480", "0.000 above, possibly 0.480 below"],
+      "limit": ["翻拍中下行的正负号不清。若按米读，差值为 48 厘米。两端是否对应上层坛面和柱础底仍待核，暂不能与模型的 52 厘米直接比较。", "The lower sign is unclear in the photograph. If the unit is metres, the gap would be 48 cm. Check whether the marks refer to the upper terrace and the column bases before comparing this with the model’s 52 cm."],
+      "ask": ["请核印本的符号、单位和零点。哪一张祈年殿剖面能把两处标高对应到具体表面？请附页码和测绘年代。", "Can you check the sign, unit and datum in the book? Identify a hall section showing both surfaces, with its page and survey date."]
+    },
+    {
       "id": "tiers",
       "label": ["祈谷坛大阶", "Altar stairs"],
       "refs": ["QING3", "BP10"],
@@ -79,6 +88,15 @@
       "finding": ["说的是哪一圈直径？", "Which diameter was compared?"],
       "ask": ["平面尺度与外轮廓可能取自不同位置。能否标出同一圈柱心或檐端，并说明照片如何校正？", "A plan dimension and a silhouette may use different boundaries. Mark the same column line or eave tips and explain how the views were corrected."],
       "pair": ["J6352", "A02"]
+    },
+    {
+      "id": "width-057",
+      "label": ["057 页尺寸", "Width · p. 057"],
+      "refs": ["M06", "SURVEYBOOK"],
+      "where": ["一笑堂《祈年殿》正文第 01 张，曹鹏编著《天坛》（ISBN 9787112245604）第 057 页。看图名上方的两排水平尺寸。由中间一段向左右读，核对下排总数。", "Photo 01 in Yixiaotang’s 祈年殿, p. 057 of Cao Peng’s 天坛 (ISBN 9787112245604). Above the caption, read the segments outwards from the centre and check their sum against the lower line."],
+      "finding": ["横向总数暂读 30882", "The total appears to read 30882"],
+      "limit": ["12586 + 2 × (3400 + 2412 + 1736 + 796 + 804) = 30882。复加只校验数字。图上量到哪一圈还不清楚，不能把总数减半当作檐口半径。", "12586 + 2 × (3400 + 2412 + 1736 + 796 + 804) = 30882. The sum checks the digits only. Halving this number would assume that both ends mark the eave edge."],
+      "ask": ["能否对照图例和同组平面图，注明单位、两端尺寸界线所指构件及测绘年代？", "Can you check the legend and matching plan for the unit, the features at both ends and the survey date?"]
     },
     {
       "id": "elevation",

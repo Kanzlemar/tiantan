@@ -8,7 +8,7 @@
 
 **[Guangxu reconstruction · archival research supplement](QING-REBUILD.en.md)** (steps, works register, ritual diagrams and inspection order)
 
-Start with [the hall in 1900 and 2024](https://kelaocai.github.io/tiantan/?lang=en#A02+E119), [carved spouts](https://kelaocai.github.io/tiantan/?lang=en#F127+F124) or [gilded pillars](https://kelaocai.github.io/tiantan/?lang=en#I006+I008). The 112 notes cite 82 source pages. View 39 plates here and follow the other links to their publishers. Different crops, prints and frames in a sequence may share a source.
+Start with [the hall in 1900 and 2024](https://kelaocai.github.io/tiantan/?lang=en#A02+E119), [carved spouts](https://kelaocai.github.io/tiantan/?lang=en#F127+F124) or [gilded pillars](https://kelaocai.github.io/tiantan/?lang=en#I006+I008). The 113 notes cite 83 source pages. View 39 plates here and follow the other links to their publishers. Different crops, prints and frames in a sequence may share a source.
 
 Unzip the download and open `index.html` offline. Filter by subject, ID or keyword. Pick Compare on two plates, click to zoom and drag to pan.
 
@@ -609,6 +609,10 @@ Compare the three motifs and fret borders with the side and top views of the cor
 **[M05 · Guangxu reconstruction · first page of the works register](https://kelaocai.github.io/tiantan/?lang=en#M05) · 568 × 871 px · [Source](https://www.sohu.com/a/1006959531_121124715)**
 
 Figure 18 in Cao Peng’s excerpt credits the National Library of China. Shelfmark unverified. Before the interior section, the lower, middle and upper entries read 3, 4 and 4 cun. See QN-004. The full register, reported 1894 drawing and site measurements remain to be checked.
+
+**[M06 · Hall of Prayer, front elevation · The Temple of Heaven, p. 057](https://kelaocai.github.io/tiantan/?lang=en#M06) · 1280 × 960 px · [Source](https://mp.weixin.qq.com/s/d2IigO335K_fsxJxx6OWyQ) · Access may vary**
+
+Photo 01 in Yixiaotang’s 祈年殿 (人生就是流动的水, 10 Feb 2026) shows a page of Cao Peng’s 2021 volume (ISBN 9787112245604). Check the lower right levels in QN-001 and the dimension line in QN-003. Photos 02–04 show the gate. Survey date unknown. WeChat may require verification.
 
 **[P19 · Aerial plan of the enclosure](https://kelaocai.github.io/tiantan/?lang=en#P19) · 792 × 1161 px · [Source](https://www.thepaper.cn/newsDetail_forward_6948987)**
 
