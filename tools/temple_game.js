@@ -470,6 +470,8 @@
     $('toast').textContent = msg;
     if (msg) toastTimer = setTimeout(() => notify(), 2600);
   }
+  const placeHint = () => text('点金色安装位，或按「直接安装」· ' + selected.label[lang],
+    'Tap the gold target or press Place selected part · ' + selected.label[lang]);
   refresh = () => {
     if (error) return;
     notify();
@@ -507,7 +509,7 @@
     $('explodeBtn').textContent = exploded ? text('合拢', 'Rejoin') : text('分层观察', 'Separate');
     $('hint').textContent = current !== active ? text('工序预览 · 拼装进度保留', 'Stage preview · Your build is unchanged')
       : finished ? text('21 道工序已完成！', 'All 21 stages complete!')
-      : text('点金色安装位，或按「直接安装」· ' + selected.label[lang], 'Tap the gold target or press Place selected part · ' + selected.label[lang]);
+      : placeHint();
     chapters();
     tray(stage);
     quiz(stage.title[0]);
@@ -664,9 +666,12 @@
     const valid = current === nextPhase() && hit.unit === selected && !hit.blocked;
     $('canvas').classList.toggle('drop-ready', valid);
     e.dataTransfer.dropEffect = 'copy';
-    if (valid) $('hint').textContent = text('松开，安装 ' + selected.label[lang], 'Release to place ' + selected.label[lang]);
+    $('hint').textContent = valid ? text('松开，安装 ' + selected.label[lang], 'Release to place ' + selected.label[lang]) : placeHint();
   };
-  $('canvas').ondragleave = () => $('canvas').classList.remove('drop-ready');
+  $('canvas').ondragleave = () => {
+    $('canvas').classList.remove('drop-ready');
+    if (selected) $('hint').textContent = placeHint();
+  };
   $('canvas').ondrop = e => {
     e.preventDefault();
     $('canvas').classList.remove('drop-ready');
