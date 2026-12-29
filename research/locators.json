@@ -18,6 +18,15 @@
       "ask": ["这三组是坛阶。哪张测绘图能同时标明坛阶和殿外白石三级各自的起止处？", "These flights serve the altar. Which survey locates both these flights and the three steps immediately around the hall?"]
     },
     {
+      "id": "repairs",
+      "label": ["坛面与手记", "Repair notes"],
+      "refs": ["N"],
+      "where": ["2006 年 4 月 30 日原文化部刊载的《北京晚报》报道。先找「糠皮小火烧出金砖」下的祈谷坛铺地，再找「一家三代」一节的捐赠记述。", "In the Beijing Evening News report carried by the Ministry of Culture on 30 April 2006, find 祈谷坛 under 金砖 for the paving and 一家三代 for the reported donation."],
+      "finding": ["1935 年修缮手记副本待查", "A lead on a copy of the 1935 repair notes"],
+      "limit": ["1996 年是报道所述的捐赠年份。副本内容、图纸清单与标高尚未核见。", "1996 is the reported year of donation. We have yet to see the notes, an inventory of drawings or any levels."],
+      "ask": ["谁能找到马旭初捐赠的登记号或图目？若有剖面，请标明年份和高程起算面。", "Is there an accession record or list of drawings for Ma Xuchu’s donation? For any section, give its date and reference surface."]
+    },
+    {
       "id": "survey",
       "label": ["实景扫描", "Field survey"],
       "refs": ["SCAN23", "SCAN24"],
@@ -115,6 +124,15 @@
       "where": ["朴世禺论文第 116 页列文物号，117 页图 4、5、6 按上、中、下檐排列。请先核对图号，再找黄签。", "The object number appears on p. 116 of Piao’s paper. Figures 4, 5 and 6 on p. 117 show the upper, middle and lower eaves respectively."],
       "finding": ["故宫木样 · 资古建 00000745", "Palace Museum · 资古建 00000745"],
       "ask": ["这是论文所列的木样文物号。哪张黄签能对应到这一层的具体构件？", "This number belongs to the model in the paper. Which label corresponds to an identifiable piece on a specific tier?"]
+    },
+    {
+      "id": "lei",
+      "label": ["雷廷昌", "Lei Tingchang"],
+      "refs": ["LEI"],
+      "where": ["何蓓洁、王其亨《皇帝的建筑师——清代样式雷世家》，《紫禁城》总第 289 期第 27 页，PDF 第 11 页。读左下「雷思起去世后」起的一段。", "He Beijie and Wang Qiheng, Forbidden City, no. 289, p. 27 (PDF page 11). Near the lower left, find the paragraph beginning 雷思起去世后."],
+      "finding": ["雷廷昌参与祈年殿重建设计", "Lei Tingchang worked on the hall’s reconstruction"],
+      "limit": ["页上插图是正阳门箭楼。这段文字没有指明展品所用的 1894 年图纸。", "The illustration shows the Zhengyangmen archery tower. This passage does not identify the reported 1894 drawing used for the exhibition model."],
+      "ask": ["哪条馆藏目录能把祈年殿图名、年代、署名与档号对应起来？", "Which catalogue entry links a drawing of the hall with its date, attribution and shelfmark?"]
     },
     {
       "id": "exhibit",
