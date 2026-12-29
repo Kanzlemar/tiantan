@@ -1034,7 +1034,7 @@ The star chart at Longfu Temple and the dragon in the Hall of Supreme Harmony be
 
 ## Reuse and contributions
 
-© 2026 kelaocai and the Tiantan contributors. Original notes, drawings and render studies are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Reader software uses [MIT](../LICENSE.txt). Third-party images retain their own attribution and terms. Crops are displayed in the browser with a locator for the full view. Linked publications and photographs retain their original rights.
+© 2026 kelaocai and the Tiantan contributors. Original notes, drawings, render studies and reader software use the [project license](../LICENSE.txt). Third-party images retain their own attribution and terms. Crops are displayed in the browser with a locator for the full view. Linked publications and photographs retain their original rights.
 
 Please include the entry ID, location, page or date and a verifiable source with corrections. Edit [notes.json](notes.json), then run `python3 tools/atlas.py` at the project root. New photographs must first pass [atlas](../README.en.md) credit and licensing checks. Crop coordinates are left, top, width and height in the original image pixels.
 

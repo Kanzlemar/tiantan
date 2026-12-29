@@ -83,7 +83,7 @@
     const notice = item.id === "R.12" ? say("备查变体，本镜未采用", "Alternative reading, not used in this view") :
       say("项目推绘 · SVG", "Reconstruction · SVG");
     return '<div class="meta">' + links + '</div><div class="license">' + notice +
-      ' · © kelaocai · ' + link("https://creativecommons.org/licenses/by/4.0/", "CC BY 4.0") + '</div>';
+      ' · © kelaocai · ' + link("https://github.com/kelaocai/tiantan/blob/main/LICENSE", "Tiantan Project License 1.0") + '</div>';
   }
 
   function imageLinks() {
@@ -153,7 +153,7 @@
       $("modelLegend").innerHTML = '<div class="row meta"><strong>' + escape(txt(p.title)) +
         '</strong>' + link(studyPath(right), say("查看示例", "View image")) +
         '</div><div class="license">' + p.size.join(" × ") +
-        ' · © kelaocai · ' + link("https://creativecommons.org/licenses/by/4.0/", "CC BY 4.0") + '</div>';
+        ' · © kelaocai · ' + link("https://github.com/kelaocai/tiantan/blob/main/LICENSE", "Tiantan Project License 1.0") + '</div>';
     } else {
       $("modelName").textContent = right + " · " + say("实拍对照", "Photo comparison");
       $("model").dataset.file = photoPath(right);

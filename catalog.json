@@ -63,6 +63,13 @@
     "辨误与旁证",
     "Checks and exclusions"
    ]
+  },
+  {
+   "id": "zumbrun",
+   "label": [
+    "詹布鲁恩《天坛》",
+    "Zumbrun album"
+   ]
   }
  ],
  "items": [
@@ -3335,6 +3342,1135 @@
     "S00",
     "S01"
    ]
+  },
+  {
+   "id": "Z01",
+   "group": "zumbrun",
+   "title": [
+    "封面 · 祈年殿与御路",
+    "Front cover · Hall and central approach"
+   ],
+   "note": [
+    "《天坛》PDF 第 1 页。封面椭圆图可与 Z05 对读，注意御路两侧的裁切。",
+    "Temple of Heaven, PDF p. 1. Compare the oval framing of the approach with Z05."
+   ],
+   "date": "c. 1914",
+   "size": [
+    4462,
+    3600
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z02"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 1",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z01",
+    "viewSize": [
+     2160,
+     1743
+    ],
+    "imagesHash": "78c392b2e08e054c1acf69060063e5b6b41901fad3f16fdc375000a96dcb72d6",
+    "thumbsHash": "a1d3dd4a162400faad9ede1a648ba33d043c466be587039118a8606a245c1276"
+   }
+  },
+  {
+   "id": "Z02",
+   "group": "zumbrun",
+   "title": [
+    "封二 · 装帧",
+    "Inside front cover"
+   ],
+   "note": [
+    "《天坛》PDF 第 2 页。保留装帧原貌。",
+    "Temple of Heaven, PDF p. 2. Original binding."
+   ],
+   "date": "c. 1914",
+   "size": [
+    4276,
+    3585
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z01",
+    "Z03"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 2",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z02",
+    "viewSize": [
+     2160,
+     1811
+    ],
+    "imagesHash": "631619475c7e96fcb4a2de444ccf88e5bcd175339c603874014d93398ad69675",
+    "thumbsHash": "67eec22cf74a60771668f0c9da9f7501d68355136e7598040fa0af1e1d9125b4"
+   }
+  },
+  {
+   "id": "Z03",
+   "group": "zumbrun",
+   "title": [
+    "扉页 · 出版信息与祭典日期",
+    "Title page · publication and ceremony dates"
+   ],
+   "note": [
+    "《天坛》PDF 第 3 页。原文将祭典记为 1913 年 12 月 23 日，书格与开放博物馆考订为 1914 年 12 月 23 日。约 1914 年为画册估年。",
+    "Temple of Heaven, PDF p. 3. The text prints 23 December 1913. Shuge and Open Museum date the ceremony to 23 December 1914. The album date is approximate."
+   ],
+   "date": "c. 1914",
+   "size": [
+    4156,
+    3476
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z02",
+    "Z04"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 3",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z03",
+    "viewSize": [
+     2160,
+     1807
+    ],
+    "imagesHash": "4eff18ab5c23d9db1251ff8020b0c70d7ccf2446ddb706bc963751c12f057c6f",
+    "thumbsHash": "2683a259e7171ff8e2a8a4aa626d35462c005d482d59c476cdcb5cf7fefe9b58"
+   }
+  },
+  {
+   "id": "Z04",
+   "group": "zumbrun",
+   "title": [
+    "天坛入口",
+    "Entrance to the Temple of Heaven"
+   ],
+   "note": [
+    "《天坛》第 1 幅（PDF 第 4 页）。保留原页英文图题。",
+    "Plate 1 (PDF p. 4). The original English caption appears below the photograph."
+   ],
+   "date": "c. 1914",
+   "size": [
+    4114,
+    3469
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z03",
+    "Z05"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 4",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z04",
+    "viewSize": [
+     2160,
+     1822
+    ],
+    "imagesHash": "52481ac941abfedd2195474809f610aff5abe8fccf4f3d96536163c0af58656f",
+    "thumbsHash": "c48ac3612708c990ca07768c3e9645fc9806aca93b93cb04f54cb20ee570ebc2"
+   }
+  },
+  {
+   "id": "Z05",
+   "group": "zumbrun",
+   "title": [
+    "祈年殿正面 · 御路与三层坛台",
+    "Hall of Prayer · central approach and terraces"
+   ],
+   "note": [
+    "《天坛》第 2 幅（PDF 第 5 页）。沿御路往上看，逐层辨认栏杆转折与檐口。透视照片不能直接量出台阶高度。",
+    "Plate 2 (PDF p. 5). Follow the ramp up to the returns of each balustrade. Perspective prevents direct measurement of step heights."
+   ],
+   "date": "c. 1914",
+   "size": [
+    4063,
+    3468
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "E119",
+    "A02",
+    "Z10",
+    "Z04",
+    "Z06"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 5",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z05",
+    "viewSize": [
+     2160,
+     1844
+    ],
+    "imagesHash": "c2c68f8f23882ee7876504e678540a6a9ef128fbf308bbedf757086856b6046a",
+    "thumbsHash": "07786119da731ef0f4da70e85201d6395a92ccc1049e7cf39e0e696b0198e718"
+   }
+  },
+  {
+   "id": "Z06",
+   "group": "zumbrun",
+   "title": [
+    "祈年殿天花 · 藻井与井格",
+    "Hall of Prayer · caisson and ceiling grid"
+   ],
+   "note": [
+    "《天坛》第 3 幅（PDF 第 6 页）。原题明确写有祈年殿。由藻井向外追踪井格与柱头的关系，与 I007 对看。",
+    "Plate 3 (PDF p. 6). The caption names the Hall of Prayer. Trace the grid from the caisson to the column heads and compare I007."
+   ],
+   "date": "c. 1914",
+   "size": [
+    3464,
+    4019
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "I007",
+    "I008",
+    "C33",
+    "Z05",
+    "Z07"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 6",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z06",
+    "viewSize": [
+     1862,
+     2160
+    ],
+    "imagesHash": "780291584afc0e9fb5eaba1106430c9644f5e92726919b3b6fea9eb502a2e635",
+    "thumbsHash": "e14b9c6ac925ab2817bfe0f196e3ebded150acbbb48890f95bc0bad5a84aa806"
+   }
+  },
+  {
+   "id": "Z07",
+   "group": "zumbrun",
+   "title": [
+    "祈年殿内 · 宝座屏风与柱列",
+    "Hall of Prayer · throne screen and columns"
+   ],
+   "note": [
+    "《天坛》第 4 幅（PDF 第 7 页）。看屏风上方横向构件与前后柱列的遮挡关系。",
+    "Plate 4 (PDF p. 7). Trace where columns obscure the horizontal members above the screen."
+   ],
+   "date": "c. 1914",
+   "size": [
+    3457,
+    4035
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z06",
+    "Z08"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 7",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z07",
+    "viewSize": [
+     1851,
+     2160
+    ],
+    "imagesHash": "9b263b1cb4778f1affd689e47868e68e12554d231f83e33c4bb2353ffdc548e2",
+    "thumbsHash": "3e1f8835ec69ec064ccc7ade4975e5bb2434f0298ea14d9b7fee9ca7a15ceb93"
+   }
+  },
+  {
+   "id": "Z08",
+   "group": "zumbrun",
+   "title": [
+    "从园中望祈年殿",
+    "Hall of Prayer from the park"
+   ],
+   "note": [
+    "《天坛》第 5 幅（PDF 第 8 页）。保留原页英文图题。",
+    "Plate 5 (PDF p. 8). The original English caption appears below the photograph."
+   ],
+   "date": "c. 1914",
+   "size": [
+    3454,
+    4015
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z07",
+    "Z09"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 8",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z08",
+    "viewSize": [
+     1859,
+     2160
+    ],
+    "imagesHash": "dd34f954fe678f8cd311e57396b61fcc2ce4d6b9236579f0bab05be5a70ddcc8",
+    "thumbsHash": "084dc8ef85f5ee534521d97b02a7c980ff9c972804fe65662794e55c97b7c55f"
+   }
+  },
+  {
+   "id": "Z09",
+   "group": "zumbrun",
+   "title": [
+    "长廊 · 梁架与开间",
+    "Covered walk · beams and bays"
+   ],
+   "note": [
+    "《天坛》第 6 幅（PDF 第 9 页）。保留原页英文图题。",
+    "Plate 6 (PDF p. 9). The original English caption appears below the photograph."
+   ],
+   "date": "c. 1914",
+   "size": [
+    3452,
+    4023
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z08",
+    "Z10"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 9",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z09",
+    "viewSize": [
+     1854,
+     2160
+    ],
+    "imagesHash": "bf809adf0ccf65c7335019fc1dce38c2e838df0d228630ac19ddd386b341bc7d",
+    "thumbsHash": "2ef98b2e92f9f5604fbf5b54c723facd338e68da4f4323e6cf5dbc8ad721e950"
+   }
+  },
+  {
+   "id": "Z10",
+   "group": "zumbrun",
+   "title": [
+    "自西望祈年殿",
+    "Hall of Prayer from the west"
+   ],
+   "note": [
+    "《天坛》第 7 幅（PDF 第 10 页）。墙头遮住台基，三重檐的出挑仍可与正面照对读。",
+    "Plate 7 (PDF p. 10). The wall hides the base. Compare the three projecting eaves with Z05."
+   ],
+   "date": "c. 1914",
+   "size": [
+    3461,
+    4025
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z05",
+    "Z08",
+    "Z09",
+    "Z11"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 10",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z10",
+    "viewSize": [
+     1858,
+     2160
+    ],
+    "imagesHash": "39775f53764f21fffc87bfafd0955c9c43d6ef1bfbd95d51b39485198abf7bfe",
+    "thumbsHash": "2b1391f9d97e92a52c108bae0feaaacb9ba16a31369405af47a745bb2adf89d4"
+   }
+  },
+  {
+   "id": "Z11",
+   "group": "zumbrun",
+   "title": [
+    "门洞中望皇穹宇",
+    "Imperial Vault of Heaven through an arch"
+   ],
+   "note": [
+    "《天坛》第 8 幅（PDF 第 11 页）。门洞框出单檐圆殿，可与 Z13 正面对照。",
+    "Plate 8 (PDF p. 11). Compare the single roof framed by the arch with the frontal view in Z13."
+   ],
+   "date": "c. 1914",
+   "size": [
+    3460,
+    4043
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z13",
+    "Z10",
+    "Z12"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 11",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z11",
+    "viewSize": [
+     1849,
+     2160
+    ],
+    "imagesHash": "f92ae3dc0f911856385a21b1526aed2c1417a4890e98b51a8aa1f39034d3549d",
+    "thumbsHash": "55df72e96c6382dba4eb418b026c3d87ec369266450858bd82f8d78d2310f251"
+   }
+  },
+  {
+   "id": "Z12",
+   "group": "zumbrun",
+   "title": [
+    "皇穹宇院门",
+    "Entrance to the Imperial Vault"
+   ],
+   "note": [
+    "《天坛》第 9 幅（PDF 第 12 页）。保留原页英文图题。",
+    "Plate 9 (PDF p. 12). The original English caption appears below the photograph."
+   ],
+   "date": "c. 1914",
+   "size": [
+    4080,
+    3460
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z11",
+    "Z13"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 12",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z12",
+    "viewSize": [
+     2160,
+     1832
+    ],
+    "imagesHash": "09952d4074cdf5547977eac49dbcd90f19ee7ff0ddd0b5e1eae5937dc3251065",
+    "thumbsHash": "470f878ebe7281ebcd881fee0878c81d72ce48e0dfc4d9057ccd0d46c8fa78cf"
+   }
+  },
+  {
+   "id": "Z13",
+   "group": "zumbrun",
+   "title": [
+    "皇穹宇正面与踏跺",
+    "Imperial Vault and its steps"
+   ],
+   "note": [
+    "《天坛》第 10 幅（PDF 第 13 页）。保留原页英文图题。",
+    "Plate 10 (PDF p. 13). The original English caption appears below the photograph."
+   ],
+   "date": "c. 1914",
+   "size": [
+    4072,
+    3465
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z12",
+    "Z14"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 13",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z13",
+    "viewSize": [
+     2160,
+     1839
+    ],
+    "imagesHash": "7e7f4a50196028f2385babf6bbf20ac97a13d5cb097f0219463af44227cc096f",
+    "thumbsHash": "e8e54997fb4623e389eca53b47f7ef8ca05f5334da59b0c0a3e8f288d5e66a50"
+   }
+  },
+  {
+   "id": "Z14",
+   "group": "zumbrun",
+   "title": [
+    "石坛栏板与望柱",
+    "Marble terrace and balustrade"
+   ],
+   "note": [
+    "《天坛》第 11 幅（PDF 第 14 页）。保留原页英文图题。",
+    "Plate 11 (PDF p. 14). The original English caption appears below the photograph."
+   ],
+   "date": "c. 1914",
+   "size": [
+    4093,
+    3463
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z13",
+    "Z15"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 14",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z14",
+    "viewSize": [
+     2160,
+     1828
+    ],
+    "imagesHash": "9fd94f90471f27426e8d5ed82e7742ceb96b1edd3f396f22c968f53c5640c956",
+    "thumbsHash": "252a8dda2d3896deb74da6029d57976feda7496165748c4490a8ef2376808393"
+   }
+  },
+  {
+   "id": "Z15",
+   "group": "zumbrun",
+   "title": [
+    "自北接近圜丘",
+    "Circular Mound from the north"
+   ],
+   "note": [
+    "《天坛》第 12 幅（PDF 第 15 页）。保留原页英文图题。",
+    "Plate 12 (PDF p. 15). The original English caption appears below the photograph."
+   ],
+   "date": "c. 1914",
+   "size": [
+    4067,
+    3467
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z30",
+    "Z14",
+    "Z16"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 15",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z15",
+    "viewSize": [
+     2160,
+     1842
+    ],
+    "imagesHash": "d6f731d91b9638f16e82eebbe786b3a011788012390a0727e64e5d8c63c82c97",
+    "thumbsHash": "3a9fa8332978c450b63de929fd9456f633994b80234900f7ca677247df165186"
+   }
+  },
+  {
+   "id": "Z16",
+   "group": "zumbrun",
+   "title": [
+    "月下圜丘",
+    "Circular Mound by moonlight"
+   ],
+   "note": [
+    "《天坛》第 13 幅（PDF 第 16 页）。保留原页英文图题。",
+    "Plate 13 (PDF p. 16). The original English caption appears below the photograph."
+   ],
+   "date": "c. 1914",
+   "size": [
+    4082,
+    3465
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z15",
+    "Z17"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 16",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z16",
+    "viewSize": [
+     2160,
+     1834
+    ],
+    "imagesHash": "e6d2635c2a1c094e153136eb4c7fdc0307dbf1d182f86dd89caf62c93776a1b3",
+    "thumbsHash": "fe2f46e8292803f043ad9681d9c6d8198b2c69d8425dd65fc1c51ff9dcd3ef3c"
+   }
+  },
+  {
+   "id": "Z17",
+   "group": "zumbrun",
+   "title": [
+    "斋宫入口与桥",
+    "Bridge and entrance to the Hall of Abstinence"
+   ],
+   "note": [
+    "《天坛》第 14 幅（PDF 第 17 页）。保留原页英文图题。",
+    "Plate 14 (PDF p. 17). The original English caption appears below the photograph."
+   ],
+   "date": "c. 1914",
+   "size": [
+    3467,
+    4081
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z16",
+    "Z18"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 17",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z17",
+    "viewSize": [
+     1836,
+     2160
+    ],
+    "imagesHash": "3f023d9188eb8de0ac47be1337b40457b48511c737b717083bc226c7c58a4125",
+    "thumbsHash": "0cd8b733d00009969a343866b178b695a28169e6b923311bfb1e0756ae68001e"
+   }
+  },
+  {
+   "id": "Z18",
+   "group": "zumbrun",
+   "title": [
+    "斋宫殿宇",
+    "Hall of Abstinence"
+   ],
+   "note": [
+    "《天坛》第 15 幅（PDF 第 18 页）。保留原页英文图题。",
+    "Plate 15 (PDF p. 18). The original English caption appears below the photograph."
+   ],
+   "date": "c. 1914",
+   "size": [
+    4083,
+    3464
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z17",
+    "Z19"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 18",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z18",
+    "viewSize": [
+     2160,
+     1833
+    ],
+    "imagesHash": "f08c4db089c06467392172c5c3de921eda8a8869be82e56dea4b30d5856a9cc5",
+    "thumbsHash": "d88009584a8c874d466746ca04fc49afcf2497f5589eabb6022cfbcf15994273"
+   }
+  },
+  {
+   "id": "Z19",
+   "group": "zumbrun",
+   "title": [
+    "斋宫旧置宝座",
+    "Throne formerly in the Hall of Abstinence"
+   ],
+   "note": [
+    "《天坛》第 16 幅（PDF 第 19 页）。保留原页英文图题。",
+    "Plate 16 (PDF p. 19). The original English caption appears below the photograph."
+   ],
+   "date": "c. 1914",
+   "size": [
+    3466,
+    4094
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z18",
+    "Z20"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 19",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z19",
+    "viewSize": [
+     1829,
+     2160
+    ],
+    "imagesHash": "7b997ba8e29df8552cf7a41de3d577364f6dcc0a80320d04f5f19ee0e4ef90fc",
+    "thumbsHash": "7de25eb640093f4d619b2f1ebc4b3aec1e13d778de6c8fbaa92272cb3d5d2380"
+   }
+  },
+  {
+   "id": "Z20",
+   "group": "zumbrun",
+   "title": [
+    "从斋宫向东望",
+    "Looking east from the Hall of Abstinence"
+   ],
+   "note": [
+    "《天坛》第 17 幅（PDF 第 20 页）。保留原页英文图题。",
+    "Plate 17 (PDF p. 20). The original English caption appears below the photograph."
+   ],
+   "date": "c. 1914",
+   "size": [
+    4079,
+    3467
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z19",
+    "Z21"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 20",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z20",
+    "viewSize": [
+     2160,
+     1836
+    ],
+    "imagesHash": "b79ad8cf30cae2354a56024ab8892e92b1dcde1490466e7954964e22af2f616a",
+    "thumbsHash": "0b6f0dab3e8ef2c918cd3c8c0317c5c868a7beb7faf5d7c67aa56b7dfdbde2a8"
+   }
+  },
+  {
+   "id": "Z21",
+   "group": "zumbrun",
+   "title": [
+    "更衣处入口",
+    "Entrance to the robing room"
+   ],
+   "note": [
+    "《天坛》第 18 幅（PDF 第 21 页）。保留原页英文图题。",
+    "Plate 18 (PDF p. 21). The original English caption appears below the photograph."
+   ],
+   "date": "c. 1914",
+   "size": [
+    4081,
+    3459
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z20",
+    "Z22"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 21",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z21",
+    "viewSize": [
+     2160,
+     1831
+    ],
+    "imagesHash": "71c39d1c6a99a9b0d734fb411f5be5afdb31608088834609d66a1f187040b200",
+    "thumbsHash": "f74f32301cbc0ab1d47d601d6252e903d5d85ac2f68cc31ac80b884ca59cfd1f"
+   }
+  },
+  {
+   "id": "Z22",
+   "group": "zumbrun",
+   "title": [
+    "袁世凯身着祭服",
+    "Yuan Shikai in ceremonial robes"
+   ],
+   "note": [
+    "《天坛》第 19 幅（PDF 第 22 页）。祭典年份见 Z03。",
+    "Plate 19 (PDF p. 22). See Z03 for the ceremony date."
+   ],
+   "date": "c. 1914",
+   "size": [
+    3466,
+    4082
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z21",
+    "Z23"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 22",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z22",
+    "viewSize": [
+     1835,
+     2160
+    ],
+    "imagesHash": "5f6b1c88a47a6816fac5cac70ec69cc92a00245537f3995aafa805b795d562ae",
+    "thumbsHash": "2c1150a280cc0912796413bb4cb7340639cabf5e097d855e73a0f42536f01ec0"
+   }
+  },
+  {
+   "id": "Z23",
+   "group": "zumbrun",
+   "title": [
+    "祭牛",
+    "Calf for the sacrifice"
+   ],
+   "note": [
+    "《天坛》第 20 幅（PDF 第 23 页）。祭典年份见 Z03。",
+    "Plate 20 (PDF p. 23). See Z03 for the ceremony date."
+   ],
+   "date": "c. 1914",
+   "size": [
+    4087,
+    3468
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z22",
+    "Z24"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 23",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z23",
+    "viewSize": [
+     2160,
+     1833
+    ],
+    "imagesHash": "60cf9fa6402980c23bd83296535f709c199a5fa2caee31e5ac0aa060dae0ccf1",
+    "thumbsHash": "7fcec01035c90808332589d63af0275ede847a6538635665f39a97580939e411"
+   }
+  },
+  {
+   "id": "Z24",
+   "group": "zumbrun",
+   "title": [
+    "助祭人员",
+    "Ritual attendants"
+   ],
+   "note": [
+    "《天坛》第 21 幅（PDF 第 24 页）。祭典年份见 Z03。",
+    "Plate 21 (PDF p. 24). See Z03 for the ceremony date."
+   ],
+   "date": "c. 1914",
+   "size": [
+    4126,
+    3480
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z23",
+    "Z25"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 24",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z24",
+    "viewSize": [
+     2160,
+     1822
+    ],
+    "imagesHash": "311ad27db45abc30f1d0f99d108ac9fe1e6d2e5b1277c8ca1fb68e9aef65c060",
+    "thumbsHash": "9cd99cdf3620071c459869be962852b37337a146458168811371cb551a008d94"
+   }
+  },
+  {
+   "id": "Z25",
+   "group": "zumbrun",
+   "title": [
+    "神牌离坛",
+    "Tablet leaving the altar"
+   ],
+   "note": [
+    "《天坛》第 22 幅（PDF 第 25 页）。祭典年份见 Z03。",
+    "Plate 22 (PDF p. 25). See Z03 for the ceremony date."
+   ],
+   "date": "c. 1914",
+   "size": [
+    3485,
+    4119
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z24",
+    "Z26"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 25",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z25",
+    "viewSize": [
+     1828,
+     2160
+    ],
+    "imagesHash": "c1c4f5d75385c803b024adfbd6298076e732e1f1b1015b5bc446ad97b5580674",
+    "thumbsHash": "e25e8ba3be0d32f12f4258f666cbcf8dffbeac93aa570e5c0fb67ea246310db0"
+   }
+  },
+  {
+   "id": "Z26",
+   "group": "zumbrun",
+   "title": [
+    "鼓、锣与钟",
+    "Drums, gongs and bells"
+   ],
+   "note": [
+    "《天坛》第 23 幅（PDF 第 26 页）。祭典年份见 Z03。",
+    "Plate 23 (PDF p. 26). See Z03 for the ceremony date."
+   ],
+   "date": "c. 1914",
+   "size": [
+    3486,
+    4101
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z25",
+    "Z27"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 26",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z26",
+    "viewSize": [
+     1837,
+     2160
+    ],
+    "imagesHash": "080577268abe6de480c33a0491f60b91cdcb17248a508f57c0558c6b810d3d57",
+    "thumbsHash": "75cd99a5a1d671deb9516e05df644f70ab9e5196ece71951011fa467fbf44374"
+   }
+  },
+  {
+   "id": "Z27",
+   "group": "zumbrun",
+   "title": [
+    "笛手与歌者",
+    "Flute players and singers"
+   ],
+   "note": [
+    "《天坛》第 24 幅（PDF 第 27 页）。祭典年份见 Z03。",
+    "Plate 24 (PDF p. 27). See Z03 for the ceremony date."
+   ],
+   "date": "c. 1914",
+   "size": [
+    4124,
+    3495
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z26",
+    "Z28"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 27",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z27",
+    "viewSize": [
+     2160,
+     1831
+    ],
+    "imagesHash": "1f47c5653de916edf32928df94f80e54cff31aad5b1274303777b2956d8d17ff",
+    "thumbsHash": "8702f31d634d3b813fb10fd52e37188fd01683dc550b551824f738467e4d46cc"
+   }
+  },
+  {
+   "id": "Z28",
+   "group": "zumbrun",
+   "title": [
+    "祭毕袁世凯离坛",
+    "Yuan Shikai leaving the altar"
+   ],
+   "note": [
+    "《天坛》第 25 幅（PDF 第 28 页）。祭典年份见 Z03。",
+    "Plate 25 (PDF p. 28). See Z03 for the ceremony date."
+   ],
+   "date": "c. 1914",
+   "size": [
+    3500,
+    4090
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z27",
+    "Z29"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 28",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z28",
+    "viewSize": [
+     1849,
+     2160
+    ],
+    "imagesHash": "600b39a72e182bc8681491eca4226fd0f63092636df21568f6a2b52f5635d0ca",
+    "thumbsHash": "5572bd4b3a3e7d165d94331ed7a00b1dbddc96ec37726139399fac20766f02d2"
+   }
+  },
+  {
+   "id": "Z29",
+   "group": "zumbrun",
+   "title": [
+    "身着祭服的官员",
+    "Official in ceremonial robes"
+   ],
+   "note": [
+    "《天坛》第 26 幅（PDF 第 29 页）。祭典年份见 Z03。",
+    "Plate 26 (PDF p. 29). See Z03 for the ceremony date."
+   ],
+   "date": "c. 1914",
+   "size": [
+    3492,
+    4099
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z28",
+    "Z30"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 29",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z29",
+    "viewSize": [
+     1841,
+     2160
+    ],
+    "imagesHash": "27cb37521315411d69481bb4e5f27522f91b2a7e47e428bb6ff25bccbe480c2c",
+    "thumbsHash": "03756116865fbbbb2b798812a283a82972e2b4ba1319012c6afcd3d4fc104400"
+   }
+  },
+  {
+   "id": "Z30",
+   "group": "zumbrun",
+   "title": [
+    "圜丘北望",
+    "Looking north across the Circular Mound"
+   ],
+   "note": [
+    "《天坛》第 27 幅（PDF 第 30 页）。按原题向北看，与从北侧接近圜丘的 Z15 反向对读。",
+    "Plate 27 (PDF p. 30). The caption looks north. Compare the reverse approach in Z15."
+   ],
+   "date": "c. 1914",
+   "size": [
+    4095,
+    3489
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z15",
+    "Z29",
+    "Z31"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 30",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z30",
+    "viewSize": [
+     2160,
+     1841
+    ],
+    "imagesHash": "8ea67b2ffb04b3c36556156486ec971a2f802372db3b02e919420ad2c967209b",
+    "thumbsHash": "f78d0f915cc1a973de2b4b177e9b51a7440c767906db24c9bf5c431f668e312c"
+   }
+  },
+  {
+   "id": "Z31",
+   "group": "zumbrun",
+   "title": [
+    "封三 · 馆藏条码",
+    "Inside back cover · library barcode"
+   ],
+   "note": [
+    "《天坛》PDF 第 31 页。保留装帧原貌。",
+    "Temple of Heaven, PDF p. 31. Original binding."
+   ],
+   "date": "c. 1914",
+   "size": [
+    4143,
+    3546
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z30",
+    "Z32"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 31",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z31",
+    "viewSize": [
+     2160,
+     1849
+    ],
+    "imagesHash": "766d6f5aae95d74206a43c6074074dd55ef1e61d5d266add3213e60cb6ee3807",
+    "thumbsHash": "ddce89335499525629d3587a267c7a910790a66d618595d8a621b83f7c48ad53"
+   }
+  },
+  {
+   "id": "Z32",
+   "group": "zumbrun",
+   "title": [
+    "封底",
+    "Back cover"
+   ],
+   "note": [
+    "《天坛》PDF 第 32 页。保留装帧原貌。",
+    "Temple of Heaven, PDF p. 32. Original binding."
+   ],
+   "date": "c. 1914",
+   "size": [
+    4392,
+    3578
+   ],
+   "source": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+   "related": [
+    "Z31"
+   ],
+   "image": {
+    "author": "John D. Zumbrun · University of California · Shuge",
+    "work": "Temple of Heaven, Peking Art Series III, PDF p. 32",
+    "license": "PD",
+    "licenseUrl": "https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111",
+    "origin": "Z32",
+    "viewSize": [
+     2160,
+     1760
+    ],
+    "imagesHash": "742ca2ad06e310e1e1fae500bbc57cf68fa776f2e0fa73ebd03475d187e7bc1e",
+    "thumbsHash": "5af32ef8791783ff8d84ca80fc56ac42f5b30a29cfd95a4eddb4bac5a15e2268"
+   }
   }
  ]
 }
