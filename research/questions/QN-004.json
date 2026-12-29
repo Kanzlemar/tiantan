@@ -15,17 +15,36 @@
       "text": ["朴世禺在第 116 页列出故宫藏“天坛祈年殿模型”（文物号按论文作“资古建 00000745”），记有标注构件名称、尺寸的黄签。第 117 页图 4、5、6 依次展示上、中、下层檐斗栱与额枋局部。论文未逐件列出黄签尺寸。", "On p. 116 Piao Shiyu identifies the Palace Museum model as 资古建 00000745 and describes yellow labels bearing part names and dimensions. Figures 4–6 on p. 117 show brackets and architraves at the upper, middle and lower eaves respectively. The paper gives no complete transcription of the labels."]
     },
     {
+      "status": "verified",
+      "refs": ["M05", "FIG18"],
+      "heading": ["图十八 · 三层斗口并不等大", "Figure 18 · the modules differ by tier"],
+      "text": ["曹鹏《天坛》节录图十八，从右起以“祈年殿”为第 1 长栏，略过短题“补建”。第 4–5 栏下檐三寸，单翘单昂、溜金斗科。第 5 栏中檐四寸，单翘重昂。第 5 栏末至第 6 栏上檐四寸，重翘重昂。这里只核公开图版中“内里”之前的记载。", "In Cao’s figure 18 count long columns from 祈年殿 on the right, omitting the short heading. Lower (cols. 4–5) reads 3 cun, single qiao and ang, liujin set. Middle (col. 5) reads 4 cun, single qiao and double ang. Upper (end of 5 into 6) reads 4 cun, double qiao and ang. This checks only the entries preceding the interior section."]
+    },
+    {
+      "status": "open",
+      "refs": ["M05", "WOOD"],
+      "heading": ["底本与实物之间还差什么？", "What changed between the working copy and construction?"],
+      "text": ["图注称国家图书馆藏。曹鹏将其辨为工部算房底本，说明施工时有调整。后文另记内里与龙井周围。整册、档号、用尺制度及对应实物待核。故宫木样文物号不能移作图十八的档号。", "The caption credits the National Library of China. Cao identifies an estimating-office copy and mentions changes during construction. The interior and central well are treated separately. The full register, shelfmark, ruler and matching pieces remain open. The museum model has its own object number."]
+    },
+    {
       "status": "inferred",
       "refs": ["DOC", "KIT", "E171", "F120"],
       "heading": ["斗口与七件示例 · 适用范围", "Bracket module and seven-piece example"],
       "text": ["《工程做法》卷二十八以平身科正面安装翘昂处的斗口宽度为计算基准。照片能帮助定位，具体到本殿某层柱头科或平身科，还须核对木样比例、构件位置和实物尺寸。", "Volume 28 bases component sizing on the width of the opening for the projecting arm in an intermediate bracket set. The photographs help locate the sets. Applying the rule requires a known model scale, tier, position and measurements of the building."]
+    },
+    {
+      "status": "conflict",
+      "refs": ["PRESS24", "PRESS25"],
+      "heading": ["1894 年图纸 · 展品报道尚有分歧", "Reported 1894 drawings · the exhibition accounts differ"],
+      "text": ["人民网深圳把段齐臣团队的制作用图追溯至雷廷昌 1894 年图纸。2024 年文博会报道写模型 1∶30、高 1.5 米，次年回顾同届展会写 1∶25、高 1.6 米。两篇均写底径 3.6 米。未核展品编号和底图，不能换算实物或与故宫木样混用。", "People.cn Shenzhen attributes the makers’ drawings to Lei Tingchang in 1894. Its 2024 fair report gives 1:30 and 1.5 m. A 2025 retrospective on that fair gives 1:25 and 1.6 m. Both give a base diameter of 3.6 m. The exhibit ID and drawing remain unknown. These figures cannot be applied to the hall or the Palace Museum model."]
     }
   ],
   "needs": [
     ["请按“资古建 00000745”查找对应黄签，注明层次、位置、图版号和可公开的馆藏记录。", "Look for a label associated with 资古建 00000745. Identify its tier, position, plate number and any public catalogue record."],
-    ["说明测的是木样还是实物，列出原单位、比例、换算方法和修缮年代。", "State whether the object measured was the model or building, with original units, scale, conversion and repair date."]
+    ["说明测的是木样还是实物，列出原单位、比例、换算方法和修缮年代。", "State whether the object measured was the model or building, with original units, scale, conversion and repair date."],
+    ["请注明图十八原册档号、题签、叶次和斗科位置。若有 1894 年图纸或展签，请另列图号、比例尺及展品编号。", "For figure 18 give the shelfmark, inscription, folio and bracket location. For the reported 1894 drawing or the exhibition label, identify the drawing, scale and exhibit separately."]
   ],
-  "plates": ["E171", "F120", "E169"],
+  "plates": ["E171", "F120", "E169", "M05"],
   "motifs": ["B.01", "B.02"],
   "shots": ["dou", "slot", "join"],
   "studio": {
@@ -41,6 +60,10 @@
     {
       "date": "2026-12-29",
       "note": ["补录论文所列文物号、页码和分层图号。", "Added the object identifier, pages and figures as reported in the paper."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["逐栏核对图十八，并列两条展会报道。保留尺制和底图待查。", "Located the tier entries in figure 18 and compared the fair reports. The ruler and design drawing remain open."]
     }
   ],
   "issue": 11
