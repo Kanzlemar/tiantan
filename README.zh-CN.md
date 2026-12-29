@@ -1,6 +1,6 @@
 # Gujian 古建 · 用 Python 搭建中国古建筑
 
-[English](README.md) · [**用 Agent 认领构件**](#用-agent-共建天坛) · [**在线拆解**](https://kelaocai.github.io/tiantan/explore/?lang=zh) · [**图像考据**](https://kelaocai.github.io/tiantan/?lang=zh) · [搭一座亭](#搭一座亭) · [开放考据](research/README.zh-CN.md) · [工具包手册](docs/TOOLKIT.md) · [天坛原工程](#film)
+[English](README.md) · [**众筑计划 · 认领构件**](#用-agent-共建天坛) · [**在线拆解**](https://kelaocai.github.io/tiantan/explore/?lang=zh) · [**图像考据**](https://kelaocai.github.io/tiantan/?lang=zh) · [搭一座亭](#搭一座亭) · [开放考据](research/README.zh-CN.md) · [工具包手册](docs/TOOLKIT.md) · [天坛原工程](#film)
 
 **三重蓝瓦，靠什么托住？** 抬起祈年殿的屋面，沿椽子往下找到一攒斗栱。把它拆成七件，再把同一组构件装进自己的建筑。
 
@@ -18,7 +18,7 @@
 
 挑一个构件，让你的编程 Agent 写 Python 模型、调用本机 Blender 打样。你来检查细节，提交源码和样图。
 
-> **众包共建与收益分享计划**
+> **众筑计划 · Project CoBuild**
 >
 > 权序科技计划统一推广和发行共建作品，包括在 YouTube 发布影片、与发行商合作，以及通过图库和视频素材平台授权高清图片与视频。如果作品采用了你制作的构件或渲染的画面，我们计划在作品产生收入后，与你和其他参与者持续分享这部分收益。
 >

@@ -1,6 +1,6 @@
 # Gujian · Chinese architecture in Python
 
-[简体中文](README.zh-CN.md) · [**Pick a task for your agent**](#build-with-your-agent) · [**Explore in 3D**](https://kelaocai.github.io/tiantan/explore/?lang=en) · [**Visual atlas**](https://kelaocai.github.io/tiantan/?lang=en) · [Build a pavilion](#build-a-pavilion) · [Open research](research/README.md) · [Toolkit guide](docs/TOOLKIT.en.md) · [Original film project](README.en.md)
+[简体中文](README.zh-CN.md) · [**Project CoBuild · Pick a task**](#build-with-your-agent) · [**Explore in 3D**](https://kelaocai.github.io/tiantan/explore/?lang=en) · [**Visual atlas**](https://kelaocai.github.io/tiantan/?lang=en) · [Build a pavilion](#build-a-pavilion) · [Open research](research/README.md) · [Toolkit guide](docs/TOOLKIT.en.md) · [Original film project](README.en.md)
 
 **What holds up three roofs of blue tile?** Lift the roofs off Beijing’s Hall of Prayer, follow the rafters back to a bracket set, then use the same seven pieces in a building of your own.
 
@@ -18,7 +18,7 @@ Fit 184 units in 21 stages, from the first terrace to the gilded finial. Pause t
 
 Pick one part of the Temple of Heaven. Your coding agent can model it in Python and render previews in Blender on your machine. Review the fit and submit the code and images.
 
-> **Crowdsourcing and revenue-sharing plan**
+> **Project CoBuild · 众筑计划**
 >
 > RightOS Technology plans to promote and distribute the work through YouTube and distribution partners, and to license high-resolution images and footage through stock media platforms. If a release featuring your model or render earns revenue, we plan to share that revenue with you and other contributors for as long as the release continues to earn.
 >
