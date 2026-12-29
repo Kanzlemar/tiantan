@@ -19,13 +19,19 @@
       "refs": ["WATER", "OUTLET", "F125"],
       "heading": ["石内通道 · 走向未知", "Internal passage · route unknown"],
       "text": ["出水口的外形和石栏的位置可作定位。正面的黑色孔洞不能给出孔道长度或与坛面接合的做法。", "The outlet and balustrade help locate the feature. A dark opening seen from the front cannot tell us its depth or how it meets the paving."]
+    },
+    {
+      "status": "open",
+      "refs": ["BP11", "REPRINT", "M04"],
+      "heading": ["修缮表能定位哪一件？", "Which carving does the repair table describe?"],
+      "text": ["民国修缮概览第 11 页在“台面墁地”上一行列有石饰残缺和修补。另一影本重印同表。结合 M04 的勾嘴外形，可查修缮痕迹，仍无法对应到 F127 这一处，表内也没有水道剖面。", "The row above terrace paving on p. 11 of the Beiping report records damage and repairs to stone carvings. The other scan reproduces the same table. M04 shows outlet shapes. A location key is needed to match this work to F127, and the table gives no section through the channel."]
     }
   ],
   "needs": [
     ["标有上层方位、进水口与出水口的修缮剖面或构造记录。", "A repair drawing or description showing orientation, inlet and outlet on the upper tier."],
     ["同一处螭首的背面、侧面或雨天排水记录，附方位、日期和原始出处。", "Rear, side or rainy-day views of the same spout, with location, date and original source."]
   ],
-  "plates": ["F127", "F126", "F125", "F124"],
+  "plates": ["F127", "F126", "F125", "F124", "M04"],
   "motifs": ["S.07", "S.08"],
   "shots": ["slab"],
   "history": [
@@ -36,6 +42,10 @@
     {
       "date": "2026-12-29",
       "note": ["按公园原文区分望柱纹饰与出水装饰。", "Distinguished outlet carvings from post decoration following the park entry."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["补入民国修缮表和 M04 勾嘴大样，保留水道走向待查。", "Added the repair table and M04 outlet details. The channel remains unresolved."]
     }
   ],
   "issue": 12

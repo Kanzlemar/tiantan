@@ -110,6 +110,44 @@ class ResearchTests(unittest.TestCase):
         readings = research.read(research.RESEARCH / "readings.json")[q["id"]]
         self.assertNotIn("APRIL", [r["source"] for r in readings if r["span"] == "ground.tip"])
 
+    def test_historical_locators_do_not_become_metric_survey_data(self):
+        # File sequence and printed page numbers differ in both bound editions.
+        scans = {
+            "BP10": ("NLC416-01jh000981-15", 171),
+            "BP11": ("NLC416-01jh000981-15", 172),
+            "REPRINT": ("SSID-12418200", 187),
+            "EDICT": ("SSID-10096037", 91),
+            "QING1": ("CADAL02088210", 19),
+            "QING3": ("CADAL02088210", 71),
+        }
+        for key, (scan, image) in scans.items():
+            url = self.refs[key]["url"]
+            self.assertIn("File:" + scan + "_", url)
+            self.assertTrue(url.endswith(f"?page={image}"), key)
+        for name in ("QING-REBUILD.md", "QING-REBUILD.en.md"):
+            text = (atlas.ATLAS / name).read_text(encoding="utf-8")
+            for key in (*scans, "FIG18", "PRESS05", "PRESS25", "SCAN23", "SCAN24"):
+                self.assertIn(self.refs[key]["url"], text)
+        readings = research.read(research.RESEARCH / "readings.json")
+        non_metric = {*scans, "M05", "FIG18", "PRESS05", "PRESS24", "PRESS25", "SCAN23", "SCAN24"}
+        for rows in readings.values():
+            self.assertFalse(non_metric.intersection(r["source"] for r in rows))
+
+    def test_reproductions_and_conflicting_exhibit_reports_stay_together(self):
+        def claims(i):
+            return self.questions[f"QN-{i:03}"]["claims"]
+
+        for i in (1, 5):
+            table = next(c for c in claims(i) if "BP11" in c["refs"])
+            self.assertIn("REPRINT", table["refs"])
+        reports = next(c for c in claims(4) if "PRESS24" in c["refs"])
+        self.assertIn("PRESS25", reports["refs"])
+        self.assertEqual(reports["status"], "conflict")
+        for i in (3, 4):
+            question = self.questions[f"QN-{i:03}"]
+            self.assertIn("M05", question["plates"][2:])
+            self.assertEqual(question["status"], "inferred")
+
     def test_mound_and_roof_numbers(self):
         mound = self.questions["QN-002"]["dimensions"]
         self.assertAlmostEqual(sum(mound["tiers"]), 5.17)
