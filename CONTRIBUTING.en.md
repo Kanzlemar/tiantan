@@ -6,6 +6,14 @@
 
 Start with one source, one frame or one word. Record the original shot number, ID and local frame so others can locate it after a recut.
 
+## Contribute a source
+
+Look for an existing question in [Open research](research/README.md). Keep its `QN-` ID and choose **Contribute evidence** in the [reader](https://kelaocai.github.io/tiantan/research/?lang=en). Give the original source, page or drawing number, date, location and the specific claim it supports or challenges. For measurements, include the units and both endpoints. Save the Markdown locally. The reader sends nothing.
+
+For a height correction, [choose the endpoints](https://kelaocai.github.io/tiantan/research/?lang=en&compare=upper.floor#QN-001) before drafting. The draft includes the model calculation. Give the original units, survey datum and drawing number separately.
+
+Copy the draft, choose **Open issue**, and paste it into the linked discussion. Your GitHub account will be visible when you post. While a topic is under review, keep your draft or include the reference in a documentation PR. For restricted images, provide a citation only. Specify a public credit if desired. Evidence and geometry changes are reviewed separately.
+
 ## Add a toolkit component
 
 For a [Gujian](docs/TOOLKIT.en.md) change, start with a small Python example or a `building.json` file. Specify metres, parent and child anchors, the intended appearance and which dimensions are design choices. Test one successful placement and one mismatched joint. If the public examples change, rebuild their preview packets and include a screenshot. The documentary uses a separate command and scene. A change to its historical interpretation should identify the relevant shot and source.

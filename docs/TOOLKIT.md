@@ -19,7 +19,7 @@ gujian check garden
 gujian build garden --animate
 ```
 
-安装包自带七件斗栱的网格和 Three.js 查看器。源码安装时可能需要联网获取打包工具。运行时只用 Python 标准库，建模、检查和看模型都能离线完成。
+安装包自带七件斗栱的网格和 Three.js 查看器。源码安装时可能需要联网获取打包工具。建模命令只用 Python 标准库，建模、检查和看模型都能离线完成。[渲染与逐帧验收](RENDERING.md)另需可选的媒体工具。
 
 用支持 WebGL 2 和 gzip 解压的较新浏览器打开 `garden/out/index.html`。单独发送这一个 HTML 文件，对方就能离线拆装。修改 `garden/building.json`、重新构建并刷新页面，就能看到变化。
 
@@ -115,6 +115,8 @@ python3 examples/reuse.py new-bay
 - 网页祈年殿用 320 份网格原型显示 39,294 个实例，包括 32,256 件板瓦和筒瓦、144 件瓦垄底板。曲线细分和彩绘为网页做了简化。祈年殿 GLB 需要支持 `EXT_mesh_gpu_instancing` 和 `KHR_mesh_quantization`。三色瓦只在同一模型上试配色，早期建筑的形制另有差异。
 
 ## 重建展示镜头与网页模型
+
+想先看镜头运动，可以[从关键帧和 3 fps 预览开始](RENDERING.md)。下方保留了直接渲染整段的流程。
 
 只有重新生成原片衍生资源时才需要这一步。使用 Python 3.10–3.12、[原片依赖](../requirements.txt)、Blender 5.3、带 libx264 的 FFmpeg 和 ffprobe。从仓库根目录开始，为 Blender 工程选择一个新文件名。
 

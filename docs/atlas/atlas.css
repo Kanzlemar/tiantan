@@ -99,6 +99,8 @@ h1{font-size:clamp(32px,4.28vw,72px);letter-spacing:.025em;line-height:1.24;font
 .ref .topicTitle{font-size:16px}
 .ref small{overflow-wrap:anywhere;color:#607279}
 .ref a{margin-left:12px;display:inline-block}
+#research{display:table;margin-top:8px}
+.question,.ref a.question{display:table;margin:6px 0;color:var(--clay);font-size:13px;font-weight:600;overflow-wrap:anywhere}
 .ref em,.limited{color:var(--clay);font-style:normal;font-size:12px}
 #empty{padding:40px 0}
 #foot{border-top:1px solid #c0cbc4;padding:34px 0 70px;color:var(--muted);font-size:14px}

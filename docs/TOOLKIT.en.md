@@ -19,7 +19,7 @@ gujian check garden
 gujian build garden --animate
 ```
 
-The installed package includes seven meshes and the Three.js viewer. Building, checking and viewing a project requires no network connection. Installing from source may fetch the build backend. The kit uses the standard library at runtime.
+The installed package includes seven meshes and the Three.js viewer. Building, checking and viewing a project requires no network connection. Installing from source may fetch the build backend. The modelling commands use the standard library. [Rendering and frame review](RENDERING.en.md) have optional media dependencies.
 
 Open `garden/out/index.html` in a recent browser with WebGL 2 and gzip decompression support. Send that single HTML file to share a working model offline. To try a change, edit `garden/building.json`, build again and reload the file.
 
@@ -115,6 +115,8 @@ The original seven meshes contain 10,420 triangles in total. The [packer](../too
 - The browser Hall uses 320 mesh prototypes and 39,294 instances, including 32,256 tile pieces and 144 tile substrates. Fine curves and paint are simplified for the screen. The Hall GLB requires `EXT_mesh_gpu_instancing` and `KHR_mesh_quantization`. The three-colour study changes tiles on the same geometry. The earlier building had a different form.
 
 ## Rebuild the showcase
+
+To check a camera move early, [start with key poses and a 3 fps pass](RENDERING.en.md). The commands below still build the entire sequence directly.
 
 Only maintainers rebuilding the film-derived assets need this section. Use Python 3.10–3.12, the [film dependencies](../requirements.txt), Blender 5.3, FFmpeg with libx264 and ffprobe. Start in the repository root. Choose a new Blender filename.
 
