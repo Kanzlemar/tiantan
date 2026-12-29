@@ -212,7 +212,7 @@ class GeometryTests(unittest.TestCase):
         doc, data = parse_glb(payload)
         credit = doc["asset"]["extras"]
         self.assertEqual(credit["designSource"], "https://github.com/kelaocai/tiantan")
-        self.assertEqual(credit["designLicense"], "https://creativecommons.org/licenses/by/4.0/")
+        self.assertEqual(credit["designLicense"], "https://github.com/kelaocai/tiantan/blob/main/LICENSE")
         self.assertEqual(len(doc["nodes"]), 7)
         self.assertEqual(len(doc["meshes"]), 4)
         self.assertEqual(doc["nodes"][0]["mesh"], doc["nodes"][3]["mesh"])

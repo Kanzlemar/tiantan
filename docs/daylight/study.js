@@ -193,7 +193,7 @@
       language:["English","中文"],evidence:["实物依据与推绘范围","Sources and interpretation"],
       settings:["渲染参数","Render settings"], expand:expanded?["退出","Close"]:["放大看","Expand"],
       copyright:data.project
-        ? ["三维复原习作 · 吴坷麟 · 原创图文 CC BY 4.0","3D reconstruction · Wu Kelin · Original artwork and text CC BY 4.0"]
+        ? ["三维复原习作 · 吴坷麟 · 原创图文商用须事先授权","3D reconstruction · Wu Kelin · Commercial use requires prior permission"]
         : ["祈年殿 · 材质与光影实验","Hall of Prayer · A study of light and materials"]
     };
     for (const [k,v] of Object.entries(copy)) el(k).textContent=local(v);

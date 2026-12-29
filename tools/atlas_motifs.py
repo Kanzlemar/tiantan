@@ -194,8 +194,8 @@ def markdown(data, atlas, lang):
         lines += [f'<a id="ref-{k}"></a>\n\n### {k} · [{title(t)}]({url(t["url"])})',
                   t["kind"][lang] + " · " + t["book"][lang], t["applies"][lang], t["limit"][lang]]
     lines += ['<a id="reuse"></a>\n\n## ' + say("使用与共建", "Reuse and contributions"),
-              say("© 2026 kelaocai 与《天坛营造记》贡献者。原创判读、矢量画稿和三维示例按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 分享，网页程序按 [MIT](../LICENSE.txt) 分享。第三方照片沿用各自的许可和署名。所示局部由阅读器在浏览器内裁切，保留原图构图的定位入口。第三方论文、照片及其链接不随本项目转授。",
-                  "© 2026 kelaocai and the Tiantan contributors. Original notes, drawings and render studies are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Reader software uses [MIT](../LICENSE.txt). Third-party images retain their own attribution and terms. Crops are displayed in the browser with a locator for the full view. Linked publications and photographs retain their original rights."),
+              say("© 2026 kelaocai 与《天坛营造记》贡献者。原创判读、矢量画稿、三维示例和网页程序适用[项目许可协议](../LICENSE.txt)。第三方照片沿用各自的许可和署名。所示局部由阅读器在浏览器内裁切，保留原图构图的定位入口。第三方论文、照片及其链接不随本项目转授。",
+                  "© 2026 kelaocai and the Tiantan contributors. Original notes, drawings, render studies and reader software use the [project license](../LICENSE.txt). Third-party images retain their own attribution and terms. Crops are displayed in the browser with a locator for the full view. Linked publications and photographs retain their original rights."),
               say(f"提交勘误请附条目编号、具体部位、页码或拍摄时间，以及可复核的网址。请编辑 [notes.json](notes.json)，并在项目根目录运行 `python3 tools/atlas.py`。新增照片须先通过[图像考据]({base})的来源及许可校验。标注框以原图左上为起点，依次填写左、上、宽、高的像素值。",
                   f"Please include the entry ID, location, page or date and a verifiable source with corrections. Edit [notes.json](notes.json), then run `python3 tools/atlas.py` at the project root. New photographs must first pass [atlas]({base}) credit and licensing checks. Crop coordinates are left, top, width and height in the original image pixels."),
               "## " + say("逐图出处", "Image credits")]

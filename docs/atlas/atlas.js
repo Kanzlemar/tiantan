@@ -123,8 +123,8 @@
       link(host+"/tree/main/docs/atlas",say("源码与共建","Contribute")),
       link(local?(en?"README.en.md":"README.md"):host+"/blob/main/docs/atlas/"+(en?"README.en.md":"README.md"),say("逐图署名","Credits")),
       link("catalog.json",say("数据与校验值","Data and hashes")),
-      link(host+"/blob/main/LICENSE","MIT"),
-      link(host+"/blob/main/LICENSE-CONTENT"+(en?".en":"")+".md",say("原创文字 CC BY 4.0","Notes CC BY 4.0"))
+      link(host+"/blob/main/LICENSE",say("项目许可","Project license")),
+      link(host+"/blob/main/LICENSE-CONTENT"+(en?".en":"")+".md",say("原创文字使用说明","Use of notes"))
     ].join("");
     $("#cancel").textContent=say("取消","Clear");
     $("#zip").hidden=local;

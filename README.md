@@ -126,4 +126,4 @@ Open `renders/index.html` to explore the bilingual storyboard. The last command 
 
 Try changing a component, or point out a detail that needs better evidence. Include the project parameters, a part ID or shot number, and a reference image where relevant. [Contributing](CONTRIBUTING.en.md) · [Checks](docs/TESTS.en.md) · [Historical evidence](docs/EVIDENCE.en.md)
 
-[MIT](LICENSE) covers code. [CC BY 4.0](LICENSE-CONTENT.en.md) covers original models, artwork and text. Third-party material has separate terms. [Credits and usage notes](NOTICE.en.md)
+Noncommercial research, academic activities and personal use are free. For commercial use, including modified versions, [contact the author](https://github.com/kelaocai/tiantan/issues) in advance to negotiate and obtain [written copyright permission](LICENSE). Third-party material has separate terms. [Credits and usage notes](NOTICE.en.md)

@@ -16,7 +16,7 @@
 
 ## 图版使用与共建
 
-网页和构建脚本采用 [MIT](https://github.com/kelaocai/tiantan/blob/main/LICENSE)，原创考据文字采用 [CC BY 4.0](https://github.com/kelaocai/tiantan/blob/main/LICENSE-CONTENT.md)。每幅第三方图像以条目列出的原许可或来源页权利标记为准。图版由原图按比例缩小或转码为 WebP，另有 A01 裁自 E125。封面并排图随视窗取景，点开查看完整画面。相同方式共享的图版沿用其原许可。原始图像和文章的其他内容请回来源页核对。
+网页、构建脚本和原创考据文字适用[项目许可协议](https://github.com/kelaocai/tiantan/blob/main/LICENSE)。每幅第三方图像以条目列出的原许可或来源页权利标记为准。图版由原图按比例缩小或转码为 WebP，另有 A01 裁自 E125。封面并排图随视窗取景，点开查看完整画面。相同方式共享的图版沿用其原许可。原始图像和文章的其他内容请回来源页核对。
 
 尺寸为本次查阅文件的像素，期刊截图与局部图按所查范围记。照片用于辨认形态，不能直接给出测绘尺寸。如需纠错，请提供图号、画面位置和原始出处。添加资料先在 `catalog.json` 录入中英文。无明确再发布许可只录出处。加入图片时须同时核对原作者、原题、许可、原件关系和两份 WebP 的 SHA-256。在项目根运行 `python3 tools/atlas.py` 更新本页与离线数据，再运行 `python3 tools/atlas.py --check`。
 

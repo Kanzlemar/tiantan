@@ -44,10 +44,10 @@ class Document:
             "asset": {
                 "version": "2.0",
                 "generator": "Tiantan / Gujian",
-                "copyright": "Gujian design assets · kelaocai and the Tiantan contributors · CC BY 4.0",
+                "copyright": "Gujian design assets · kelaocai and the Tiantan contributors · Tiantan Project License 1.0",
                 "extras": {
                     "designSource": "https://github.com/kelaocai/tiantan",
-                    "designLicense": "https://creativecommons.org/licenses/by/4.0/",
+                    "designLicense": "https://github.com/kelaocai/tiantan/blob/main/LICENSE",
                 },
             },
             "scenes": [{"name": name, "nodes": []}],

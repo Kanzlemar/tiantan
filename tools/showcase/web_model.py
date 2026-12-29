@@ -114,7 +114,7 @@ class Hall(Document):
         super().__init__("Hall of Prayer for Good Harvests")
         extensions = [EXT, "KHR_mesh_quantization"]
         self.doc.update(extensionsUsed=extensions, extensionsRequired=extensions)
-        self.doc["asset"]["copyright"] = "kelaocai and the Tiantan contributors · CC BY 4.0"
+        self.doc["asset"]["copyright"] = "kelaocai and the Tiantan contributors · Tiantan Project License 1.0"
         self.original_meshes = info["meshes"]
         self.mats = info["materials"]
         self.cache = {}

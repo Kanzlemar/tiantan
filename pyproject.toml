@@ -7,7 +7,7 @@ name = "tiantan-gujian"
 version = "0.1.0"
 description = "A parametric timber pavilion kit with named joints and an offline 3D viewer"
 requires-python = ">=3.10"
-license = "MIT AND CC-BY-4.0"
+license = "LicenseRef-Tiantan-1.0"
 license-files = ["LICENSE", "LICENSE-CONTENT*.md", "docs/explore/THREE.txt"]
 authors = [{name = "Tiantan contributors"}]
 dependencies = []

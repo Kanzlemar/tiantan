@@ -56,4 +56,4 @@ Edit Chinese text in the original shot, chapter and source files. Edit English r
 
 Changes to shared geometry, material colours or rendering can invalidate sample inputs. Reshoot plates and stills, verify them and then update manifests. Never change hashes alone to simulate a reshoot.
 
-Release examples must come from a clean copy without personal assets. Preserve authorship and licensing. By contributing, you confirm that you can provide the material under [MIT](LICENSE) for code and [CC BY 4.0](LICENSE-CONTENT.en.md) for original art and text. For third-party material with extra conditions, share links and rights information first and keep the files out of the submission.
+Release examples must come from a clean copy without personal assets. Preserve authorship and licensing. By contributing, you confirm that you can provide the material under the [project license](LICENSE) for code and original content. For third-party material with extra conditions, share links and rights information first and keep the files out of the submission.

@@ -1,21 +1,13 @@
-# Original artwork and text
+# Use of original content
 
 [简体中文](LICENSE-CONTENT.md) · **English**
 
-© 2026 kelaocai and contributors to *Building the Temple of Heaven*
+© 2026 kelaocai and the Tiantan contributors
 
-This page is an English translation of the [Chinese content notice](LICENSE-CONTENT.md). The [Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/) applies to the original text, illustrations, model designs, storyboards, creative arrangement of shot data, procedurally drawn motifs, original colour tables and sample images in this repository. See the [legal code](https://creativecommons.org/licenses/by/4.0/legalcode).
+The [project license](LICENSE) covers code and original text, artwork, model designs, storyboards, shot arrangements, procedural motifs, palettes and sample images. Noncommercial research, academic activities and personal use are free. For any commercial use, including modified works, commercial renders, edits and client deliverables, [contact the author](https://github.com/kelaocai/tiantan/issues) in advance to negotiate and obtain written copyright permission.
 
-You may copy, distribute and adapt the work, including commercially. Give appropriate credit, link to the licence, indicate your changes and retain indications of earlier changes. Adapt the credit to your medium without implying endorsement. Do not apply legal terms or technological measures that restrict others from exercising the rights granted by the licence.
+When sharing as permitted, adapt this example to describe your actual changes.
 
-An example end credit follows. Describe your actual changes.
+> [Building the Temple of Heaven](https://github.com/kelaocai/tiantan), kelaocai and the Tiantan contributors, under the [project license](https://github.com/kelaocai/tiantan/blob/main/LICENSE). Editing and camera positions changed.
 
-> Building the Temple of Heaven · Timber, Stone and Light, kelaocai and project contributors
->
-> [Project](https://github.com/kelaocai/tiantan) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
->
-> This version changes editing, text and camera positions.
-
-The [MIT licence](LICENSE) covers the software. When code describes geometry or motifs, MIT applies to the implementation and the content licence applies to the original artistic forms and patterns it expresses.
-
-Historical facts, public-domain classical texts and unprotected factual data require no permission from this project. Links, quotations, titles, trademarks and third-party works retain their respective status. Third-party pictures in the [visual atlas](docs/atlas/README.en.md) retain the individual terms or status listed with each plate. This project grants no rights to external recordings, fonts, photographs, inscription tracings or other third-party assets. See [credits and usage notes](NOTICE.en.md).
+Facts and public domain material are unaffected. See [credits and usage notes](NOTICE.en.md) for third-party images, fonts, marks and audiovisual material.

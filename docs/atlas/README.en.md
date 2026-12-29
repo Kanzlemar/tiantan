@@ -16,7 +16,7 @@ Unzip the download and open `index.html` offline. Filter by subject, ID or keywo
 
 ## Rights and contributions
 
-[MIT](https://github.com/kelaocai/tiantan/blob/main/LICENSE) covers the site code. The original commentary uses [CC BY 4.0](https://github.com/kelaocai/tiantan/blob/main/LICENSE-CONTENT.en.md). Third-party pictures retain the individual terms or rights marks below. The previews were resized or encoded as WebP. A01 was cropped from E125. The cover pair fits the viewport. Open it to see both complete frames. ShareAlike previews remain under the same individual licences. Consult each source for originals and other material.
+The [project license](https://github.com/kelaocai/tiantan/blob/main/LICENSE) covers site code and original commentary. Third-party pictures retain the individual terms or rights marks below. The previews were resized or encoded as WebP. A01 was cropped from E125. The cover pair fits the viewport. Open it to see both complete frames. ShareAlike previews remain under the same individual licences. Consult each source for originals and other material.
 
 Dimensions refer to the consulted file, including crops or page previews. Photographs alone cannot establish measured dimensions. For corrections, cite the ID, visible detail and source. Edit both languages in `catalog.json`. Use link-only records unless redistribution is clear. For pictures, verify the author, work title, licence, source relationship and SHA-256 of both WebP sizes. From the project root run `python3 tools/atlas.py`, then `python3 tools/atlas.py --check`.
 

@@ -89,7 +89,7 @@ python3 -m gujian inspect examples/assembly.mp4 --showcase -o renders/review
 
 ## 天坛营造记 · 木石与天光
 
-**用 Python 和 Blender 从零搭起北京天坛祈年殿。** 这是一部可以拆开重拍的开源三维纪录片。建模代码、三维模型和 91 个分镜都在这里。 [English](README.en.md)
+**用 Python 和 Blender 从零搭起北京天坛祈年殿。** 这是一部可以拆开重拍的三维纪录片。建模代码、三维模型和 91 个分镜都在这里。 [English](README.en.md)
 
 [![从白石栏杆到三重蓝瓦，祈年殿三维渲染全景。点击查看 6000 × 4000 大图。](docs/daylight/images/marble-B.webp)](docs/daylight/full/marble.webp?raw=true)
 
@@ -138,7 +138,7 @@ python3 -m gujian inspect examples/assembly.mp4 --showcase -o renders/review
 | [轻量 GLB](https://github.com/kelaocai/tiantan/releases/download/v1.0.0/Tiantan-Lite-v1.0.0.glb) | 28.6 MB | 浏览落成后的静态建筑群。查看器需支持 `EXT_mesh_gpu_instancing`。 |
 | [独立构件包](https://github.com/kelaocai/tiantan/releases/download/v1.0.0/Tiantan-Components-v1.0.0.zip) | 314 MB | 10 份可单独打开的 Blender 文件，从一组斗栱到整座祈年殿。 |
 
-[版本说明与校验值](https://github.com/kelaocai/tiantan/releases/tag/v1.0.0) · [模型许可 · CC BY 4.0](LICENSE-CONTENT.md)
+[版本说明与校验值](https://github.com/kelaocai/tiantan/releases/tag/v1.0.0) · [该版本模型许可](https://github.com/kelaocai/tiantan/blob/v1.0.0/LICENSE-CONTENT.md)
 
 ## 在电脑上试一试
 
@@ -185,6 +185,6 @@ python3 tt.py demo
 
 [改字幕与剪辑](docs/EDITING.md) · [在 Blender 里调整机位](docs/SCENE.md#在-blender-中调整机位) · [核对史料](docs/EVIDENCE.md) · [参与共建](CONTRIBUTING.md)
 
-开源工程包含建模代码、镜头和文稿，对应 **10 分钟版（20 章、91 镜）**。完整成片、配音、配乐、字体文件及第三方原图未随仓库发布。部分施工过程依据史料推演。
+公开工程包含建模代码、镜头和文稿，对应 **10 分钟版（20 章、91 镜）**。完整成片、配音、配乐、字体文件及第三方原图未随仓库发布。部分施工过程依据史料推演。
 
-制作方法受 Krish Nerkar 的 [sagrada-familia](https://github.com/krishnerkar/sagrada-familia) 启发。代码采用 [MIT](LICENSE)，原创图形和文字采用 [CC BY 4.0](LICENSE-CONTENT.md)。[使用范围及致谢](NOTICE.md)
+制作方法受 Krish Nerkar 的 [sagrada-familia](https://github.com/krishnerkar/sagrada-familia) 启发。非商业研究、学术活动和个人非商业自用免费。直接商用或修改后商用均须事先[联系作者](https://github.com/kelaocai/tiantan/issues)协商并取得[书面版权授权](LICENSE)。[使用范围及致谢](NOTICE.md)

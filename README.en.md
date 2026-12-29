@@ -2,7 +2,7 @@
 
 [Gujian toolkit](README.md) · [Explore the hall in 3D](https://kelaocai.github.io/tiantan/explore/?lang=en) · [Open research](research/README.md)
 
-**Build Beijing’s Hall of Prayer for Good Harvests from the ground up with Python and Blender.** This open-source 3D documentary gives you the code, models and all 91 shots so you can reshoot a scene or make your own cut. [简体中文](README.zh-CN.md#film)
+**Build Beijing’s Hall of Prayer for Good Harvests from the ground up with Python and Blender.** This 3D documentary gives you the code, models and all 91 shots so you can reshoot a scene or make your own cut. [简体中文](README.zh-CN.md#film)
 
 [![A 3D view from the north-east, past the water-stained stone terrace and vermilion doors to the three tiers of blue tiles. Open the 6000 × 4000 render.](docs/daylight/images/marble-B.webp)](docs/daylight/full/marble.webp?raw=true)
 
@@ -51,7 +51,7 @@ Want to come back for another shot? **Star** this repository to save it. Spot a 
 | [Lightweight GLB](https://github.com/kelaocai/tiantan/releases/download/v1.0.0/Tiantan-Lite-v1.0.0.glb) | 28.6 MB | Static temple complex for viewers supporting `EXT_mesh_gpu_instancing`. |
 | [Component kit](https://github.com/kelaocai/tiantan/releases/download/v1.0.0/Tiantan-Components-v1.0.0.zip) | 314 MB | 10 independent Blender files, from one bracket set to the Hall of Prayer. |
 
-[Release notes and checksums](https://github.com/kelaocai/tiantan/releases/tag/v1.0.0) · [Model licence · CC BY 4.0](LICENSE-CONTENT.en.md)
+[Release notes and checksums](https://github.com/kelaocai/tiantan/releases/tag/v1.0.0) · [License for that release](https://github.com/kelaocai/tiantan/blob/v1.0.0/LICENSE-CONTENT.en.md)
 
 ## Try it on your computer
 
@@ -100,4 +100,4 @@ Compare [the hall in 1900 and 2024](https://kelaocai.github.io/tiantan/?lang=en#
 
 The model code, shot files and scripts cover the **10-minute edition with 20 chapters and 91 shots**. The full film, narration audio, music, font files and original third-party image files are excluded. Atlas previews carry individual credits and terms. Some construction sequences are interpretations of historical evidence.
 
-Krish Nerkar’s [sagrada-familia](https://github.com/krishnerkar/sagrada-familia) inspired the workflow. [MIT](LICENSE) covers the code and [CC BY 4.0](LICENSE-CONTENT.en.md) covers original artwork and text. [Credits and usage notes](NOTICE.en.md)
+Krish Nerkar’s [sagrada-familia](https://github.com/krishnerkar/sagrada-familia) inspired the workflow. Noncommercial research, academic activities and personal use are free. For commercial use, including modified versions, [contact the author](https://github.com/kelaocai/tiantan/issues) in advance to negotiate and obtain [written copyright permission](LICENSE). [Credits and usage notes](NOTICE.en.md)

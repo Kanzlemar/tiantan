@@ -4,12 +4,14 @@
 
 [Home](README.md) / [Code licence](LICENSE) / [Content licence](LICENSE-CONTENT.en.md) / [Sources](docs/SOURCES.en.md)
 
+Noncommercial research, academic activities and personal use are free. For commercial use, including modified versions, [contact the author](https://github.com/kelaocai/tiantan/issues) in advance to negotiate and obtain [written copyright permission](LICENSE).
+
 ## What the repository includes
 
 | Material | Terms |
 |---|---|
-| Python, Objective-C++, Metal, scripts, web code and tests | MIT |
-| Original illustrations and text, model forms, motifs, camera design, colour tables and sample images | CC BY 4.0 |
+| Python, Objective-C++, Metal, scripts, web code and tests | [Project license](LICENSE) |
+| Original illustrations and text, model forms, motifs, camera design, colour tables and sample images | [Project license](LICENSE) |
 | [Quanxu Technology logo](https://cdn.common.cblink.net/cblink/common/quanxu_logo.png) in the assembly studio | Rights retained by Quanxu Technology |
 | Third-party previews in the [visual atlas](docs/atlas/README.en.md) | Individual credits and terms on each plate |
 | Titles, short quotations, references and factual data | Existing rights status |
@@ -21,7 +23,7 @@ Krish Nerkar’s [sagrada-familia](https://github.com/krishnerkar/sagrada-famili
 
 ## Gujian and the assembly viewer
 
-The [assembly loop](examples/assembly.mp4), its WebP preview and the [viewer](docs/explore/index.html) use the project's own geometry, procedural textures and new camera work. The film-derived bracket asset in `gujian/bracket.json.gz` and the three web models are covered by [CC BY 4.0](LICENSE-CONTENT.en.md). They retain the original design credit. The pavilion is a new design exercise. The simplified finishes, bracket recipes, vertical separation and three-colour study are teaching aids.
+The [assembly loop](examples/assembly.mp4), its WebP preview and the [viewer](docs/explore/index.html) use the project's own geometry, procedural textures and new camera work. The film-derived bracket asset in `gujian/bracket.json.gz` and the three web models are covered by [Project license](LICENSE-CONTENT.en.md). They retain the original design credit. The pavilion is a new design exercise. The simplified finishes, bracket recipes, vertical separation and three-colour study are teaching aids.
 
 The pinned [Three.js licence](docs/explore/THREE.txt) also applies to OrbitControls and GLTFLoader. Its copyright notice is embedded in `three.min.js` and travels with each standalone HTML viewer. The [Cinematic City Blender](https://github.com/Prithvi-Web/cinematic-city-blender) project informed the presentation of a procedural scene through a short camera move.
 
@@ -35,11 +37,11 @@ The [24-second reconstruction](https://kelaocai.github.io/tiantan/assemble/?lang
 
 The [roof construction clip](examples/roof.mp4) comes from the 11-minute mobile edition of *Building the Temple of Heaven · Timber, Stone and Light*, produced by Wu Kelin (吴坷麟) with technical support from RightOS (权序科技). It retains shots 52–59, subtitles, references and the RightOS mark. All audio tracks were removed. The excerpt covers 05:27–06:21, or 1,296 frames. The [homepage animation](docs/images/roof.webp) uses reduced, accelerated images from shots 56 and 57.
 
-Original art and text in both excerpts retain [CC BY 4.0](LICENSE-CONTENT.en.md). Owners retain their rights to the RightOS trademark, quotations and other material. The linked film’s narration and score are outside the repository licence.
+Original art and text in both excerpts retain [Project license](LICENSE-CONTENT.en.md). Owners retain their rights to the RightOS trademark, quotations and other material. The linked film’s narration and score are outside the repository licence.
 
 ## Still renders of the Hall of Prayer
 
-The two [light and material comparisons](docs/daylight/README.en.md) and the lattice door still are renders by Wu Kelin and the *Building the Temple of Heaven* project. The original artwork and text are shared under [CC BY 4.0](LICENSE-CONTENT.en.md). The published views omit lettering extracted from photographs. Reference images retain their individual credits and terms in the [visual atlas](docs/atlas/README.en.md).
+The two [light and material comparisons](docs/daylight/README.en.md) and the lattice door still are renders by Wu Kelin and the *Building the Temple of Heaven* project. The original artwork and text are shared under [Project license](LICENSE-CONTENT.en.md). The published views omit lettering extracted from photographs. Reference images retain their individual credits and terms in the [visual atlas](docs/atlas/README.en.md).
 
 - [Poly Haven · CC0](https://polyhaven.com/license) supplied [Kloofendal 48d Partly Cloudy](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky) by Greg Zaal with sky edits by Jarod Guest, and [Kloofendal 28d Misty](https://polyhaven.com/a/kloofendal_28d_misty_puresky) photographed by Jenelle van Heerden and processed by Greg Zaal. Both are the 4K Pure Sky editions. [Fine Grained Wood](https://polyhaven.com/a/fine_grained_wood) is by Rob Tuytel.
 - [ambientCG · CC0](https://docs.ambientcg.com/license/) supplied Marble025, Metal042A, Metal048C and SurfaceImperfections020. See the [map inventory](tools/daylight/maps.json) for sources, resolutions and checksums.

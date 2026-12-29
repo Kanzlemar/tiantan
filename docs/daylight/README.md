@@ -80,4 +80,4 @@ blender -b --factory-startup --offline-mode --disable-autoexec --python-exit-cod
 
 这条命令按 1180 × 787 输出预览。我们用它和同尺寸的 96 采样研究图对读过三重檐边线、栏板分缝和云层位置。放大看檐下彩画时，建议再提高采样。网页对照图长边为 2048 像素，综合版大图保留原尺寸，两者都转为 WebP。需要 16 位 PNG 时请从源码渲染。
 
-[网页文件校验清单](manifest.json) · [素材署名与使用说明](../../NOTICE.md) · [代码 MIT](../../LICENSE) · [原创图文 CC BY 4.0](../../LICENSE-CONTENT.md)
+[网页文件校验清单](manifest.json) · [素材署名与使用说明](../../NOTICE.md) · [项目许可协议](../../LICENSE) · [原创图文商用须事先授权](../../LICENSE-CONTENT.md)

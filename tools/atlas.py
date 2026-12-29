@@ -132,10 +132,10 @@ def md(data, language):
             "Unzip the download and open `index.html` offline. Filter by subject, ID or keyword. Pick Compare on two plates, click to zoom and drag to pan."),
         " · ".join(f"[{t['label'][language]}](#group-{t['id']})" for t in data["topics"]),
         "## " + txt("图版使用与共建", "Rights and contributions"),
-        txt(f"网页和构建脚本采用 [MIT]({REPO}/blob/main/LICENSE)，原创考据文字采用 [CC BY 4.0]({REPO}/blob/main/LICENSE-CONTENT.md)。"
+        txt(f"网页、构建脚本和原创考据文字适用[项目许可协议]({REPO}/blob/main/LICENSE)。"
             "每幅第三方图像以条目列出的原许可或来源页权利标记为准。图版由原图按比例缩小或转码为 WebP，另有 A01 裁自 E125。"
             "封面并排图随视窗取景，点开查看完整画面。相同方式共享的图版沿用其原许可。原始图像和文章的其他内容请回来源页核对。",
-            f"[MIT]({REPO}/blob/main/LICENSE) covers the site code. The original commentary uses [CC BY 4.0]({REPO}/blob/main/LICENSE-CONTENT.en.md). "
+            f"The [project license]({REPO}/blob/main/LICENSE) covers site code and original commentary. "
             "Third-party pictures retain the individual terms or rights marks below. The previews were resized or encoded as WebP. A01 was cropped from E125. "
             "The cover pair fits the viewport. Open it to see both complete frames. ShareAlike previews remain under the same individual licences. Consult each source for originals and other material."),
         txt("尺寸为本次查阅文件的像素，期刊截图与局部图按所查范围记。照片用于辨认形态，不能直接给出测绘尺寸。"
@@ -188,14 +188,10 @@ def build(check_only=False):
             "Tiantan / 祈年殿图像考据\n"
             "© 2026 kelaocai and the Tiantan contributors\n"
             + REPO + "\n\n"
-            "原创考据文字 / Original notes — CC BY 4.0\n"
-            "https://creativecommons.org/licenses/by/4.0/\n\n"
-            "原创纹样画稿与建模示例 / Original drawings and render studies — CC BY 4.0\n"
-            "https://creativecommons.org/licenses/by/4.0/\n"
             "见 motifs/README.md 和 motifs/README.en.md。 / See the motif guide for credits.\n\n"
             "图版各有许可及署名，见 README.md 与 catalog.json。\n"
             "See README.en.md and catalog.json for image credits, changes and individual terms.\n\n"
-            "网页程序 / Reader software\n\n"
+            "网页程序、原创文字、画稿及建模示例 / Reader software, original notes, drawings and render studies\n\n"
             + (ROOT / "LICENSE").read_text(encoding="utf-8")
         ),
     }

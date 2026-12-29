@@ -92,7 +92,7 @@ def pack(build):
         image.save(texture, "JPEG", quality=92, subsampling=0)
     package = dict(
         version=1,
-        copyright="kelaocai and the Tiantan contributors · CC BY 4.0",
+        copyright="kelaocai and the Tiantan contributors · Tiantan Project License 1.0",
         pieces=pieces,
         finishes=materials,
         paint=base64.b64encode(texture.getvalue()).decode("ascii"),

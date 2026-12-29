@@ -108,4 +108,4 @@ The [National Library of China’s overview](<https://www.nlc.cn/nmcb/gcjpdz/ysl
 
 ## Contribute a correction
 
-Give a source, page or shelfmark, date, location and the claim it affects. For dimensions, add original units, the ruler and both endpoints. Well beams, short posts and concealed joints still need labels, sections or component records. Cite restricted items without uploading them. Our commentary is available under CC BY 4.0. The new archive plates and press photographs remain at their sources. Check reuse terms with the respective institutions.
+Give a source, page or shelfmark, date, location and the claim it affects. For dimensions, add original units, the ruler and both endpoints. Well beams, short posts and concealed joints still need labels, sections or component records. Cite restricted items without uploading them. Our commentary is available under the [project license](LICENSE.txt). The new archive plates and press photographs remain at their sources. Check reuse terms with the respective institutions.

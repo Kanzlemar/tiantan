@@ -82,4 +82,4 @@ blender -b --factory-startup --offline-mode --disable-autoexec --python-exit-cod
 
 This gives you a preview at 1180 × 787. We used this setup to check the roof edges, balustrade joints and cloud positions against a 96-sample reference of the same size. Raise the sample count for a closer look at the painted beams. The viewer uses WebP with a 2048-pixel long edge for comparisons and native dimensions for the combined views. Render from source for 16-bit PNGs.
 
-[Image checksums](manifest.json) · [Credits](../../NOTICE.en.md) · [Code under MIT](../../LICENSE) · [Original text and artwork under CC BY 4.0](../../LICENSE-CONTENT.en.md)
+[Image checksums](manifest.json) · [Credits](../../NOTICE.en.md) · [Project license](../../LICENSE) · [Use of original text and artwork](../../LICENSE-CONTENT.en.md)
