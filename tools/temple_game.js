@@ -448,6 +448,10 @@
       el.setAttribute('aria-pressed', String(unit === selected));
       el.draggable = !unit.installed;
       el.ondragstart = e => {
+        box.querySelector('.selected')?.classList.remove('selected');
+        box.querySelector('[aria-pressed=true]')?.setAttribute('aria-pressed', 'false');
+        el.classList.add('selected');
+        el.setAttribute('aria-pressed', 'true');
         selected = unit;
         e.dataTransfer.setData('text/plain', String(unit.index));
         e.dataTransfer.effectAllowed = 'copy';
