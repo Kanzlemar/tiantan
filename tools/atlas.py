@@ -152,6 +152,13 @@ def md(data, language):
         lines += [f'<a id="group-{group}"></a>', "## " + t["label"][language]]
         if group == "zumbrun":
             lines.append(txt(
+                "画册先带人走进天坛，再让人看见祭典怎样使用这些建筑。Z04–Z10 从祈年殿正面转到殿内，抬头看藻井，再退到园中看三重檐。"
+                "Z11–Z21 依次拍皇穹宇、圜丘和斋宫。到了 Z22–Z29，画面里出现祭服、祭案、乐队和离坛队伍。"
+                "最后一幅 Z30 又回到空坛。把它和 Z25、Z28 放在一起看，就能把队伍走过的石阶放回整座圜丘里。",
+                "The album moves from architecture to ritual. Z04–Z10 take us inside the Hall of Prayer, up to its ceiling and back outside to its three roofs. "
+                "Z11–Z21 follow the Imperial Vault, Circular Mound and Hall of Abstinence. Z22–Z29 show ceremonial dress, offerings, musicians and departing processions. "
+                "The final view, Z30, returns to the empty mound. Compare it with Z25 and Z28 to place the processions within the terraces."))
+            lines.append(txt(
                 "Z01–Z32 按 PDF 页序排列，Z04–Z30 为 27 幅照片。约 1914 年为画册估年。Z03 将祭典印作 1913 年，"
                 "[书格](https://www.shuge.org/view/temple_of_heaven/)考订为 1914 年。"
                 "[加州大学藏本目录](https://catalog.hathitrust.org/Record/101745333) · [对照祈年殿天花](" + url + "#Z06+I007)",

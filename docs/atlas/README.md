@@ -746,6 +746,8 @@ Attributed to Lai Afong · Cornell University Library, 2527150 · [北京城天�
 
 ## 詹布鲁恩《天坛》
 
+画册先带人走进天坛，再让人看见祭典怎样使用这些建筑。Z04–Z10 从祈年殿正面转到殿内，抬头看藻井，再退到园中看三重檐。Z11–Z21 依次拍皇穹宇、圜丘和斋宫。到了 Z22–Z29，画面里出现祭服、祭案、乐队和离坛队伍。最后一幅 Z30 又回到空坛。把它和 Z25、Z28 放在一起看，就能把队伍走过的石阶放回整座圜丘里。
+
 Z01–Z32 按 PDF 页序排列，Z04–Z30 为 27 幅照片。约 1914 年为画册估年。Z03 将祭典印作 1913 年，[书格](https://www.shuge.org/view/temple_of_heaven/)考订为 1914 年。[加州大学藏本目录](https://catalog.hathitrust.org/Record/101745333) · [对照祈年殿天花](https://kelaocai.github.io/tiantan/?lang=zh#Z06+I007)
 
 ### Z01　封面 · 祈年殿与御路
@@ -782,7 +784,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z04 · 天坛入口](thumbs/Z04.webp)](images/Z04.webp)
 
-《天坛》第 1 幅（PDF 第 4 页）。保留原页英文图题。
+《天坛》第 1 幅（PDF 第 4 页）。树冠下的横墙把视线引向中央门洞。画册从这里开始，先让人看到进入坛域的门。
 
 [Z04 · 天坛入口](https://kelaocai.github.io/tiantan/?lang=zh#Z04) · 4114 × 3469 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -792,7 +794,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z05 · 祈年殿正面 · 御路与三层坛台](thumbs/Z05.webp)](images/Z05.webp)
 
-《天坛》第 2 幅（PDF 第 5 页）。沿御路往上看，逐层辨认栏杆转折与檐口。透视照片不能直接量出台阶高度。
+《天坛》第 2 幅（PDF 第 5 页）。沿正中的御路向上看，三层石栏逐级收进，殿顶三重檐也向上收拢。透视会改变比例，不能据此量出台阶高度。
 
 [Z05 · 祈年殿正面 · 御路与三层坛台](https://kelaocai.github.io/tiantan/?lang=zh#Z05) · 4063 × 3468 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -802,7 +804,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z06 · 祈年殿天花 · 藻井与井格](thumbs/Z06.webp)](images/Z06.webp)
 
-《天坛》第 3 幅（PDF 第 6 页）。原题明确写有祈年殿。由藻井向外追踪井格与柱头的关系，与 I007 对看。
+《天坛》第 3 幅（PDF 第 6 页）。原题明确写有祈年殿。从中央藻井向外看，井格一圈圈展开，直至柱头。可与 I007 对照井口和柱列的位置。
 
 [Z06 · 祈年殿天花 · 藻井与井格](https://kelaocai.github.io/tiantan/?lang=zh#Z06) · 3464 × 4019 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -812,7 +814,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z07 · 祈年殿内 · 宝座屏风与柱列](thumbs/Z07.webp)](images/Z07.webp)
 
-《天坛》第 4 幅（PDF 第 7 页）。看屏风上方横向构件与前后柱列的遮挡关系。
+《天坛》第 4 幅（PDF 第 7 页）。屏风前有踏步，两侧高柱向上接入梁架。把视线从宝座移到柱头，就能接上 Z06 的仰视角度。
 
 [Z07 · 祈年殿内 · 宝座屏风与柱列](https://kelaocai.github.io/tiantan/?lang=zh#Z07) · 3457 × 4035 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -822,7 +824,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z08 · 从园中望祈年殿](thumbs/Z08.webp)](images/Z08.webp)
 
-《天坛》第 5 幅（PDF 第 8 页）。保留原页英文图题。
+《天坛》第 5 幅（PDF 第 8 页）。近处的墙和树枝遮住了坛台，远处仍能辨认层层挑出的屋檐。画面保留了从园中接近祈年殿时的视野。
 
 [Z08 · 从园中望祈年殿](https://kelaocai.github.io/tiantan/?lang=zh#Z08) · 3454 × 4015 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -832,7 +834,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z09 · 长廊 · 梁架与开间](thumbs/Z09.webp)](images/Z09.webp)
 
-《天坛》第 6 幅（PDF 第 9 页）。保留原页英文图题。
+《天坛》第 6 幅（PDF 第 9 页）。从拱门望进去，横梁一道接一道地向远处排开。留意同一组梁柱如何重复，形成连续的廊道。
 
 [Z09 · 长廊 · 梁架与开间](https://kelaocai.github.io/tiantan/?lang=zh#Z09) · 3452 × 4023 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -842,7 +844,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z10 · 自西望祈年殿](thumbs/Z10.webp)](images/Z10.webp)
 
-《天坛》第 7 幅（PDF 第 10 页）。墙头遮住台基，三重檐的出挑仍可与正面照对读。
+《天坛》第 7 幅（PDF 第 10 页）。从西侧看，墙头遮住了殿身下部。与 Z05 正面照并看，能分清哪些轮廓属于屋檐，哪些属于坛台。
 
 [Z10 · 自西望祈年殿](https://kelaocai.github.io/tiantan/?lang=zh#Z10) · 3461 × 4025 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -852,7 +854,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z11 · 门洞中望皇穹宇](thumbs/Z11.webp)](images/Z11.webp)
 
-《天坛》第 8 幅（PDF 第 11 页）。门洞框出单檐圆殿，可与 Z13 正面对照。
+《天坛》第 8 幅（PDF 第 11 页）。门洞框出皇穹宇的单檐圆顶。与 Z10 并看，同样是墙后露出的圆殿，屋檐层数是辨认两座建筑的线索。
 
 [Z11 · 门洞中望皇穹宇](https://kelaocai.github.io/tiantan/?lang=zh#Z11) · 3460 × 4043 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -862,7 +864,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z12 · 皇穹宇院门](thumbs/Z12.webp)](images/Z12.webp)
 
-《天坛》第 9 幅（PDF 第 12 页）。保留原页英文图题。
+《天坛》第 9 幅（PDF 第 12 页）。院墙在门楼两侧延伸，三个入口并列。对照下一幅，可以把进入院落的门与院内的圆殿区分开。
 
 [Z12 · 皇穹宇院门](https://kelaocai.github.io/tiantan/?lang=zh#Z12) · 4080 × 3460 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -872,7 +874,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z13 · 皇穹宇正面与踏跺](thumbs/Z13.webp)](images/Z13.webp)
 
-《天坛》第 10 幅（PDF 第 13 页）。保留原页英文图题。
+《天坛》第 10 幅（PDF 第 13 页）。正面的台阶通向皇穹宇，石栏沿台边环绕。近处建筑的檐角也入了画，能看出圆殿与侧面建筑的前后位置。
 
 [Z13 · 皇穹宇正面与踏跺](https://kelaocai.github.io/tiantan/?lang=zh#Z13) · 4072 × 3465 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -882,7 +884,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z14 · 石坛栏板与望柱](thumbs/Z14.webp)](images/Z14.webp)
 
-《天坛》第 11 幅（PDF 第 14 页）。保留原页英文图题。
+《天坛》第 11 幅（PDF 第 14 页）。近处可见望柱、栏板和柱脚处伸出的石雕。顺着栏杆看向远端，能辨认一段段石栏如何衔接。
 
 [Z14 · 石坛栏板与望柱](https://kelaocai.github.io/tiantan/?lang=zh#Z14) · 4093 × 3463 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -892,7 +894,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z15 · 自北接近圜丘](thumbs/Z15.webp)](images/Z15.webp)
 
-《天坛》第 12 幅（PDF 第 15 页）。保留原页英文图题。
+《天坛》第 12 幅（PDF 第 15 页）。从北面接近圜丘，石门沿道路前后排列。透过居中的门洞可以继续望向坛台。
 
 [Z15 · 自北接近圜丘](https://kelaocai.github.io/tiantan/?lang=zh#Z15) · 4067 × 3467 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -902,7 +904,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z16 · 月下圜丘](thumbs/Z16.webp)](images/Z16.webp)
 
-《天坛》第 13 幅（PDF 第 16 页）。保留原页英文图题。
+《天坛》第 13 幅（PDF 第 16 页）。原题称“月下圜丘”。暗色天空衬出一排排白石望柱，远看仍能分清坛台的层次。
 
 [Z16 · 月下圜丘](https://kelaocai.github.io/tiantan/?lang=zh#Z16) · 4082 × 3465 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -912,7 +914,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z17 · 斋宫入口与桥](thumbs/Z17.webp)](images/Z17.webp)
 
-《天坛》第 14 幅（PDF 第 17 页）。保留原页英文图题。
+《天坛》第 14 幅（PDF 第 17 页）。前景门洞、石桥和对面正门在一条线上。桥面中间的浅色石道把视线引向正中的入口。
 
 [Z17 · 斋宫入口与桥](https://kelaocai.github.io/tiantan/?lang=zh#Z17) · 3467 × 4081 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -922,7 +924,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z18 · 斋宫殿宇](thumbs/Z18.webp)](images/Z18.webp)
 
-《天坛》第 15 幅（PDF 第 18 页）。保留原页英文图题。
+《天坛》第 15 幅（PDF 第 18 页）。斜向拍摄把正面门窗和侧墙同时收入画面。殿前石栏与成排盆栽标出了台基和庭院的分界。
 
 [Z18 · 斋宫殿宇](https://kelaocai.github.io/tiantan/?lang=zh#Z18) · 4083 × 3464 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -932,7 +934,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z19 · 斋宫旧置宝座](thumbs/Z19.webp)](images/Z19.webp)
 
-《天坛》第 16 幅（PDF 第 19 页）。保留原页英文图题。
+《天坛》第 16 幅（PDF 第 19 页）。“钦若昊天”匾下，宝座居中，屏风在后，两侧陈设相对。原题说宝座曾置于斋宫，拍摄地点仍需另证。
 
 [Z19 · 斋宫旧置宝座](https://kelaocai.github.io/tiantan/?lang=zh#Z19) · 3466 × 4094 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -942,7 +944,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z20 · 从斋宫向东望](thumbs/Z20.webp)](images/Z20.webp)
 
-《天坛》第 17 幅（PDF 第 20 页）。保留原页英文图题。
+《天坛》第 17 幅（PDF 第 20 页）。从斋宫向东看，近处是石栏和小亭，远处屋顶越过院墙。可以用墙头作参照，分辨庭院里的远近层次。
 
 [Z20 · 从斋宫向东望](https://kelaocai.github.io/tiantan/?lang=zh#Z20) · 4079 × 3467 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -952,7 +954,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z21 · 更衣处入口](thumbs/Z21.webp)](images/Z21.webp)
 
-《天坛》第 18 幅（PDF 第 21 页）。保留原页英文图题。
+《天坛》第 18 幅（PDF 第 21 页）。石路尽头是一座嵌在墙中的小门。原题将它指认为更衣处入口，下一幅随即转向身着祭服的人。
 
 [Z21 · 更衣处入口](https://kelaocai.github.io/tiantan/?lang=zh#Z21) · 4081 × 3459 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -962,7 +964,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z22 · 袁世凯身着祭服](thumbs/Z22.webp)](images/Z22.webp)
 
-《天坛》第 19 幅（PDF 第 22 页）。祭典年份见 Z03。
+《天坛》第 19 幅（PDF 第 22 页）。原题指明袁世凯身着祭服。近处可看冠帽和衣袖上的圆纹，后排还能看到穿制服的人。祭典年份见 Z03。
 
 [Z22 · 袁世凯身着祭服](https://kelaocai.github.io/tiantan/?lang=zh#Z22) · 3466 × 4082 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -972,7 +974,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z23 · 祭牛](thumbs/Z23.webp)](images/Z23.webp)
 
-《天坛》第 20 幅（PDF 第 23 页）。祭典年份见 Z03。
+《天坛》第 20 幅（PDF 第 23 页）。祭牛置于架上，旁边是覆布的案桌和高灯。可与 Z24 对照，辨认祭品、器具和人员各在什么位置。
 
 [Z23 · 祭牛](https://kelaocai.github.io/tiantan/?lang=zh#Z23) · 4087 × 3468 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -982,7 +984,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z24 · 助祭人员](thumbs/Z24.webp)](images/Z24.webp)
 
-《天坛》第 21 幅（PDF 第 24 页）。祭典年份见 Z03。
+《天坛》第 21 幅（PDF 第 24 页）。几位助祭人员围在覆布的案桌旁，有人俯身朝向案面。画面记录了坛上如何围绕祭案站位。
 
 [Z24 · 助祭人员](https://kelaocai.github.io/tiantan/?lang=zh#Z24) · 4126 × 3480 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -992,7 +994,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z25 · 神牌离坛](thumbs/Z25.webp)](images/Z25.webp)
 
-《天坛》第 22 幅（PDF 第 25 页）。祭典年份见 Z03。
+《天坛》第 22 幅（PDF 第 25 页）。原题记为神牌离坛。队伍沿石阶向下，台阶两侧仍有人列立。与 Z28 对照，可见同一通道在不同环节的使用。
 
 [Z25 · 神牌离坛](https://kelaocai.github.io/tiantan/?lang=zh#Z25) · 3485 × 4119 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -1002,7 +1004,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z26 · 鼓、锣与钟](thumbs/Z26.webp)](images/Z26.webp)
 
-《天坛》第 23 幅（PDF 第 26 页）。祭典年份见 Z03。
+《天坛》第 23 幅（PDF 第 26 页）。大鼓悬在架上，乐工立在旁边。人的身高给出了鼓身大小的直观参照，原题还列出锣和钟。
 
 [Z26 · 鼓、锣与钟](https://kelaocai.github.io/tiantan/?lang=zh#Z26) · 3486 × 4101 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -1012,7 +1014,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z27 · 笛手与歌者](thumbs/Z27.webp)](images/Z27.webp)
 
-《天坛》第 24 幅（PDF 第 27 页）。祭典年份见 Z03。
+《天坛》第 24 幅（PDF 第 27 页）。原题称这组人为笛手与歌者。乐工并排站立，身后竖起长杆。与 Z26 合看，可分辨祭典乐队的不同分工。
 
 [Z27 · 笛手与歌者](https://kelaocai.github.io/tiantan/?lang=zh#Z27) · 4124 × 3495 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -1022,7 +1024,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z28 · 祭毕袁世凯离坛](thumbs/Z28.webp)](images/Z28.webp)
 
-《天坛》第 25 幅（PDF 第 28 页）。祭典年份见 Z03。
+《天坛》第 25 幅（PDF 第 28 页）。原题记为祭毕袁世凯离坛。对照 Z25，两幅石阶和高灯位置相近，走下来的队伍已经换了。
 
 [Z28 · 祭毕袁世凯离坛](https://kelaocai.github.io/tiantan/?lang=zh#Z28) · 3500 × 4090 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -1032,7 +1034,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z29 · 身着祭服的官员](thumbs/Z29.webp)](images/Z29.webp)
 
-《天坛》第 26 幅（PDF 第 29 页）。祭典年份见 Z03。
+《天坛》第 26 幅（PDF 第 29 页）。单人全身照把冠帽、衣袖圆纹、腰带和下摆都拍了下来。可回看 Z22，比较队列中较难看清的服饰细节。
 
 [Z29 · 身着祭服的官员](https://kelaocai.github.io/tiantan/?lang=zh#Z29) · 3492 × 4099 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -1042,7 +1044,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z30 · 圜丘北望](thumbs/Z30.webp)](images/Z30.webp)
 
-《天坛》第 27 幅（PDF 第 30 页）。按原题向北看，与从北侧接近圜丘的 Z15 反向对读。
+《天坛》第 27 幅（PDF 第 30 页）。镜头回到空旷的圜丘。中央石阶贯穿层层环栏，正是前面队伍上下坛台所用的这类通道。可与 Z15 反向对读。
 
 [Z30 · 圜丘北望](https://kelaocai.github.io/tiantan/?lang=zh#Z30) · 4095 × 3489 px · [查出处](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
