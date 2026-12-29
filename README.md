@@ -6,7 +6,9 @@
 
 **[祈年殿纹样考据](https://kelaocai.github.io/tiantan/motifs/?lang=zh)** · [阅读逐条判读和出处](motifs/README.md)
 
-从 [1900 年和 2024 年的正面照](https://kelaocai.github.io/tiantan/?lang=zh#A02+E119)看起，或放大[龙凤出水](https://kelaocai.github.io/tiantan/?lang=zh#F127+F124)和[柱身金纹](https://kelaocai.github.io/tiantan/?lang=zh#I006+I008)。这里有 111 条考据，来自 82 个页面。39 张附图可直接打开，其余条目请到来源页看图。同底片、局部与连拍分开编号，编号数量不能当作独立证据数。
+**[光绪祈年殿重建 · 图档考据补编](QING-REBUILD.md)**（殿外三级、工程册、会典图和派验谕旨）
+
+从 [1900 年和 2024 年的正面照](https://kelaocai.github.io/tiantan/?lang=zh#A02+E119)看起，或放大[龙凤出水](https://kelaocai.github.io/tiantan/?lang=zh#F127+F124)和[柱身金纹](https://kelaocai.github.io/tiantan/?lang=zh#I006+I008)。这里有 112 条考据，来自 82 个页面。39 张附图可直接打开，其余条目请到来源页看图。同底片、局部与连拍分开编号，编号数量不能当作独立证据数。
 
 解压后双击 `index.html` 即可离线看图。可按部位、编号或关键词筛选，点两张图的「对照」并排查看。点击可放大，拖动可检查局部。
 
@@ -603,6 +605,10 @@ Vmenkov · [VM Temple of Heaven - Hall of Prayer for Good Harvests - stairs 4558
 **[M04 · 柱头三视图及勾嘴大样](https://kelaocai.github.io/tiantan/?lang=zh#M04) · 940 × 639 px · [查出处](https://www.sohu.com/a/1006959531_121124715)**
 
 三层柱头主题和顶部回纹，分别对照三组勾嘴侧面、顶面。栏柱形制还须比对 S02、S03。
+
+**[M05 · 光绪重建 · 《天坛补修工程做法册》首页](https://kelaocai.github.io/tiantan/?lang=zh#M05) · 568 × 871 px · [查出处](https://www.sohu.com/a/1006959531_121124715)**
+
+曹鹏《天坛》节录图十八。图注标为国家图书馆藏，档号待核。在「内里」之前，下、中、上檐斗口依次读作三、四、四寸。可查 QN-004 逐层校读。未见整册和所传 1894 年设计图，不能据此给实物定尺寸。
 
 **[P19 · 垂直航拍 · 吉正／龙脉航拍](https://kelaocai.github.io/tiantan/?lang=zh#P19) · 792 × 1161 px · [查出处](https://www.thepaper.cn/newsDetail_forward_6948987)**
 
