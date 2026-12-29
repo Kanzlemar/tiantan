@@ -128,6 +128,7 @@
     error = [zh, en];
     $('loading').textContent = error[lang];
     $('loading').hidden = false;
+    $('loading').classList.add('failed');
     for (const el of controls) if (el.id !== 'retryBtn') el.disabled = true;
     $('retryBtn').hidden = false;
   };
@@ -686,6 +687,7 @@
     error = null;
     for (const el of controls) el.disabled = false;
     $('loading').hidden = true;
+    $('loading').classList.remove('failed');
     $('retryBtn').hidden = true;
     refresh();
   });

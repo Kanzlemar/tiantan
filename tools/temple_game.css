@@ -60,6 +60,7 @@ h1 {font: 500 clamp(23px,2.55vw,40px)/1.18 Georgia,"Songti SC",serif; letter-spa
 .hint {pointer-events: none; z-index: 1; bottom: calc(var(--strip) + 18px); left: 50%; transform: translateX(-50%); width: max-content; max-width: 93%; background: #102733eb; border: 1px solid #ffffff24; border-radius: 7px; padding: 9px 15px; font-size: 13px; text-align: center; color: #fff8e7}
 #toast {color: var(--gold)}
 #loading {inset: 30% 10%; display: grid; place-content: center; text-align: center; pointer-events: none}
+#loading.failed {inset: 32% 8% auto; z-index: 3; min-height: 60px; padding: 12px; background: #102733; color: #fff8e7; border: 1px solid #f9cc82; border-radius: 8px}
 #retryBtn {position: absolute; z-index: 3; top: 55%; left: 50%; transform: translateX(-50%); background: #a53b29}
 #canvas.drop-ready {outline: 4px solid #f9cc82; outline-offset: -5px; cursor: copy}
 .drag-label {position: fixed; left: 0; top: 0; background: #fbfaf6; color: #19343b; border: 2px solid #d39b46; border-radius: 7px; padding: 7px 12px; font: 600 14px TempleCJK, sans-serif; pointer-events: none; z-index: 10}
