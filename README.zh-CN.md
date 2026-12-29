@@ -1,6 +1,6 @@
 # Gujian 古建 · 用 Python 搭建中国古建筑
 
-[English](README.md) · [**在线拆解**](https://kelaocai.github.io/tiantan/explore/?lang=zh) · [搭一座亭](#搭一座亭) · [开放考据](research/README.zh-CN.md) · [工具包手册](docs/TOOLKIT.md) · [天坛原工程](#film)
+[English](README.md) · [**在线拆解**](https://kelaocai.github.io/tiantan/explore/?lang=zh) · [**图像考据**](https://kelaocai.github.io/tiantan/?lang=zh) · [搭一座亭](#搭一座亭) · [开放考据](research/README.zh-CN.md) · [工具包手册](docs/TOOLKIT.md) · [天坛原工程](#film)
 
 **三重蓝瓦，靠什么托住？** 抬起祈年殿的屋面，沿椽子往下找到一攒斗栱。把它拆成七件，再把同一组构件装进自己的建筑。
 
@@ -13,6 +13,14 @@
 **[动手拼一座祈年殿](https://kelaocai.github.io/tiantan/assemble/?lang=zh)** · [看 24 秒光绪复建短片](https://kelaocai.github.io/tiantan/assemble/?lang=zh&watch=1)
 
 从第一层坛基到鎏金宝顶，分 21 道工序装好 184 个单元。短片放到斗栱时，可以跳过去亲手装一攒。拼到上层坛面时，还能查一查，模型为什么又抬高了 52 厘米才安柱础。点 **下载离线版** 保存单个 HTML，也可以[从源码导出](docs/SCENE.md#离线祈年殿拼装游戏)。
+
+## 祈年殿图像考据
+
+**相隔 124 年，祈年殿有哪些变化？** 从左边两张正面照看起，再抬头看藻井。点击画廊进入图册，放大细节、并排对照，或按图号回查出处。
+
+[![祈年殿六宫格。左列为 1900 年与 2024 年的正面照，中列为詹布鲁恩画册中的天花与 2013 年藻井照片，右列为檐下彩画与石雕螭首。](docs/images/atlas-gallery.png)](https://kelaocai.github.io/tiantan/?lang=zh)
+
+**[打开图像考据图册 ↗](https://kelaocai.github.io/tiantan/?lang=zh)** · [对照百年正面照](https://kelaocai.github.io/tiantan/?lang=zh#A02+E119) · [对照殿内天花](https://kelaocai.github.io/tiantan/?lang=zh#Z06+I007) · [六图署名与许可](NOTICE.md#atlas-gallery)
 
 ## 搭一座亭
 

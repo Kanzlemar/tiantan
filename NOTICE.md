@@ -66,3 +66,16 @@
 声音接口默认静音。若加入本地录音或外部配乐，须在发布新作品前确认相应使用范围。片尾可由 `local/credits.json` 分别覆盖第 90 和 91 镜的 `title`、`lines` 与 `footer`。每屏最多五行，每行为两个字符串组成的数组。请保留必须的署名及授权信息。
 
 FFmpeg、Blender、OpenTimelineIO 和其他依赖由使用者按各自许可安装。衍生工程打包前检查纹理、字体、音频、历史副本、元数据和个人路径。网页校注中点击外部链接才会离开本机。
+
+<a id="atlas-gallery"></a>
+
+## 首页画廊
+
+六张照片均按画廊窗口取景，叠加图号和渐变。Z06 的年份为画册估年。各图保留原有许可，点击图号查看原题及来源。
+
+- [A02](https://kelaocai.github.io/tiantan/?lang=zh#A02) · Capt. C. E. O’Keefe · National Archives, 111-SC-75017 / National Museum of the U.S. Navy · [PD](https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_in_1900_(111-SC-75017).jpg#Licensing)
+- [E119](https://kelaocai.github.io/tiantan/?lang=zh#E119) · N509FZ · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- [Z06](https://kelaocai.github.io/tiantan/?lang=zh#Z06) · John D. Zumbrun · University of California · Shuge · [PD](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+- [I007](https://kelaocai.github.io/tiantan/?lang=zh#I007) · © Xiquinho Silva (xiquinhosilva) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+- [F119](https://kelaocai.github.io/tiantan/?lang=zh#F119) · Vmenkov · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [F127](https://kelaocai.github.io/tiantan/?lang=zh#F127) · Vmenkov · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)

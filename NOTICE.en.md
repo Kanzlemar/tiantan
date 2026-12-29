@@ -66,3 +66,16 @@ The public scene generates daylight procedurally. Lighting studies referenced [P
 Sound defaults to silence. Check permission for recordings and music before publishing a new cut. Override `title`, `lines` and `footer` separately for shots 90 and 91 in `local/credits.json`. Each card takes up to five rows, each an array of two strings. Retain required credits and licence information.
 
 Install FFmpeg, Blender, OpenTimelineIO and other dependencies under their respective licences. Before distributing a derivative project check textures, fonts, audio, historical copies, metadata and personal paths. The storyboard opens external material only when you follow a link.
+
+<a id="atlas-gallery"></a>
+
+## Homepage gallery
+
+The six photographs are cropped to fit, with plate labels and a gradient overlay. The date on Z06 refers to the album. Each plate retains its own terms. Follow its ID for the title and source.
+
+- [A02](https://kelaocai.github.io/tiantan/?lang=en#A02) · Capt. C. E. O’Keefe · National Archives, 111-SC-75017 / National Museum of the U.S. Navy · [PD](https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_in_1900_(111-SC-75017).jpg#Licensing)
+- [E119](https://kelaocai.github.io/tiantan/?lang=en#E119) · N509FZ · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- [Z06](https://kelaocai.github.io/tiantan/?lang=en#Z06) · John D. Zumbrun · University of California · Shuge · [PD](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
+- [I007](https://kelaocai.github.io/tiantan/?lang=en#I007) · © Xiquinho Silva (xiquinhosilva) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+- [F119](https://kelaocai.github.io/tiantan/?lang=en#F119) · Vmenkov · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- [F127](https://kelaocai.github.io/tiantan/?lang=en#F127) · Vmenkov · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)

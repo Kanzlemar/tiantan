@@ -1,6 +1,6 @@
 # Gujian · Chinese architecture in Python
 
-[简体中文](README.zh-CN.md) · [**Explore in 3D**](https://kelaocai.github.io/tiantan/explore/?lang=en) · [Build a pavilion](#build-a-pavilion) · [Open research](research/README.md) · [Toolkit guide](docs/TOOLKIT.en.md) · [Original film project](README.en.md)
+[简体中文](README.zh-CN.md) · [**Explore in 3D**](https://kelaocai.github.io/tiantan/explore/?lang=en) · [**Visual atlas**](https://kelaocai.github.io/tiantan/?lang=en) · [Build a pavilion](#build-a-pavilion) · [Open research](research/README.md) · [Toolkit guide](docs/TOOLKIT.en.md) · [Original film project](README.en.md)
 
 **What holds up three roofs of blue tile?** Lift the roofs off Beijing’s Hall of Prayer, follow the rafters back to a bracket set, then use the same seven pieces in a building of your own.
 
@@ -13,6 +13,14 @@ In the 3D viewer, choose **Watch 15 s** and pause anywhere. **Explore this frame
 **[Build the Hall of Prayer](https://kelaocai.github.io/tiantan/assemble/?lang=en)** · [Watch the 24-second reconstruction](https://kelaocai.github.io/tiantan/assemble/?lang=en&watch=1)
 
 Fit 184 units in 21 stages, from the first terrace to the gilded finial. Pause the film at the brackets and try fitting a set yourself. At the upper terrace, check why the model adds 52 cm before the first column base. Choose **Play offline** for a single HTML file, or [export your own](docs/SCENE.en.md#offline-hall-of-prayer-assembly-game).
+
+## The Hall of Prayer in photographs
+
+**What changed in 124 years?** Start with the two front views on the left, then look up at the ceiling. Click the gallery to zoom in, compare photographs side by side or trace a plate to its source.
+
+[![Six plates showing the hall in 1900 and 2024, the ceiling in Zumbrun’s album and in 2013, painted eaves and a carved stone dragon spout.](docs/images/atlas-gallery.png)](https://kelaocai.github.io/tiantan/?lang=en)
+
+**[Open the visual atlas ↗](https://kelaocai.github.io/tiantan/?lang=en)** · [Compare the façades](https://kelaocai.github.io/tiantan/?lang=en#A02+E119) · [Compare the ceilings](https://kelaocai.github.io/tiantan/?lang=en#Z06+I007) · [Image credits and terms](NOTICE.en.md#atlas-gallery)
 
 ## Build a pavilion
 

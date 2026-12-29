@@ -63,6 +63,7 @@ Thumbs.db
 !/examples/plates/bird.mkv
 !/examples/stills/*.jpg
 !/docs/images/*.jpg
+!/docs/images/atlas-gallery.png
 
 # 手机版正片的无声节选与首页动图
 !/examples/roof.mp4
