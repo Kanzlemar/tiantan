@@ -4,7 +4,7 @@
 
 [Home](README.md) / [Code licence](LICENSE) / [Content licence](LICENSE-CONTENT.en.md) / [Sources](docs/SOURCES.en.md)
 
-Noncommercial research, academic activities and personal use are free. For commercial use, including modified versions, [contact the author](https://github.com/kelaocai/tiantan/issues) in advance to negotiate and obtain [written copyright permission](LICENSE).
+Noncommercial research, academic activities and personal use are free. For commercial use, including modified versions, contact Wu Kelin at Quanxu Technology ([kelaocai@rightos.cn](mailto:kelaocai@rightos.cn)) in advance to negotiate and obtain [written copyright permission](LICENSE).
 
 ## What the repository includes
 

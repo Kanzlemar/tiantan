@@ -187,4 +187,4 @@ python3 tt.py demo
 
 公开工程包含建模代码、镜头和文稿，对应 **10 分钟版（20 章、91 镜）**。完整成片、配音、配乐、字体文件及第三方原图未随仓库发布。部分施工过程依据史料推演。
 
-制作方法受 Krish Nerkar 的 [sagrada-familia](https://github.com/krishnerkar/sagrada-familia) 启发。非商业研究、学术活动和个人非商业自用免费。直接商用或修改后商用均须事先[联系作者](https://github.com/kelaocai/tiantan/issues)协商并取得[书面版权授权](LICENSE)。[使用范围及致谢](NOTICE.md)
+制作方法受 Krish Nerkar 的 [sagrada-familia](https://github.com/krishnerkar/sagrada-familia) 启发。非商业研究、学术活动和个人非商业自用免费。直接商用或修改后商用均须事先联系权序科技吴坷麟（[kelaocai@rightos.cn](mailto:kelaocai@rightos.cn)）协商并取得[书面版权授权](LICENSE)。[使用范围及致谢](NOTICE.md)

@@ -4,7 +4,7 @@
 
 [首页](README.zh-CN.md) / [代码许可](LICENSE) / [图形和文字许可](LICENSE-CONTENT.md) / [文献目录](docs/SOURCES.md)
 
-非商业研究、学术活动和个人非商业自用免费。直接商用或修改后商用均须事先[联系作者](https://github.com/kelaocai/tiantan/issues)协商并取得[书面版权授权](LICENSE)。
+非商业研究、学术活动和个人非商业自用免费。直接商用或修改后商用均须事先联系权序科技吴坷麟（[kelaocai@rightos.cn](mailto:kelaocai@rightos.cn)）协商并取得[书面版权授权](LICENSE)。
 
 ## 仓库中有什么
 
