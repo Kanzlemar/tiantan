@@ -1,0 +1,71 @@
+{
+  "$schema": "../schema.json",
+  "id": "QN-002",
+  "short": ["圜丘的两组数字", "Circular Mound height"],
+  "title": ["圜丘通高是 5.17 米还是 5.71 米？", "Is the Circular Mound 5.17 or 5.71 m high?"],
+  "status": "conflict",
+  "period": ["圜丘 · 乾隆改扩建后", "Circular Mound · after the Qianlong expansion"],
+  "summary": ["同一段引文给了一个总数和三个分量。把三个分量加起来，结果与总数相差 54 厘米。", "One passage gives a total and three individual heights. Adding the three leaves a discrepancy of 54 cm."],
+  "model": ["模型保留每层原数，自下而上取 1.67、1.63、1.87 米，合计 5.17 米。暂不把差值摊给某一层。这里是南面的圜丘，与北面的祈年殿分开计算。", "The model retains the three published heights, bottom to top, for a total of 5.17 m. No tier absorbs the difference. This is the southern Circular Mound, separate from the Hall of Prayer to the north."],
+  "claims": [
+    {
+      "status": "conflict",
+      "refs": ["M"],
+      "heading": ["5.71 米 · 引文通高", "5.71 m · quoted total"],
+      "text": ["李忠义《北京天坛圜丘坛建筑尺度研究》第一节引文写通高 5.71 米，分层相加却不同。注⑦指向北京市地方志编纂委员会《北京志·世界文化遗产卷·天坛志》（北京出版社，2006 年，第 30–31 页）。目前核对到转引，尚未核见原书这两页。", "The passage quoted in §1 of Li Zhongyi’s study gives 5.71 m, differing from the sum of its tiers. Note 7 cites the Temple of Heaven volume of the Beijing gazetteer (Beijing Publishing House, 2006, pp. 30–31). We checked the quotation and note. The original pages still need checking."]
+    },
+    {
+      "status": "verified",
+      "refs": ["Y", "M", "MOUND"],
+      "heading": ["5.17 米 · 分层复算", "5.17 m · sum of the tiers"],
+      "text": ["1.67 + 1.63 + 1.87 = 5.17 米。北京市公园管理中心《圜丘》也列通高 5.17 米。计算可复核，两个出处是否来自独立测量仍待查。", "1.67 + 1.63 + 1.87 = 5.17 m. The park authority also lists 5.17 m. The arithmetic is reproducible. The two accounts may share a survey."]
+    },
+    {
+      "status": "verified",
+      "refs": ["GAZETTEER", "M"],
+      "heading": ["原书检索 · 书目已核，内页待查", "Find the book · catalogue checked, pages needed"],
+      "text": ["可按《天坛志》、北京出版社、2006 年 3 月、ISBN 7200054925 检索，CiNii 书目号 BA78237930。第 30–31 页来自李文注⑦。馆藏书目只用于确认版本，无法证明书中数字。", "Search for 天坛志, Beijing Publishing House, March 2006, ISBN 7200054925, CiNii BA78237930. Pages 30–31 come from Li’s note 7. The catalogue identifies the edition and does not verify those pages."]
+    },
+    {
+      "status": "verified",
+      "refs": ["QING1"],
+      "heading": ["圜丘三成 · 旧制数值另读", "Three historical heights · keep the original units"],
+      "text": ["《钦定大清会典图（二）》扫描件 CADAL02088210 影像 19，卷一列第一至第三成各高五尺七寸、五尺二寸、五尺，合十五尺九寸。原文的古尺说明指径数。未核尺制和测量端点，不能拿旧数裁定两种现代通高。", "In vol. 1, image 19 of CADAL02088210, tiers one to three are 5 chi 7 cun, 5 chi 2 cun and 5 chi high, totalling 15 chi 9 cun. The note on the ancient ruler concerns diameters. The unit standard and endpoints need checking before comparison with either modern total."]
+    }
+  ],
+  "needs": [
+    ["请核对 2006 年版《天坛志》第 30–31 页，分别抄录通高和三层高度，注明页码及勘误。其他版本请注明版次。", "Check pp. 30–31 of the 2006 gazetteer. Report the total and each tier separately, with page numbers and any errata. Identify the edition if it differs."],
+    ["明确起止标高的圜丘测绘记录，注明是否计入铺面、垫层或其他构件。", "A measured section with both endpoints and a note on paving, bedding and any other included elements."]
+  ],
+  "plates": [],
+  "motifs": ["X.04"],
+  "shots": ["scale", "profile", "steps"],
+  "dimensions": {
+    "unit": "m",
+    "tiers": [
+      1.67,
+      1.63,
+      1.87
+    ],
+    "reported": 5.71
+  },
+  "history": [
+    {
+      "date": "2026-12-28",
+      "note": ["并列转引的总高和分层复算值，保留原片选择。", "Recorded both the quoted total and the sum. The film keeps its original dimensions."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["核实李忠义文末注⑦指向的版次和页码，保留原书待核标记。", "Located the edition and pages in Li’s note 7. The original volume still needs checking."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["核对馆藏书目和 ISBN，保留原书内页待查。", "Checked the catalogue and ISBN. The printed pages remain unverified."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["回查《会典图》卷一影印页，保留原单位，不并入米制读数。", "Checked the scan of vol. 1. Kept the historical units separate from the metric readings."]
+    }
+  ],
+  "issue": 9
+}

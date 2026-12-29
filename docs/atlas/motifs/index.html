@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f6f3ec">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>祈年殿纹样考据 · 天坛营造记</title>
+  <meta name="description" content="祈年殿的龙和凤，谁在上面？对照实拍、展开画稿和建模示例，逐条核对题材和出处。An illustrated guide to the ornament of the Hall of Prayer for Good Harvests.">
+  <meta property="og:title" content="祈年殿纹样考据 · 天坛营造记">
+  <meta property="og:description" content="从一层明间到殿顶藻井，对照实拍、展开画稿与三维研究图。">
+  <meta property="og:image" content="https://kelaocai.github.io/tiantan/motifs/studies/paint.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="motifs.css">
+</head>
+<body>
+  <header class="row space">
+    <a href="../index.html?lang=zh" id="brand" class="row"><img src="../mark.svg" alt="" width="32" height="32"><b data-z="天坛营造记" data-e="Temple of Heaven">天坛营造记</b></a>
+    <nav class="row" id="mainMenu">
+      <a id="atlas" href="../index.html?lang=zh" data-z="图像考据" data-e="Atlas"></a>
+      <a href="#directory" data-z="按部位查找" data-e="Browse"></a>
+      <a href="#papers" data-z="文献" data-e="Sources"></a>
+      <a href="https://github.com/kelaocai/tiantan/tree/main/docs/atlas/motifs" target="_blank" rel="noreferrer">GitHub ↗</a>
+      <button id="lang">English</button>
+    </nav>
+  </header>
+  <main>
+    <section class="intro">
+      <div class="row space"><h1 data-z="祈年殿纹样考据" data-e="Ornament of the Hall of Prayer">祈年殿纹样考据</h1><div id="stats" class="stats"></div></div>
+      <p data-z="把实拍、展开画稿与三维研究图放在一起。点「定位」回到原图，沿着每一处纹样查它的来历。" data-e="Compare photographs, drawings and 3D studies from Beijing’s Hall of Prayer for Good Harvests. Select Locate to find each detail in the full photograph."></p>
+    </section>
+    <noscript><a href="README.md">阅读中文图录</a> · <a href="README.en.md">Read the English guide</a></noscript>
+    <section id="study" aria-labelledby="title">
+      <div class="row space head">
+        <div class="row"><span id="no" class="num"></span><span id="label"></span><h2 id="title" aria-live="polite"></h2></div>
+        <div class="row"><button id="back" data-z="‹ 上一条" data-e="‹ Prev"></button><button id="next" data-z="下一条 ›" data-e="Next ›"></button><button id="share" data-z="分享此条" data-e="Share"></button></div>
+      </div>
+      <div class="twins">
+        <div class="card">
+          <div class="row space bar"><b id="srcName"></b><div class="row" id="srcControls"></div></div>
+          <button class="stage" id="source"></button>
+          <div class="legend" id="srcLegend"></div>
+        </div>
+        <div class="card">
+          <div class="row space bar"><b id="modelName"></b><div class="row" id="modelControls"></div></div>
+          <button class="stage" id="model"></button>
+          <div class="legend" id="modelLegend"></div>
+        </div>
+      </div>
+      <div class="twins explain">
+        <div><h3 data-z="看哪里" data-e="What to look for"></h3><p id="why"></p></div>
+        <div><h3 data-z="采用到哪一步" data-e="What the evidence supports"></h3><p id="how"></p></div>
+      </div>
+      <div id="more"><h3 data-z="照片与图版" data-e="Image sources"></h3><div id="thumbs" class="thumbs"></div></div>
+      <div id="callout" class="warn"></div>
+      <details id="cite" open><summary id="summary"></summary><div class="refs" id="refs"></div></details>
+    </section>
+    <section id="directory">
+      <div class="row space"><h2 data-z="按部位查找" data-e="Browse by location"></h2><small id="hits" role="status"></small></div>
+      <div class="row filters"><input id="search" type="search"><select id="grade"></select><button id="reset" data-z="重置" data-e="Reset"></button></div>
+      <div id="sections"></div><div id="list"></div>
+      <p id="empty" hidden data-z="没有匹配的条目。试试“明间”“西番莲”或“卷云”。" data-e="No entries found. Try phoenix, pillar or cloud."></p>
+    </section>
+    <div class="foot">
+      <h3 data-z="判读说明" data-e="How to read this guide"></h3><div id="rules"></div>
+      <p data-z="照片与书目可能同源。连拍、局部和同一报道的转载不能重复计作独立证据。照片只在原有许可允许时随图册分发，其他图版可点击出处查看。画稿与建模示例供研究对照，细纹、尺度和遮挡处含推绘。" data-e="Crops, consecutive exposures and syndicated reports may share a source. Only cleared photographs accompany the guide. Follow source links for other plates. Fine lines, dimensions and hidden faces in the studies include interpretation."></p>
+    </div>
+    <details id="papers"><summary id="paperHead"></summary><div class="refs" id="allrefs"></div></details>
+    <footer>
+      <div class="row space">
+        <div class="row"><a id="read" href="README.md" data-z="署名与共建" data-e="Credits &amp; contributions"></a><a href="notes.json" data-z="数据 JSON" data-e="JSON data"></a><a href="../tiantan-atlas.zip" id="zip" download data-z="下载两册离线版" data-e="Download both guides"></a></div>
+        <a href="#study" data-z="回到对照" data-e="Back to comparison"></a>
+      </div>
+      <p class="small">© 2026 kelaocai <span data-z="与《天坛营造记》贡献者。原创图文与建模示例采用" data-e="and the Tiantan contributors. Original notes, drawings and render studies use"></span> <a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer">CC BY 4.0</a> · <a href="../LICENSE.txt" data-z="程序许可" data-e="Software licence"></a></p>
+    </footer>
+  </main>
+  <dialog id="zoom" aria-labelledby="caption">
+    <div class="row space bar"><b id="caption"></b><div class="row"><a id="full" target="_blank" rel="noreferrer" data-z="打开文件 ↗" data-e="Open file ↗"></a><button id="zoomIn"></button><button id="close" data-z="关闭" data-e="Close"></button></div></div>
+    <div id="expand"></div>
+  </dialog>
+  <dialog id="shareDialog" aria-labelledby="shareTitle">
+    <h3 data-z="这条判读的链接" data-e="Link to this entry" id="shareTitle"></h3>
+    <input id="shareUrl" readonly aria-labelledby="shareTitle">
+    <div class="row space"><span id="copied" role="status" class="small"></span><button id="shareClose" data-z="完成" data-e="Done"></button></div>
+  </dialog>
+  <script src="../records.js"></script>
+  <script src="notes.js"></script>
+  <script src="motifs.js"></script>
+</body>
+</html>
