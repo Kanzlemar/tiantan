@@ -10,6 +10,10 @@
 
 In the 3D viewer, choose **Watch 15 s** and pause anywhere. **Explore this frame in 3D** puts you at the camera position from the film. Orbit around the exposed timber, or click a tile to see its source ID.
 
+**[Build the Hall of Prayer](https://kelaocai.github.io/tiantan/assemble/?lang=en)** · [Watch the 24-second reconstruction](https://kelaocai.github.io/tiantan/assemble/?lang=en&watch=1)
+
+Fit 184 units in 21 stages, from the first terrace to the gilded finial. Pause the film at the brackets and try fitting a set yourself. At the upper terrace, check why the model adds 52 cm before the first column base. Choose **Play offline** for a single HTML file, or [export your own](docs/SCENE.en.md#offline-hall-of-prayer-assembly-game).
+
 ## Build a pavilion
 
 From a checkout of this repository with Python 3.10 or newer, run

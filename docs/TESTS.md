@@ -40,6 +40,20 @@ playwright-cli -s=tiantan-check close
 
 确认输出中有暂停帧、指定的第 105 帧、七个不重复的原片编号和 `pavilion: OK`。检查结束后在第一个终端按 Ctrl+C 停止服务。
 
+## 检查拼装游戏和复建短片
+
+运行 `python3 -m unittest discover -s tests -p 'test_construction.py' -v`。安装 FFmpeg 后会按两档节奏分别编码，核对全部 576 帧、工序切换次数和片尾停留时间。其他检查覆盖损坏的帧校验文件、双语名称及发布目录保护。
+
+打开[线上游戏](https://kelaocai.github.io/tiantan/assemble/?lang=zh)，或用 HTTP 访问[本地暂存目录](SCENE.md#离线祈年殿拼装游戏)。浏览器测试使用独立上下文，装完 184 个单元，验证逆序拆回、短片跳至斗栱和手机布局。
+
+```sh
+playwright-cli -s=assembly-check open https://kelaocai.github.io/tiantan/assemble/ --browser=chrome
+playwright-cli -s=assembly-check run-code --filename=tools/viewer/check-game.js
+playwright-cli -s=assembly-check close
+```
+
+点 **下载离线版**，关闭网络后直接打开 HTML，复查两种语言、进度保存和许可。短片和考据链接需联网查看。
+
 ## 对照原片
 
 工具包接入时与 `131807a` 做过一次对照。在相同缓存条件下，91 镜的重建计划一致。场景、贴图、天空数据、三镜样片和字幕逐字节一致。每镜取 `frames // 2` 的中间帧，在 960 × 540 下带字重渲，91 对 PNG 全部一致。另对第 2、54、55、57、60、89 镜的第 74 帧做了六组无字对照。以上为同一台 Mac 上的抽帧检查，其余帧及其他图形设备未纳入此次对照。
