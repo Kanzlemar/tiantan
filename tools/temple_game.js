@@ -15,6 +15,7 @@
   const pageURL = (section, hash = '') => site + section + '/?lang=' + language() + hash;
   const saveKey = 'temple-game-v1';
   const pad = n => String(n).padStart(2, '0');
+  let retryOrder = null;
   let refresh = () => {};
   let error = null;
   // Cue times refer to the 24 s film. Stages are related lessons, not a claim
@@ -92,7 +93,10 @@
     }
     localize();
   };
-  $('retryBtn').onclick = () => location.reload();
+  $('retryBtn').onclick = () => {
+    if (retryOrder) history.replaceState({...history.state, templeRetry: retryOrder.slice()}, '');
+    location.reload();
+  };
   $('helpBtn').onclick = () => $('help').showModal();
   $('licenseBtn').onclick = () => $('licenses').showModal();
   $('download').hidden = !online;
@@ -243,6 +247,7 @@
 
   let current, selected, exploded = false;
   const order = [];
+  retryOrder = order;
   const answered = new Map();
   const complete = phase => phase.units.every(u => u.installed);
   function nextPhase() {
@@ -255,7 +260,9 @@
   }
   // Keep the longest valid prefix of a v1 save, including free order within a ring.
   try {
-    const data = JSON.parse(localStorage.getItem(saveKey));
+    const retry = history.state?.templeRetry;
+    if (retry) history.replaceState({...history.state, templeRetry: undefined}, '');
+    const data = retry ? {history: retry} : JSON.parse(localStorage.getItem(saveKey));
     if (Array.isArray(data?.history)) {
       for (const id of data.history) {
         const u = units[id];
