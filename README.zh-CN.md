@@ -1,6 +1,6 @@
 # Gujian 古建 · 用 Python 搭建中国古建筑
 
-[English](README.md) · [**在线拆解**](https://kelaocai.github.io/tiantan/explore/?lang=zh) · [搭一座亭](#搭一座亭) · [工具包手册](docs/TOOLKIT.md) · [天坛原工程](#film)
+[English](README.md) · [**在线拆解**](https://kelaocai.github.io/tiantan/explore/?lang=zh) · [搭一座亭](#搭一座亭) · [开放考据](research/README.zh-CN.md) · [工具包手册](docs/TOOLKIT.md) · [天坛原工程](#film)
 
 **三重蓝瓦，靠什么托住？** 抬起祈年殿的屋面，沿椽子往下找到一攒斗栱。把它拆成七件，再把同一组构件装进自己的建筑。
 
@@ -50,6 +50,32 @@ save(frame, "one-column", animate=True)
 [参数、安装点与 Blender 导出](docs/TOOLKIT.md) · [Python 接口](gujian) · [展示镜头的机位与节奏](tools/showcase/shot.json) · [验证方法](docs/TESTS.md)
 
 六角亭是可调整尺寸和简化斗栱的设计习作。独立的七件斗栱来自原片特写。工具包只检查几何对位，不能用于结构安全判断。
+
+## 边渲染，边审片
+
+第 **105** 帧，镜头钻进檐下。第 **190** 帧，三重屋面已经拉开。第一轮只渲 **14 个关键时刻**，就能看到这两个机位。再补 41 帧，便能用 3 fps 看完 15 秒的运镜。确认节奏后，继续补到 6、12、24 fps。
+
+[![祈年殿离线审片页，可查看关键帧与相邻画面变化曲线](docs/images/render-review.webp)](docs/RENDERING.md)
+
+装好 Pillow、FFmpeg 和 ffprobe 后，可以直接拿仓库里的短片试用，无需启动 Blender。
+
+```sh
+python3 -m gujian inspect examples/assembly.mp4 --showcase -o renders/review
+```
+
+打开 **`renders/review/index.html`**，选中一帧，逐帧看前后变化，或跳到对应的三维机位。[分轮渲染、断点续跑与基准帧比对](docs/RENDERING.md)
+
+## 祈年殿前的 52 厘米从哪里来？
+
+原片模型里，上层坛面离地 **5.20 米**，柱础底在 **5.72 米**。殿前三级踏跺共高 52.2 厘米，比两处标高之差多 2 毫米。实物也有这么高吗？一张标出两个端点的测绘剖面，就能帮我们核对。
+
+[![祈年殿模型剖面，标出三层坛面、5.72 米的殿坪基准及放大的三级踏跺。](docs/images/research-zh.jpg)](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-001)
+
+[复算 52 厘米](https://kelaocai.github.io/tiantan/research/?lang=zh&compare=upper.floor#QN-001) · [查看 2 毫米差值](https://kelaocai.github.io/tiantan/research/?lang=zh&compare=floor.tread#QN-001) · [叠看两版檐线](https://kelaocai.github.io/tiantan/research/?lang=zh&compare=lower#QN-003)
+
+欢迎查证[殿前的高差](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-001)、[圜丘通高的两种记载](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-002)或[一张约摄于 1945 年的天花照片拍在哪里](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-006)。可以[在照片上选一处细节](https://kelaocai.github.io/tiantan/research/?lang=zh&region=F127.7e9a0b5e7efe.1136.720.696.522#QN-005)分享给别人。原图不便公开，提供图号、页码或馆藏号也很有帮助。
+
+**[进入开放考据，整理一条线索](https://kelaocai.github.io/tiantan/research/?lang=zh)** · [六个课题与讨论](research/README.zh-CN.md) · [模型怎样使用史料](docs/EVIDENCE.md)
 
 ---
 

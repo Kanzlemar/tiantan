@@ -75,6 +75,10 @@ def blender(glb, target):
 
 
 def run(args):
+    if args.command in ("render", "inspect"):
+        from .rendering.commands import execute
+
+        return execute(args)
     if args.command == "schema":
         print(text(schema()), end="")
         return
@@ -116,6 +120,9 @@ def main(argv=None):
         prog="gujian", description="Assemble traditional Chinese timber components"
     )
     sub = p.add_subparsers(dest="command", required=True)
+    from .rendering.commands import register
+
+    register(sub)
     sub.add_parser("schema", help="Print the project JSON Schema for editors")
     new = sub.add_parser("init", help="Start a new project without overwriting files")
     new.add_argument("directory", type=Path)
@@ -142,6 +149,7 @@ def main(argv=None):
                 help="New file" if name == "export" else "Directory (default: PROJECT/out)",
             )
     try:
-        run(p.parse_args(argv))
+        if run(p.parse_args(argv)):
+            p.exit(1)
     except (ValueError, OSError, OverflowError, subprocess.CalledProcessError) as exc:
         p.error(str(exc))

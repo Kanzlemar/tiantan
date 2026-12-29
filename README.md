@@ -1,6 +1,6 @@
 # Gujian · Chinese architecture in Python
 
-[简体中文](README.zh-CN.md) · [**Explore in 3D**](https://kelaocai.github.io/tiantan/explore/?lang=en) · [Build a pavilion](#build-a-pavilion) · [Toolkit guide](docs/TOOLKIT.en.md) · [Original film project](README.en.md)
+[简体中文](README.zh-CN.md) · [**Explore in 3D**](https://kelaocai.github.io/tiantan/explore/?lang=en) · [Build a pavilion](#build-a-pavilion) · [Open research](research/README.md) · [Toolkit guide](docs/TOOLKIT.en.md) · [Original film project](README.en.md)
 
 **What holds up three roofs of blue tile?** Lift the roofs off Beijing’s Hall of Prayer, follow the rafters back to a bracket set, then use the same seven pieces in a building of your own.
 
@@ -50,6 +50,32 @@ save(frame, "one-column", animate=True)
 [Parameters, installation frames and Blender export](docs/TOOLKIT.en.md) · [Python API](gujian) · [Showcase camera and timing](tools/showcase/shot.json)
 
 The pavilion is a design study. Its dimensions and simplified brackets are editable. The seven-piece example comes from the documentary’s close-up. The kit checks geometric alignment and makes no structural safety assessment.
+
+## Review the shot as it renders
+
+At frame **105** the camera is under the eaves. At **190** the three roofs are apart. See both in the first **14 key poses**. The next pass adds 41 frames for a 3 fps preview of the full 15 seconds. Resume to fill in 6, 12 and 24 fps.
+
+[![Offline review of the Hall, with key poses and a timeline of image changes](docs/images/render-review.webp)](docs/RENDERING.en.md)
+
+Try the reviewer on the included film with Pillow, FFmpeg and ffprobe. No Blender render is needed.
+
+```sh
+python3 -m gujian inspect examples/assembly.mp4 --showcase -o renders/review
+```
+
+Open **`renders/review/index.html`**. Select a frame, step through its neighbours or open its 3D camera. [Render in passes, resume a job and compare against reference frames](docs/RENDERING.en.md)
+
+## Where do the extra 52 cm come from?
+
+In the film model, the upper terrace sits **5.20 m** above ground. The column bases start at **5.72 m**. Three steps rise 52.2 cm, ending 2 mm above that datum. Does a measured section of the actual hall show the same rise?
+
+[![Section of the model with the three terraces, the 5.72 m floor datum and an enlarged view of the steps.](docs/images/research-en.jpg)](https://kelaocai.github.io/tiantan/research/?lang=en#QN-001)
+
+[Check the 52 cm rise](https://kelaocai.github.io/tiantan/research/?lang=en&compare=upper.floor#QN-001) · [Inspect the 2 mm gap](https://kelaocai.github.io/tiantan/research/?lang=en&compare=floor.tread#QN-001) · [Overlay the eave plans](https://kelaocai.github.io/tiantan/research/?lang=en&compare=lower#QN-003)
+
+Help check [the height of the steps](https://kelaocai.github.io/tiantan/research/?lang=en#QN-001), [two conflicting totals for the Circular Mound](https://kelaocai.github.io/tiantan/research/?lang=en#QN-002) or [a ceiling photograph dated to around 1945](https://kelaocai.github.io/tiantan/research/?lang=en#QN-006). [Point to a detail in a photograph](https://kelaocai.github.io/tiantan/research/?lang=en&region=F127.7e9a0b5e7efe.1136.720.696.522#QN-005) and share the view. A page or drawing number helps even when the image is restricted.
+
+**[Explore the evidence and contribute](https://kelaocai.github.io/tiantan/research/?lang=en)** · [All six discussions](research/README.md) · [How the model uses historical evidence](docs/EVIDENCE.en.md)
 
 <a id="直接下载三维模型"></a>
 

@@ -11,12 +11,14 @@ import json
 import re
 from pathlib import Path
 from urllib.parse import urlsplit
-from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 if __package__:
-    from . import atlas_motifs
+    from . import atlas_motifs, research
 else:
     import atlas_motifs
+
+    import research
 
 ROOT = Path(__file__).resolve().parents[1]
 ATLAS = ROOT / "docs" / "atlas"
@@ -207,6 +209,7 @@ def build(check_only=False):
     public = list(STATIC + GENERATED)
     public += [f"{folder}/{key}.webp" for key in sorted(images) for folder in ("images", "thumbs")]
     public += atlas_motifs.build(data, ATLAS / "motifs", check_only, PRIVATE)
+    public += research.build(data, check_only, PRIVATE)
     print(len(data["items"]), "records,", len(images), "verified previews")
     return public
 

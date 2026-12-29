@@ -29,7 +29,7 @@ async page => {
     await tab.waitForFunction(() => document.querySelector('#film').currentTime > 0.2);
     const paused = await el('film').evaluate(video => {
       video.pause();
-      return 1 + Math.floor(video.currentTime * 24);
+      return 1 + Math.floor((video.currentTime + 1e-6) * 24);
     });
     await click('to-frame');
     check(await query('frame') === String(paused), 'Pause did not preserve movie time');
@@ -43,6 +43,14 @@ async page => {
     await tab.waitForFunction(() => !document.querySelector('#film').seeking);
     await click('to-frame');
     check(await query('frame') === '105', 'Movie time did not map to frame 105');
+    // Chromium truncates the exact start of frame 105 to microseconds.
+    for (const [time, expected] of [[104 / 24 - .0001, '104'], [104 / 24, '105']]) {
+      await click('watch');
+      await el('film').evaluate((video, t) => { video.pause(); video.currentTime=t; }, time);
+      await tab.waitForFunction(() => !document.querySelector('#film').seeking);
+      await click('to-frame');
+      check(await query('frame') === expected, 'Seek boundary at ' + time);
+    }
     await tab.reload();
     await ready('hall');
     check(await el('view').inputValue() === 'film', 'Shared frame was lost');
