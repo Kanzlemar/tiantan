@@ -176,3 +176,19 @@ python3 tools/package_components.py
 The searchable, self-contained catalog is written to `renders/祈年殿_殿内构件分类图册.html`; the `renders/祈年殿_殿内构件分类图包.zip` archive includes one representative image per type, an offline browser and a manifest of all instance IDs, mesh prototype numbers and installation matrices. Grouping by part name does not imply identical dimensions or ornament in every instance. Decorative details and joints within a combined mesh are not separately dismantlable; forms without survey evidence remain inferred.
 
 For selected high-resolution inspections, rerender representative mesh prototypes, for example: `blender -b renders/tiantan.blend -t 2 --python-exit-code 1 --python tools/render_components.py -- --indices 11,91,201 --resolution 1600 --samples 48 --output renders/component_catalog/high_resolution`. This does not overwrite catalog thumbnails.
+
+## Offline Hall of Prayer assembly game
+
+After building the full scene with `python3 tt.py world`, run
+`python3 tools/export_temple_game.py`. Open
+`renders/祈年殿_古建拼装游戏.html` in a browser with WebGL 2 and
+`DecompressionStream`. The file includes Three.js, a Chinese font subset and
+compressed geometry, so you can play without a server or an internet connection.
+
+The game groups components from the completed hall in `build/scene.json` and
+`build/scene.bin` into 21 stages. Assemble and remove bases, columns, beams,
+bracket sets, roof sectors, screens and the caisson. The three roofs use backing
+sectors to represent glazed tiles. The game omits hidden joints and individual
+tiles and should not be used as a measured survey. Keep the generated HTML out
+of source control. The licenses for Three.js and the Noto Sans SC subset are
+in `tools/assets/`.
