@@ -48,6 +48,8 @@ python3 tt.py render 56 --bare -w 960
 
 ## Fixed-camera Guangxu reconstruction timelapse
 
+[Watch the film](https://kelaocai.github.io/tiantan/assemble/?lang=en&watch=1) · [Try the assembly lesson](#offline-hall-of-prayer-assembly-game)
+
 This approximately 24-second film is a **procedural reconstruction of the existing construction timeline**, not period footage or a measured 1:1 record. It moves from site clearance and column raising to scaffolding, timber, bracket sets, roof and completion. The fixed exterior view is copied from the completed state of original shot 89; all 91 source cameras remain untouched. The opening platform and fire remnants belong to the original timeline, so this is not a reconstruction of the site before any foundation existed.
 
 ```sh
@@ -58,7 +60,9 @@ python3 tools/construction_ambience.py
 python3 tools/encode_construction_timelapse.py --sound renders/timelapse_sound.wav
 ```
 
-The renderer writes 53 construction snapshots into `renders/祈年殿_营造延时帧/` and, when complete, writes their `timing.json` mapping; rerunning skips completed frames. Encoding produces a 960×540, 24 fps MP4 with roughly 0.4 seconds per construction state and a longer final hold. Audio is synthesized by the project, not taken from a field recording. Generated images and video are not committed. Individual hidden joints and every real-world construction motion are not depicted.
+The preview renders 53 snapshots at 960×540 into `renders/祈年殿_营造延时帧/`. The first 52 states each last about 0.4 seconds. The finished hall holds for 3.2 seconds. Both presets encode 576 frames at 24 fps for a total of 24 seconds. The wind and knocks are synthesized. The sequence omits hidden joinery operations. Keep generated media out of the source branch.
+
+Append `-- --states 1 19 29 38 53` to the Blender command to sample five states, numbered from one. If the command already contains `--`, append only the arguments after it. Remove `--states` and the numbers to finish the run. Reuse checks include the scene, camera clock, device, render settings, image index and file contents. Only a complete run writes `timing.json`. The encoder also accepts complete legacy sets with source-only receipts.
 
 On a faster computer, a separate high-quality preset produces 1920×1080 images at 48 Cycles samples and 209 construction states for a film of about 24 seconds. `--profile high` requires a compatible Cycles GPU; use `--device cpu` explicitly to allow CPU fallback. If GPU memory is tight, try `--width 1280 --samples 24` first. A costly 4K option is `--width 3840 --samples 64`; higher render quality does not confer survey accuracy.
 
@@ -179,6 +183,8 @@ For selected high-resolution inspections, rerender representative mesh prototype
 
 ## Offline Hall of Prayer assembly game
 
+[Play in the browser](https://kelaocai.github.io/tiantan/assemble/?lang=en). Click a gold target, drag a part or press **Place part**. Preview any stage and return to your saved build. **Play offline** downloads the game. The film loads on demand. Its six cues lead to related stages, which group the parts for teaching. Follow the research links to check the model’s assumptions.
+
 After building the full scene with `python3 tt.py world`, run
 `python3 tools/export_temple_game.py`. Open
 `renders/祈年殿_古建拼装游戏.html` in a browser with WebGL 2 and
@@ -192,3 +198,16 @@ sectors to represent glazed tiles. The game omits hidden joints and individual
 tiles and should not be used as a measured survey. Keep the generated HTML out
 of source control. The licenses for Three.js and the Noto Sans SC subset are
 in `tools/assets/`.
+
+### Stage the web edition
+
+The web film uses 53 states at 1920×1080 with 12 samples per state and 48 for the final still. Starting from the Blender file above, run the following commands with FFmpeg and ffprobe installed. Use `--device cpu` if necessary. Staging requires a new directory and leaves existing files untouched.
+
+```sh
+blender -b renders/tiantan.blend --python-exit-code 1 -P tools/render_construction_timelapse.py -- --device gpu --width 1920 --samples 12 --output renders/web-frames
+python3 tools/construction_ambience.py
+python3 tools/encode_construction_timelapse.py --frames renders/web-frames --sound renders/timelapse_sound.wav --output renders/construction.mp4
+python3 tools/export_temple_game.py --site renders/site/assemble --film renders/construction.mp4 --revision "$(git rev-parse HEAD)"
+```
+
+Start `python3 -m http.server 8010 --bind 127.0.0.1 --directory renders/site` and open `http://127.0.0.1:8010/assemble/?lang=en`. Publish `assemble/` next to `explore/`. See the [browser checks](TESTS.en.md#check-the-assembly-game-and-the-reconstruction).

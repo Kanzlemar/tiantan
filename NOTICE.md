@@ -25,6 +25,12 @@
 
 [Three.js 的许可](docs/explore/THREE.txt)也适用于 OrbitControls 和 GLTFLoader。版权声明保留在 `three.min.js` 中，导出单文件查看器时也会一起写入。用短镜头介绍程序生成场景的呈现方式参考了 [Cinematic City Blender](https://github.com/Prithvi-Web/cinematic-city-blender)。
 
+## 拼装游戏与复建短片
+
+[拼装游戏](https://kelaocai.github.io/tiantan/assemble/?lang=zh)选用公开模型的部分几何，重新分组、设色。导出的 HTML 内含 [Three.js r150.1 的 MIT 许可](tools/assets/three-LICENSE)、[Noto Sans SC 子集的 SIL OFL 1.1 许可](tools/assets/NotoSansSC-OFL.txt)和项目许可。权序科技标志的权利保留。
+
+[24 秒复建短片](https://kelaocai.github.io/tiantan/assemble/?lang=zh&watch=1)沿用第 89 镜的视角，根据项目施工时序重新渲染。风声与敲击声由[程序合成](tools/construction_ambience.py)。公开模型沿用下文所述的匾心留白处理。
+
 ## 正片节选
 
 [祈年殿屋面营造](examples/roof.mp4) 取自吴坷麟制作、权序科技提供技术支持的《天坛营造记 · 木石与天光》11 分钟手机版，保留第 52–59 镜的画面、字幕、出处和 RightOS 角标，移除全部音轨。片中 05:27 至 06:21 共 1,296 帧。[首页动图](docs/images/roof.webp) 取自其中第 56、57 镜，缩小尺寸并加速播放。
@@ -41,7 +47,7 @@
 
 ## 字体与题字
 
-排印采用小米 [MiSans](https://hyperos.mi.com/font/zh/)。使用字体请阅读[官网说明](https://hyperos.mi.com/font/zh/faq)和随附许可。工程从本机读取字体，仓库没有字体文件。字幕和匾额字形分属不同工序。
+原片排印采用小米 [MiSans](https://hyperos.mi.com/font/zh/)。使用字体请阅读[官网说明](https://hyperos.mi.com/font/zh/faq)和随附许可。工程从本机读取 MiSans，仓库不附带该字体。构件图册和拼装游戏另附各自的 Noto 字体子集，许可见 [图册](tools/assets/NotoSansCJK-LICENSE)和[游戏](tools/assets/NotoSansSC-OFL.txt)。字幕和匾额字形分属不同工序。
 
 公开版对没有字样依据的题额保留空白。要研究原物字形，可参看下列记录。使用照片或其改编成果时须另外履行相应授权、署名、修改标识和相同方式共享等义务。
 

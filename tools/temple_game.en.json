@@ -1,0 +1,23 @@
+{
+  "第一层坛基": ["Lower terrace", "Lower terrace", "Start at ground level. In this model the first circular terrace rises 1.69 m."],
+  "第二层坛基": ["Middle terrace", "Middle terrace", "The second platform is narrower. Its top is 3.38 m above the model’s ground plane."],
+  "第三层坛基": ["Upper terrace", "Terrace and hall floor", "The upper terrace reaches 5.20 m and the floor 5.72 m in this model. Can a survey confirm the 52 cm rise?"],
+  "四根龙井柱柱础": ["Central bases", "Central base", "Find the four stone bases nearest the centre. Each marks the foot of a Dragon Well column."],
+  "十二金柱柱础": ["Inner bases", "Inner base", "Follow the next circle of twelve bases. It sets out the inner ring of columns."],
+  "十二檐柱柱础": ["Eaves bases", "Eaves base", "Twelve more bases set out the outer ring under the lowest eaves."],
+  "四根龙井柱": ["Dragon Well columns", "Central column", "The four tallest columns stand in the middle. The source model uses 19.2 m as a reference for each shaft."],
+  "十二金柱": ["Inner columns", "Inner column", "The twelve jin columns encircle the four Dragon Well columns. Look down to see the two groups."],
+  "十二檐柱": ["Eaves columns", "Eaves column", "The twelve outer columns complete the model’s main frame. Count the columns in all three groups."],
+  "下层额枋": ["Lower tie beams", "Lower tie beam", "Watch the horizontal beams join the heads of the eaves columns into a ring."],
+  "中层额枋": ["Middle tie beams", "Middle tie beam", "Trace the roof load through the timber frame. The columns carry the load down to the stone bases."],
+  "上层额枋": ["Upper tie beams", "Upper tie beam", "The upper ring sits closer to the centre, bringing the frame in under the highest eaves."],
+  "下檐斗栱": ["Lower brackets", "Lower bracket set", "Each playable unit represents a whole dougong bracket set. Smaller blocks and arms fit together above the beams."],
+  "中檐斗栱": ["Middle brackets", "Middle bracket set", "The projecting arms step out to support the overhang. Which dimensions can we check against drawings?"],
+  "上檐斗栱": ["Upper brackets", "Upper bracket set", "Compare the three rings. This exercise samples twelve bracket sets on each level."],
+  "下檐蓝瓦": ["Lower roof", "Lower sector", "The blue sectors show the sweep of the roof. The game uses surface sections in place of individual glazed tiles."],
+  "中檐蓝瓦": ["Middle roof", "Middle sector", "Each playable sector groups four curved sections of the original roof backing."],
+  "上檐蓝瓦": ["Upper roof", "Upper sector", "The top roof narrows towards the centre. The last opening is for the finial."],
+  "隔扇与槛窗": ["Doors and windows", {"五抹隔扇门":"Lattice door","三抹槛窗":"Lattice window"}, "The doors and windows close the spaces between columns. Look for the wider openings at the entrance."],
+  "殿内藻井": ["Coffered ceiling", ["Outer coffers","Middle coffers","Inner coffers"], "Separate the layers to see the ceiling draw inward. The fine gilded carving at the centre is omitted here."],
+  "鎏金宝顶": ["Gilded finial", ["Lotus base","Gilded finial"], "The finial meets the central axis above all three roofs. Its position follows the project model."]
+}

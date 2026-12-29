@@ -554,6 +554,14 @@ SOFTWARE.
       $('docs').href=revision==='main'?'../'+guide:repo+'/blob/'+revision+'/docs/'+guide;
     }
     $('stories').hidden=key!=='hall';
+    const game=$('play-assembly');
+    if (game) {
+      game.hidden=embedded || key!=='hall' || sourceTree || location.protocol==='file:';
+      if (!game.hidden) {
+        game.href='../assemble/?lang='+(zh?'zh':'en');
+        game.textContent=zh?'动手拼装祈年殿 ↗':'Build the hall ↗';
+      }
+    }
     $('inspect-bracket').textContent=t('inspect');
     $('members').hidden=!isBracket;
     $('members').replaceChildren();

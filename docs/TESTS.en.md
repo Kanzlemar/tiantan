@@ -40,6 +40,20 @@ playwright-cli -s=tiantan-check close
 
 Look for a paused frame, the requested frame 105, seven unique film IDs and `pavilion: OK`. Press Ctrl+C in the first terminal to stop the server.
 
+## Check the assembly game and the reconstruction
+
+Run `python3 -m unittest discover -s tests -p 'test_construction.py' -v`. With FFmpeg installed the checks encode both cadences, count all 576 frames and check every transition, including the last hold. They also exercise invalid receipts, both languages and staging into a new directory.
+
+Open the [published game](https://kelaocai.github.io/tiantan/assemble/) or an HTTP copy of the [staged directory](SCENE.en.md#offline-hall-of-prayer-assembly-game). The browser check uses an isolated context, installs all 184 units, tests reverse removal, follows the film to the brackets and checks a mobile layout.
+
+```sh
+playwright-cli -s=assembly-check open https://kelaocai.github.io/tiantan/assemble/ --browser=chrome
+playwright-cli -s=assembly-check run-code --filename=tools/viewer/check-game.js
+playwright-cli -s=assembly-check close
+```
+
+Save the HTML via **Play offline** and open it from disk with networking disabled. Check both languages, one saved game and the licences. The video and linked reference pages require a connection.
+
 ## Compare with the film
 
 During the toolkit migration we compared with `131807a`. All 91 shot plans matched under equal cache conditions. The scene, texture and sky data, the three-clip demo and its subtitles were byte-identical. Re-rendering one 960 × 540 frame per shot at `frames // 2` with text on produced 91 matching PNG pairs. Six additional clean comparisons used frame 74 of shots 2, 54, 55, 57, 60 and 89. These are sampled checks on the same Mac. The remaining frames and other graphics devices were outside this comparison.
