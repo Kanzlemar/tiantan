@@ -40,8 +40,6 @@ async page => {
     const target = {x: box.width * .5, y: box.height * .65};
     await canvas.click({position: target});
     await progress(1);
-    await canvas.click({position: target});
-    await progress(1);
     await click('backBtn');
     await progress(0);
     await tab.locator('.part').first().dragTo(canvas, {targetPosition: target});
@@ -77,6 +75,15 @@ async page => {
     await click('backBtn');
     await progress(183);
     await click('fullBtn');
+    await progress(184);
+    let hitInstalled = false;
+    for (const y of [.55, .65, .75]) {
+      for (const x of [.4, .5, .6]) {
+        await canvas.click({position: {x: box.width * x, y: box.height * y}});
+        if ((await el('toast').innerText()).includes('已装构件')) hitInstalled = true;
+      }
+    }
+    check(hitInstalled, 'Expected a click on installed geometry');
     await progress(184);
     check(await el('completed').isVisible(), 'Completion call to action');
     await click('completedBtn');
