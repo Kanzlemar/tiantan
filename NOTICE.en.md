@@ -4,7 +4,7 @@
 
 [Home](README.md) / [Code licence](LICENSE) / [Content licence](LICENSE-CONTENT.en.md) / [Sources](docs/SOURCES.en.md)
 
-Noncommercial research, academic activities and personal use are free. For commercial use, including modified versions, contact Wu Kelin at Quanxu Technology ([kelaocai@rightos.cn](mailto:kelaocai@rightos.cn)) in advance to negotiate and obtain [written copyright permission](LICENSE).
+Noncommercial research, academic activities and personal use are free. For commercial use, including modified versions, contact Wu Kelin at RightOS Technology ([kelaocai@rightos.cn](mailto:kelaocai@rightos.cn)) in advance to negotiate and obtain [written copyright permission](LICENSE).
 
 ## What the repository includes
 
@@ -12,7 +12,7 @@ Noncommercial research, academic activities and personal use are free. For comme
 |---|---|
 | Python, Objective-C++, Metal, scripts, web code and tests | [Project license](LICENSE) |
 | Original illustrations and text, model forms, motifs, camera design, colour tables and sample images | [Project license](LICENSE) |
-| [Quanxu Technology logo](https://cdn.common.cblink.net/cblink/common/quanxu_logo.png) in the assembly studio | Rights retained by Quanxu Technology |
+| [RightOS Technology logo](https://cdn.common.cblink.net/cblink/common/quanxu_logo.png) in the assembly studio | Rights retained by RightOS Technology |
 | Third-party previews in the [visual atlas](docs/atlas/README.en.md) | Individual credits and terms on each plate |
 | Titles, short quotations, references and factual data | Existing rights status |
 | Locally added images, glyphs, fonts, media and personal projects | Respective owners and asset agreements |
