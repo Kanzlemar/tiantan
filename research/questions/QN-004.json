@@ -33,6 +33,12 @@
       "text": ["《工程做法》卷二十八以平身科正面安装翘昂处的斗口宽度为计算基准。照片能帮助定位，具体到本殿某层柱头科或平身科，还须核对木样比例、构件位置和实物尺寸。", "Volume 28 bases component sizing on the width of the opening for the projecting arm in an intermediate bracket set. The photographs help locate the sets. Applying the rule requires a known model scale, tier, position and measurements of the building."]
     },
     {
+      "status": "verified",
+      "refs": ["LEI"],
+      "heading": ["雷廷昌 · 文献记载的职责", "Lei Tingchang · the role described in print"],
+      "text": ["何蓓洁、王其亨《皇帝的建筑师——清代样式雷世家》第 27 页记雷思起去世后，雷廷昌任样式房掌案，参与祈年殿重建设计。该页配图画的是正阳门箭楼。此处只核文章所述的设计职责，所传 1894 年祈年殿图纸仍须另查图签与档号。", "On p. 27 He Beijie and Wang Qiheng describe Lei Tingchang succeeding his father Lei Siqi as head of the design office and working on the hall’s reconstruction. The illustration on that page depicts the Zhengyangmen archery tower. The article supports the account of his role. The reported 1894 drawing still needs an inscription and a catalogue number."]
+    },
+    {
       "status": "conflict",
       "refs": ["PRESS24", "PRESS25"],
       "heading": ["1894 年图纸 · 展品报道尚有分歧", "Reported 1894 drawings · the exhibition accounts differ"],
@@ -64,6 +70,10 @@
     {
       "date": "2026-12-29",
       "note": ["逐栏核对图十八，并列两条展会报道。保留尺制和底图待查。", "Located the tier entries in figure 18 and compared the fair reports. The ruler and design drawing remain open."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["补核《紫禁城》第 27 页对雷廷昌的记述，将设计职责和单件图纸的归属分开。", "Located the account of Lei Tingchang on p. 27 of Forbidden City. His role and the attribution of a specific drawing are separate questions."]
     }
   ],
   "issue": 11
