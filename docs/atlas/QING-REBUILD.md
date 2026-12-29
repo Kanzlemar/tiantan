@@ -18,6 +18,10 @@
 
 「三级」有文献可对照。表内找不到每级 0.174 米的标注，也没有上层坛面与柱础底共用的标高。原片用 5.20 米和 5.72 米两个基准，三级踏面算到 5.722 米。那 2 毫米只存在于这次模型坐标比较中。请在 [QN-001](https://kelaocai.github.io/tiantan/research/?lang=zh&compare=upper.floor#QN-001) 补同一零点的剖面，在 [QN-005](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=stone#QN-005) 补有方位的排水详图。
 
+**哪一年的坛面？** 原文化部 2006 年 4 月 30 日刊载的[《北京晚报》报道](<https://www.mct.gov.cn/whzx/tpxw/200604/t20060430_828301.htm>)把院内城砖与祈谷坛的金砖分开写。文中说坛上 1971 年大部改铺水泥方砖，后又恢复金砖。对照测绘图时，请注明修缮年代及铺装面或基层。更换铺装本身不能证明标高变了。
+
+同文「一家三代」一节记马旭初于 1996 年 5 月捐赠父亲马增祺参与 1935 年大修时的工程手记副本，又谈到图纸与彩画。报道没有逐件列出图纸，尚不知有无台阶剖面。[查找捐赠登记和图目 →](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=repairs#QN-001)
+
 ## 重建经历了哪些阶段？
 
 [查 1899 年派验的两条记录 →](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=order#QN-003)
@@ -65,7 +69,9 @@
 
 ## 1894 年图纸的线索来自哪里？
 
-[对照同届展会的两组报道 →](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=exhibit#QN-004)
+**雷廷昌参与了什么工作？** 何蓓洁、王其亨[《皇帝的建筑师——清代样式雷世家》](<https://www.dpm.org.cn/building/talk/250824.html>)，载《紫禁城》2019 年 2 月号（总第 289 期）。[印本第 27 页，PDF 第 11 页](<https://img.dpm.org.cn/Uploads/File/2019/11/30/u5de202f76fc9d.pdf#page=11>)左下记雷思起去世后，雷廷昌任样式房掌案，参与祈年殿重建设计。该页插图为正阳门箭楼。要把展品用图定为 1894 年雷廷昌所作，尚需祈年殿图纸本身的题签、署名与馆藏记录。
+
+[定位雷廷昌一段](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=lei#QN-004) · [对照同届展会的两组报道 →](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=exhibit#QN-004)
 
 | 刊载日期与出处 | 所指展品 | 比例 | 报道所写的直径与高度 |
 | --- | --- | --- | --- |

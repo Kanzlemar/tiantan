@@ -18,6 +18,10 @@ Reviewed on 29 December 2026. **A Republican-era repair table records three whit
 
 The record supports the count of three. It supplies neither the model's 0.174 m riser nor a common datum for the upper terrace and the column bases. In the film the datums are 5.20 and 5.72 m, while the top tread reaches 5.722 m. The 2 mm difference comes from model coordinates alone. Please add sections with a shared zero to [QN-001](https://kelaocai.github.io/tiantan/research/?lang=en&compare=upper.floor#QN-001) and oriented drainage details to [QN-005](https://kelaocai.github.io/tiantan/research/?lang=en&entry=stone#QN-005).
 
+**Which terrace surface did the survey use?** A [Beijing Evening News report](<https://www.mct.gov.cn/whzx/tpxw/200604/t20060430_828301.htm>) carried by the Ministry of Culture on 30 April 2006 distinguishes the courtyard paving from the fine bricks on the Altar of Prayer. It describes a partial switch to concrete slabs on the altar in 1971 and a later return to traditional bricks. Identify the survey date and whether a level refers to the finished surface or the bedding. Repaving alone does not establish a change in level.
+
+In the section headed 一家三代 the report says Ma Xuchu donated a copy of his father Ma Zengqi’s notes on the 1935 repairs in May 1996. It mentions drawings and decorative painting without listing the drawings. We do not know whether they include a section through the steps. [Look for the accession and inventory →](https://kelaocai.github.io/tiantan/research/?lang=en&entry=repairs#QN-001)
+
 ## What happened when?
 
 [Read the two entries for the 1899 order →](https://kelaocai.github.io/tiantan/research/?lang=en&entry=order#QN-003)
@@ -65,7 +69,9 @@ These image numbers refer to the scan of 欽定大清會典圖（二）, **CADAL
 
 ## Where does the 1894 attribution come from?
 
-[Compare the two reports on the same fair →](https://kelaocai.github.io/tiantan/research/?lang=en&entry=exhibit#QN-004)
+**What role did Lei Tingchang play?** In [their article on the Lei family](<https://www.dpm.org.cn/building/talk/250824.html>) in *Forbidden City*, February 2019, no. 289, He Beijie and Wang Qiheng describe Lei Tingchang taking charge of the design office after his father Lei Siqi’s death and working on the reconstruction of the hall. See the lower left of [printed p. 27, PDF page 11](<https://img.dpm.org.cn/Uploads/File/2019/11/30/u5de202f76fc9d.pdf#page=11>). The illustration shows the Zhengyangmen archery tower. Attributing a particular drawing of the hall to Lei in 1894 still requires its inscription, signature and catalogue record.
+
+[Find the paragraph on Lei Tingchang](https://kelaocai.github.io/tiantan/research/?lang=en&entry=lei#QN-004) · [Compare the two reports on the same fair →](https://kelaocai.github.io/tiantan/research/?lang=en&entry=exhibit#QN-004)
 
 | Publication and date | Model discussed | Scale | Reported dimensions |
 | --- | --- | --- | --- |

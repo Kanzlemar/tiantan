@@ -458,6 +458,19 @@ class ResearchTests(unittest.TestCase):
                 self.assertEqual(seen, targets)
             targets = seen
 
+    def test_design_role_and_repair_lead_do_not_become_measurements(self):
+        self.assertTrue(self.refs["LEI"]["url"].endswith("u5de202f76fc9d.pdf#page=11"))
+        self.assertEqual(self.refs["N"]["url"], research.read(research.ROOT / "sources.json")["N"]["url"])
+        for name in ("QING-REBUILD.md", "QING-REBUILD.en.md"):
+            supplement = (atlas.ATLAS / name).read_text(encoding="utf-8")
+            for source in ("N", "LEI"):
+                self.assertIn(self.refs[source]["url"], supplement)
+        readings = research.read(research.RESEARCH / "readings.json")
+        self.assertFalse({"N", "LEI"} & {r["source"] for records in readings.values() for r in records})
+        for key, source, state in (("QN-001", "N", "open"), ("QN-004", "LEI", "verified")):
+            claim = next(c for c in self.questions[key]["claims"] if c["refs"] == [source])
+            self.assertEqual(claim["status"], state)
+
     def test_guides_reject_ambiguous_or_unrelated_sources(self):
         row = research.read(research.RESEARCH / "locators.json")["QN-001"][0]
         for bad in ({"wrong": [row]}, {"QN-001": []}, {"QN-001": [row, row]}, {"QN-004": [row]}):
