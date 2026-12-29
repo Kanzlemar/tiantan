@@ -59,6 +59,8 @@ h1 {font: 500 clamp(23px,2.55vw,40px)/1.18 Georgia,"Songti SC",serif; letter-spa
 .zoom button {font-size: 21px; width: 36px; height: 36px; line-height: 1; padding: 2px; background: #0e293455}
 .hint {pointer-events: none; z-index: 1; bottom: calc(var(--strip) + 18px); left: 50%; transform: translateX(-50%); width: max-content; max-width: 93%; background: #102733eb; border: 1px solid #ffffff24; border-radius: 7px; padding: 9px 15px; font-size: 13px; text-align: center; color: #fff8e7}
 #toast {color: var(--gold)}
+#guideBtn {position: absolute; z-index: 2; bottom: calc(var(--strip) + 80px); left: 50%; transform: translateX(-50%); width: max-content; max-width: 88%; background: #f9cc82; color: #19343b; border: 2px solid #fff8e7; padding: 12px 18px; font-weight: 700; box-shadow: 0 5px 24px #081c27cc}
+#guideBtn:not(:disabled):hover {background: #ffe4ad; color: #19343b}
 #loading {inset: 30% 10%; display: grid; place-content: center; text-align: center; pointer-events: none}
 #loading.failed {inset: 32% 8% auto; z-index: 3; min-height: 60px; padding: 12px; background: #102733; color: #fff8e7; border: 1px solid #f9cc82; border-radius: 8px}
 #retryBtn {position: absolute; z-index: 3; top: 55%; left: 50%; transform: translateX(-50%); background: #a53b29}

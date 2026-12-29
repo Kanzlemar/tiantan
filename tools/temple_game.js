@@ -487,6 +487,7 @@
     if (!selected || selected.installed || selected.phase !== current) {
       selected = stage.units.find(u => !u.installed);
     }
+    $('guideBtn').hidden = order.length !== 0 || current !== active;
     $('topProgress').textContent = `${order.length} / ${units.length}`;
     $('bar').style.width = 100 * order.length / units.length + '%';
     $('stageLabel').textContent = `${pad(current + 1)} / ${phases.length}　·　${text(stage.tag, palette[stage.tag][0])}`;
@@ -561,6 +562,7 @@
   $('mobilePhase').onchange = e => go(Number(e.target.value));
   $('currentBtn').onclick = () => go(nextPhase());
   $('placeBtn').onclick = () => place(selected);
+  $('guideBtn').onclick = () => place(selected);
   $('finishBtn').onclick = () => {
     if (current !== nextPhase()) return;
     for (const u of phases[current].units) if (!u.installed) install(u);

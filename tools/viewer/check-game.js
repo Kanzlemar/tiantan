@@ -30,6 +30,12 @@ async page => {
     check(await chapters.count() === 21, 'Stages');
     check(!requestedFilm, 'Unexpected video preload');
     await progress(0);
+    check(await el('guideBtn').isVisible(), 'First-step guide');
+    await click('guideBtn');
+    await progress(1);
+    check(!(await el('guideBtn').isVisible()), 'Guide disappears after first placement');
+    await click('backBtn');
+    await progress(0);
     await step(13);
     check(await el('placeBtn').isDisabled(), 'Out-of-order installation');
     check((await el('question').getAttribute('href')).endsWith('lang=en#QN-004'), 'Bracket question');
