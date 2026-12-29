@@ -746,6 +746,8 @@ The captions identify figure 1 as the Imperial Vault of Heaven and figure 2 as t
 
 ## Zumbrun album
 
+The album moves from architecture to ritual. Z04–Z10 take us inside the Hall of Prayer, up to its ceiling and back outside to its three roofs. Z11–Z21 follow the Imperial Vault, Circular Mound and Hall of Abstinence. Z22–Z29 show ceremonial dress, offerings, musicians and departing processions. The final view, Z30, returns to the empty mound. Compare it with Z25 and Z28 to place the processions within the terraces.
+
 Z01–Z32 follow the PDF, with 27 photographs on Z04–Z30. The date c. 1914 refers to the album. Z03 prints 1913 for the ceremony. [Shuge](https://www.shuge.org/view/temple_of_heaven/) dates it to 1914. [University of California copy](https://catalog.hathitrust.org/Record/101745333) · [Compare ceilings](https://kelaocai.github.io/tiantan/?lang=en#Z06+I007)
 
 ### Z01　Front cover · Hall and central approach
@@ -782,7 +784,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z04 · Entrance to the Temple of Heaven](thumbs/Z04.webp)](images/Z04.webp)
 
-Plate 1 (PDF p. 4). The original English caption appears below the photograph.
+Plate 1 (PDF p. 4). The wall beneath the trees leads the eye to the central gateway. The album introduces the precinct through its entrance.
 
 [Z04 · Entrance to the Temple of Heaven](https://kelaocai.github.io/tiantan/?lang=en#Z04) · 4114 × 3469 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -792,7 +794,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z05 · Hall of Prayer · central approach and terraces](thumbs/Z05.webp)](images/Z05.webp)
 
-Plate 2 (PDF p. 5). Follow the ramp up to the returns of each balustrade. Perspective prevents direct measurement of step heights.
+Plate 2 (PDF p. 5). Follow the central ramp upward. Three narrowing terraces echo the three tiers of eaves. Perspective prevents direct measurement of the steps.
 
 [Z05 · Hall of Prayer · central approach and terraces](https://kelaocai.github.io/tiantan/?lang=en#Z05) · 4063 × 3468 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -802,7 +804,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z06 · Hall of Prayer · caisson and ceiling grid](thumbs/Z06.webp)](images/Z06.webp)
 
-Plate 3 (PDF p. 6). The caption names the Hall of Prayer. Trace the grid from the caisson to the column heads and compare I007.
+Plate 3 (PDF p. 6). The caption names the Hall of Prayer. Follow the rings of coffers from the central caisson to the column heads and compare their positions with I007.
 
 [Z06 · Hall of Prayer · caisson and ceiling grid](https://kelaocai.github.io/tiantan/?lang=en#Z06) · 3464 × 4019 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -812,7 +814,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z07 · Hall of Prayer · throne screen and columns](thumbs/Z07.webp)](images/Z07.webp)
 
-Plate 4 (PDF p. 7). Trace where columns obscure the horizontal members above the screen.
+Plate 4 (PDF p. 7). Steps lead up to the screen. Follow the tall columns on either side into the beams to connect this view with the ceiling in Z06.
 
 [Z07 · Hall of Prayer · throne screen and columns](https://kelaocai.github.io/tiantan/?lang=en#Z07) · 3457 × 4035 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -822,7 +824,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z08 · Hall of Prayer from the park](thumbs/Z08.webp)](images/Z08.webp)
 
-Plate 5 (PDF p. 8). The original English caption appears below the photograph.
+Plate 5 (PDF p. 8). Walls and branches obscure the terraces. The projecting eaves remain visible from the garden.
 
 [Z08 · Hall of Prayer from the park](https://kelaocai.github.io/tiantan/?lang=en#Z08) · 3454 × 4015 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -832,7 +834,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z09 · Covered walk · beams and bays](thumbs/Z09.webp)](images/Z09.webp)
 
-Plate 6 (PDF p. 9). The original English caption appears below the photograph.
+Plate 6 (PDF p. 9). Beyond the arch, repeated beams and posts mark the successive bays of the covered walk.
 
 [Z09 · Covered walk · beams and bays](https://kelaocai.github.io/tiantan/?lang=en#Z09) · 3452 × 4023 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -842,7 +844,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z10 · Hall of Prayer from the west](thumbs/Z10.webp)](images/Z10.webp)
 
-Plate 7 (PDF p. 10). The wall hides the base. Compare the three projecting eaves with Z05.
+Plate 7 (PDF p. 10). The wall hides the lower part of the hall from the west. Compare Z05 to separate the roof silhouette from the terraces.
 
 [Z10 · Hall of Prayer from the west](https://kelaocai.github.io/tiantan/?lang=en#Z10) · 3461 × 4025 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -852,7 +854,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z11 · Imperial Vault of Heaven through an arch](thumbs/Z11.webp)](images/Z11.webp)
 
-Plate 8 (PDF p. 11). Compare the single roof framed by the arch with the frontal view in Z13.
+Plate 8 (PDF p. 11). The arch frames the single roof of the Imperial Vault. Count the tiers above the wall to distinguish it from the hall in Z10.
 
 [Z11 · Imperial Vault of Heaven through an arch](https://kelaocai.github.io/tiantan/?lang=en#Z11) · 3460 × 4043 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -862,7 +864,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z12 · Entrance to the Imperial Vault](thumbs/Z12.webp)](images/Z12.webp)
 
-Plate 9 (PDF p. 12). The original English caption appears below the photograph.
+Plate 9 (PDF p. 12). The enclosure wall extends on either side of three openings. Z13 shows the round building beyond this gate.
 
 [Z12 · Entrance to the Imperial Vault](https://kelaocai.github.io/tiantan/?lang=en#Z12) · 4080 × 3460 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -872,7 +874,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z13 · Imperial Vault and its steps](thumbs/Z13.webp)](images/Z13.webp)
 
-Plate 10 (PDF p. 13). The original English caption appears below the photograph.
+Plate 10 (PDF p. 13). Steps rise between stone rails to the Imperial Vault. A nearer roof edge places a side building in front of the round hall.
 
 [Z13 · Imperial Vault and its steps](https://kelaocai.github.io/tiantan/?lang=en#Z13) · 4072 × 3465 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -882,7 +884,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z14 · Marble terrace and balustrade](thumbs/Z14.webp)](images/Z14.webp)
 
-Plate 11 (PDF p. 14). The original English caption appears below the photograph.
+Plate 11 (PDF p. 14). The foreground shows posts, panels and projecting carvings at the base. Follow the joints into the distance to see how the railing repeats.
 
 [Z14 · Marble terrace and balustrade](https://kelaocai.github.io/tiantan/?lang=en#Z14) · 4093 × 3463 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -892,7 +894,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z15 · Circular Mound from the north](thumbs/Z15.webp)](images/Z15.webp)
 
-Plate 12 (PDF p. 15). The original English caption appears below the photograph.
+Plate 12 (PDF p. 15). On the northern approach, successive stone gates line the path. Their central openings frame the terraces beyond.
 
 [Z15 · Circular Mound from the north](https://kelaocai.github.io/tiantan/?lang=en#Z15) · 4067 × 3467 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -902,7 +904,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z16 · Circular Mound by moonlight](thumbs/Z16.webp)](images/Z16.webp)
 
-Plate 13 (PDF p. 16). The original English caption appears below the photograph.
+Plate 13 (PDF p. 16). The caption describes moonlight. Rows of pale posts stand out against a dark sky, separating the terraces even at a distance.
 
 [Z16 · Circular Mound by moonlight](https://kelaocai.github.io/tiantan/?lang=en#Z16) · 4082 × 3465 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -912,7 +914,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z17 · Bridge and entrance to the Hall of Abstinence](thumbs/Z17.webp)](images/Z17.webp)
 
-Plate 14 (PDF p. 17). The original English caption appears below the photograph.
+Plate 14 (PDF p. 17). The foreground arch, bridge and far gate align. A pale strip down the bridge leads to the central opening.
 
 [Z17 · Bridge and entrance to the Hall of Abstinence](https://kelaocai.github.io/tiantan/?lang=en#Z17) · 3467 × 4081 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -922,7 +924,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z18 · Hall of Abstinence](thumbs/Z18.webp)](images/Z18.webp)
 
-Plate 15 (PDF p. 18). The original English caption appears below the photograph.
+Plate 15 (PDF p. 18). The oblique view shows the façade and side wall together. Stone rails and rows of potted plants mark the terrace edge.
 
 [Z18 · Hall of Abstinence](https://kelaocai.github.io/tiantan/?lang=en#Z18) · 4083 × 3464 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -932,7 +934,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z19 · Throne formerly in the Hall of Abstinence](thumbs/Z19.webp)](images/Z19.webp)
 
-Plate 16 (PDF p. 19). The original English caption appears below the photograph.
+Plate 16 (PDF p. 19). A plaque hangs above the central throne, backed by a screen and flanked by paired furnishings. The caption gives its former location, leaving the camera location open.
 
 [Z19 · Throne formerly in the Hall of Abstinence](https://kelaocai.github.io/tiantan/?lang=en#Z19) · 3466 × 4094 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -942,7 +944,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z20 · Looking east from the Hall of Abstinence](thumbs/Z20.webp)](images/Z20.webp)
 
-Plate 17 (PDF p. 20). The original English caption appears below the photograph.
+Plate 17 (PDF p. 20). Looking east, stone rails and a small pavilion stand before a wall. A roof beyond the wall reveals another layer of the compound.
 
 [Z20 · Looking east from the Hall of Abstinence](https://kelaocai.github.io/tiantan/?lang=en#Z20) · 4079 × 3467 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -952,7 +954,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z21 · Entrance to the robing room](thumbs/Z21.webp)](images/Z21.webp)
 
-Plate 18 (PDF p. 21). The original English caption appears below the photograph.
+Plate 18 (PDF p. 21). A stone path ends at a small gateway identified as the robing room entrance. The next plate turns to the people in ceremonial dress.
 
 [Z21 · Entrance to the robing room](https://kelaocai.github.io/tiantan/?lang=en#Z21) · 4081 × 3459 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -962,7 +964,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z22 · Yuan Shikai in ceremonial robes](thumbs/Z22.webp)](images/Z22.webp)
 
-Plate 19 (PDF p. 22). See Z03 for the ceremony date.
+Plate 19 (PDF p. 22). The caption identifies Yuan Shikai in ritual dress. Notice the flat headgear, round sleeve emblems and uniformed figures behind. See Z03 for the date.
 
 [Z22 · Yuan Shikai in ceremonial robes](https://kelaocai.github.io/tiantan/?lang=en#Z22) · 3466 × 4082 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -972,7 +974,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z23 · Calf for the sacrifice](thumbs/Z23.webp)](images/Z23.webp)
 
-Plate 20 (PDF p. 23). See Z03 for the ceremony date.
+Plate 20 (PDF p. 23). The calf rests on a raised support beside a draped table and tall lamps. Compare Z24 to locate the offerings and attendants.
 
 [Z23 · Calf for the sacrifice](https://kelaocai.github.io/tiantan/?lang=en#Z23) · 4087 × 3468 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -982,7 +984,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z24 · Ritual attendants](thumbs/Z24.webp)](images/Z24.webp)
 
-Plate 21 (PDF p. 24). See Z03 for the ceremony date.
+Plate 21 (PDF p. 24). Several attendants gather around the draped table. One bends toward its surface, showing how the participants stood around the offerings.
 
 [Z24 · Ritual attendants](https://kelaocai.github.io/tiantan/?lang=en#Z24) · 4126 × 3480 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -992,7 +994,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z25 · Tablet leaving the altar](thumbs/Z25.webp)](images/Z25.webp)
 
-Plate 22 (PDF p. 25). See Z03 for the ceremony date.
+Plate 22 (PDF p. 25). The caption records the tablet leaving the altar. A procession descends between ranks of attendants. Compare the same route in Z28.
 
 [Z25 · Tablet leaving the altar](https://kelaocai.github.io/tiantan/?lang=en#Z25) · 3485 × 4119 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -1002,7 +1004,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z26 · Drums, gongs and bells](thumbs/Z26.webp)](images/Z26.webp)
 
-Plate 23 (PDF p. 26). See Z03 for the ceremony date.
+Plate 23 (PDF p. 26). A suspended drum towers over the musicians beside it. The caption also lists gongs and bells.
 
 [Z26 · Drums, gongs and bells](https://kelaocai.github.io/tiantan/?lang=en#Z26) · 3486 × 4101 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -1012,7 +1014,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z27 · Flute players and singers](thumbs/Z27.webp)](images/Z27.webp)
 
-Plate 24 (PDF p. 27). See Z03 for the ceremony date.
+Plate 24 (PDF p. 27). The caption identifies flute players and singers standing in rows. Together with Z26 this shows the different roles in the ritual ensemble.
 
 [Z27 · Flute players and singers](https://kelaocai.github.io/tiantan/?lang=en#Z27) · 4124 × 3495 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -1022,7 +1024,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z28 · Yuan Shikai leaving the altar](thumbs/Z28.webp)](images/Z28.webp)
 
-Plate 25 (PDF p. 28). See Z03 for the ceremony date.
+Plate 25 (PDF p. 28). The caption identifies Yuan Shikai leaving after the rite. The stairs and tall lamps match Z25, but a different group descends.
 
 [Z28 · Yuan Shikai leaving the altar](https://kelaocai.github.io/tiantan/?lang=en#Z28) · 3500 × 4090 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -1032,7 +1034,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z29 · Official in ceremonial robes](thumbs/Z29.webp)](images/Z29.webp)
 
-Plate 26 (PDF p. 29). See Z03 for the ceremony date.
+Plate 26 (PDF p. 29). This full-length portrait shows the headgear, sleeve motifs, belt and hem. Compare the details partly obscured in the group portrait Z22.
 
 [Z29 · Official in ceremonial robes](https://kelaocai.github.io/tiantan/?lang=en#Z29) · 3492 × 4099 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
@@ -1042,7 +1044,7 @@ John D. Zumbrun · University of California · Shuge · [Temple of Heaven, Pekin
 
 [![Z30 · Looking north across the Circular Mound](thumbs/Z30.webp)](images/Z30.webp)
 
-Plate 27 (PDF p. 30). The caption looks north. Compare the reverse approach in Z15.
+Plate 27 (PDF p. 30). The album returns to the empty mound. A central stair cuts through concentric railings, showing the kind of route used by the processions. Compare the reverse approach in Z15.
 
 [Z30 · Looking north across the Circular Mound](https://kelaocai.github.io/tiantan/?lang=en#Z30) · 4095 × 3489 px · [Source](https://openmuseum.tw/muse/digi_object/bae39b44a34e41c5c688e70f0ff6d111)
 
