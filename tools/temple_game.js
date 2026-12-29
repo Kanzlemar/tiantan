@@ -92,6 +92,7 @@
     }
     localize();
   };
+  $('retryBtn').onclick = () => location.reload();
   $('helpBtn').onclick = () => $('help').showModal();
   $('licenseBtn').onclick = () => $('licenses').showModal();
   $('download').hidden = !online;
@@ -563,7 +564,6 @@
   };
   $('backBtn').onclick = undo;
   $('completedBtn').onclick = () => $('explodeBtn').click();
-  $('retryBtn').onclick = () => location.reload();
   $('explodeBtn').onclick = () => {
     exploded = !exploded;
     fit();
