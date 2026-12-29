@@ -22,6 +22,7 @@
 Open **Sources** on any question. Choose a passage, follow the printed page and image number to the original, then use **Cite in a draft**. The draft includes the locator, links and the question that still needs an answer. **Share this passage** leaves out your notes. Both work offline. Opening an external source needs a connection.
 
 - [Three steps](https://kelaocai.github.io/tiantan/research/?lang=en&entry=steps#QN-001) appear in two scans of one inspection table. Compare [the altar stairs](https://kelaocai.github.io/tiantan/research/?lang=en&entry=tiers#QN-001) to see which steps belong to the hall.
+- [Page 057 of *The Temple of Heaven*, shared by Yixiaotang](../docs/atlas/QING-REBUILD.en.md#hall-057), has two puzzles. Which surfaces do the [two level marks](https://kelaocai.github.io/tiantan/research/?lang=en&entry=levels-057#QN-001) refer to? What does the [horizontal dimension](https://kelaocai.github.io/tiantan/research/?lang=en&entry=width-057#QN-003) span?
 - [Did the diameter change?](https://kelaocai.github.io/tiantan/research/?lang=en&entry=diameter#QN-003) Open both photographs and find a feature visible in each. Their viewpoints differ.
 - [Read the lower eave entry](https://kelaocai.github.io/tiantan/research/?lang=en&entry=lower#QN-004) in columns 4 and 5. The numbered strip counts from the right. The [museum object number](https://kelaocai.github.io/tiantan/research/?lang=en&entry=labels#QN-004) identifies a timber model.
 

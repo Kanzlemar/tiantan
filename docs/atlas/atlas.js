@@ -46,7 +46,8 @@
   function questions(r) {
     const lang = en ? "en" : "zh";
     return research.questions.filter(q => q.plates.includes(r.id)).map(q => {
-      const entry = research.locators?.[q.id]?.find(e => e.columns && e.refs.includes(r.id));
+      // When the original may require verification, take readers to the local transcription.
+      const entry = research.locators?.[q.id]?.find(e => (e.columns || r.limited) && e.refs.includes(r.id));
       const query = entry ? '&amp;entry='+encodeURIComponent(entry.id) : '';
       return '<a class="question" href="research/index.html?lang='+lang+query+'#'+q.id+'">'+
         escape(q.id+' · '+text(q.short)+' · '+text(research.status[q.status]))+' →</a>';

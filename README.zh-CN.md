@@ -71,7 +71,7 @@ python3 -m gujian inspect examples/assembly.mp4 --showcase -o renders/review
 
 ## 祈年殿前的 52 厘米从哪里来？
 
-原片模型里，上层坛面离地 **5.20 米**，柱础底在 **5.72 米**。殿前三级踏跺共高 52.2 厘米，比两处标高之差多 2 毫米。实物也有这么高吗？一张标出两个端点的测绘剖面，就能帮我们核对。
+原片模型里，上层坛面离地 **5.20 米**，柱础底在 **5.72 米**。殿前三级踏跺共高 52.2 厘米，比两处标高之差多 2 毫米。[《天坛》第 057 页右下的两个标高](https://kelaocai.github.io/tiantan/research/?lang=zh&entry=levels-057#QN-001)指的也是这两个面吗？一张标出两个端点的测绘剖面，就能帮我们核对。
 
 [![祈年殿模型剖面，标出三层坛面、5.72 米的殿坪基准及放大的三级踏跺。](docs/images/research-zh.jpg)](https://kelaocai.github.io/tiantan/research/?lang=zh#QN-001)
 
@@ -167,7 +167,7 @@ python3 tt.py demo
 用文本编辑器打开 [edits/workbench.json](edits/workbench.json)，把 `dragon` 下的 `"end": 108` 改成 `"end": 60`，保存后再运行一次 `python3 tt.py demo`。改回 `108` 并重新运行，即可恢复原剪辑。
 
 <details>
-<summary>查复原依据 · 112 条图像考据与 87 条纹样判读</summary>
+<summary>查复原依据 · 113 条图像考据与 87 条纹样判读</summary>
 
 ## 祈年殿图像考据
 
@@ -177,7 +177,7 @@ python3 tt.py demo
 
 **[在线打开图册](https://kelaocai.github.io/tiantan/?lang=zh)** · [GitHub 图文版](docs/atlas/README.md) · [下载离线版](https://kelaocai.github.io/tiantan/tiantan-atlas.zip)
 
-[把 1900 年和 2024 年放在一起看](https://kelaocai.github.io/tiantan/?lang=zh#A02+E119)，或放大看看[石栏下的龙和凤](https://kelaocai.github.io/tiantan/?lang=zh#F127+F124)。图册按部位整理了 112 条中英考据，39 张图版可放大、并排对照。每条都可回查出处，附图各自标明作者与许可。
+[把 1900 年和 2024 年放在一起看](https://kelaocai.github.io/tiantan/?lang=zh#A02+E119)，或放大看看[石栏下的龙和凤](https://kelaocai.github.io/tiantan/?lang=zh#F127+F124)。图册按部位整理了 113 条中英考据，39 张图版可放大、并排对照。每条都可回查出处，附图各自标明作者与许可。
 
 </details>
 
