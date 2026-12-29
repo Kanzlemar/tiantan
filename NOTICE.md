@@ -2,7 +2,7 @@
 
 **简体中文** · [English](NOTICE.en.md)
 
-[首页](README.md) / [代码许可](LICENSE) / [图形和文字许可](LICENSE-CONTENT.md) / [文献目录](docs/SOURCES.md)
+[首页](README.zh-CN.md) / [代码许可](LICENSE) / [图形和文字许可](LICENSE-CONTENT.md) / [文献目录](docs/SOURCES.md)
 
 ## 仓库中有什么
 
@@ -10,6 +10,8 @@
 |---|---|
 | Python、Objective-C++、Metal、脚本、网页程序和测试 | MIT |
 | 原创图文、模型造型、纹样设计、摄影编排、调色表及示例画面 | CC BY 4.0 |
+| 装配台上的[权序科技标志](https://cdn.common.cblink.net/cblink/common/quanxu_logo.png) | 权序科技保留标志的相关权利 |
+| [图像考据](docs/atlas/README.md)中的第三方浏览图 | 逐图列明署名及原许可或权利状态，未随项目改授 CC BY 4.0 |
 | 题名、短引文、文献出处、客观数据 | 各自原有的权利状态 |
 | 本机添加的图像、字形、字体、音视频、个人工程 | 由相应权利人和素材协议决定 |
 
@@ -17,11 +19,25 @@
 
 制作方法参考 Krish Nerkar 的 [sagrada-familia](https://github.com/krishnerkar/sagrada-familia) 及其[分镜工作说明](https://github.com/krishnerkar/sagrada-familia/blob/main/work/README.md)。本项目独立编写场景、摄影与剪辑程序。
 
+## Gujian 工具包与装配台
+
+[营造循环镜头](examples/assembly.mp4)、对应的 WebP 动图和[装配台](docs/explore/index.html)使用本项目自己的模型、程序纹理和新设计的机位。原片衍生的 `gujian/bracket.json.gz` 斗栱数据和三个网页模型沿用原设计署名，按 [CC BY 4.0](LICENSE-CONTENT.md) 授权。亭子是新设计的练习模型。材质简化、斗栱模板、竖向分层和三色瓦试配用于演示。
+
+[Three.js 的许可](docs/explore/THREE.txt)也适用于 OrbitControls 和 GLTFLoader。版权声明保留在 `three.min.js` 中，导出单文件查看器时也会一起写入。用短镜头介绍程序生成场景的呈现方式参考了 [Cinematic City Blender](https://github.com/Prithvi-Web/cinematic-city-blender)。
+
 ## 正片节选
 
 [祈年殿屋面营造](examples/roof.mp4) 取自吴坷麟制作、权序科技提供技术支持的《天坛营造记 · 木石与天光》11 分钟手机版，保留第 52–59 镜的画面、字幕、出处和 RightOS 角标，移除全部音轨。片中 05:27 至 06:21 共 1,296 帧。[首页动图](docs/images/roof.webp) 取自其中第 56、57 镜，缩小尺寸并加速播放。
 
 节选和动图中的原创图形与文字沿用 [CC BY 4.0](LICENSE-CONTENT.md)。RightOS 商标、引文等仍由各自权利人保留相应权利。外链正片中的配音和配乐不随仓库授权。
+
+## 祈年殿静帧研究
+
+[材质与光影](docs/daylight/README.md)中的两组对照和隔扇静帧为吴坷麟和《天坛营造记》项目的三维渲染作品。原创图文按 [CC BY 4.0](LICENSE-CONTENT.md) 分享。发布图不含据实物照片提取的题字。参照图仍按[考据图册](docs/atlas/README.md)各自的署名和许可使用。
+
+- [Poly Haven · CC0](https://polyhaven.com/license) 的 [Kloofendal 48d Partly Cloudy](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky) 由 Greg Zaal 制作、Jarod Guest 处理天空，[Kloofendal 28d Misty](https://polyhaven.com/a/kloofendal_28d_misty_puresky) 由 Jenelle van Heerden 拍摄、Greg Zaal 处理。均使用 4K Pure Sky 版。[Fine Grained Wood](https://polyhaven.com/a/fine_grained_wood) 作者为 Rob Tuytel。
+- [ambientCG · CC0](https://docs.ambientcg.com/license/) 的 Marble025、Metal042A、Metal048C、SurfaceImperfections020 用作材质输入。[贴图清单](tools/daylight/maps.json)列明来源、分辨率和校验值。
+- [LookDeck](https://extensions.blender.org/add-ons/pbr-lookdev/)、[Dynamic Sky](https://extensions.blender.org/add-ons/dynamic-sky/) 和 [BeamLab](https://extensions.blender.org/add-ons/beamlab/) 为独立安装的 Blender 扩展，按各自的 GPL-3.0-or-later 许可提供。仓库只含本项目的调用代码，不附扩展、外部贴图或环境原文件。
 
 ## 字体与题字
 

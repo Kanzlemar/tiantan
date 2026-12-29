@@ -1,0 +1,82 @@
+{
+  "$schema": "../schema.json",
+  "id": "QN-003",
+  "short": ["三重檐的轮廓", "Profiles of the three roofs"],
+  "title": ["三重檐伸出多远，曲线又该怎么画？", "How far do the three roofs reach?"],
+  "period": ["祈年殿 · 光绪落成态", "Hall of Prayer · completed Guangxu model"],
+  "status": "inferred",
+  "summary": ["量外柱到瓦当的距离，先要分清柱心、檐口与照片中的轮廓线。三条线在透视图里并不重合。", "Measuring from the column line to the tile ends requires three distinct landmarks. A column axis, an eave and the silhouette in a photograph need not coincide."],
+  "model": ["原片从殿心向外量，三层最外瓦当的设计半径自下而上为 16.36、13.63、10.38 米。出檐还要减去各层相应的支承半径。独立光影研究版调整过檐线，仅供外形比对。", "The film measures from the central axis to the outer tile ends. The lower, middle and upper design radii are 16.36, 13.63 and 10.38 m. Overhang also depends on the support line for each tier. The separate lighting study uses a different fitted profile."],
+  "claims": [
+    {
+      "status": "supported",
+      "refs": ["M01", "M02", "E125", "A01"],
+      "heading": ["立面与实拍 · 比例可对照", "Elevation and photograph · compare proportions"],
+      "text": ["图册将同一篇转载中的 M01、M02 标为正立面和南立面。两者供比对檐端比例，精确读数需回查原图版。A01 裁自 E125，两者只算一次观测。", "The atlas identifies M01 and M02 in the same web reproduction as front and south elevations. They help compare proportions. Dimensions need legible originals. A01 is a crop of E125 and counts as the same observation."]
+    },
+    {
+      "status": "inferred",
+      "refs": ["ROOF", "STUDY"],
+      "heading": ["曲线与出挑 · 两个版本", "Curves and projection · two versions"],
+      "text": ["原片用参数曲面拟合举折，光影实验有自己的外檐参数。正面照片可查轮廓，透视、镜头畸变和遮挡都会影响量取。", "The film uses a parametric curve. The lighting study fits separate roof parameters. A front view can check the outline, but perspective, distortion and occlusion affect the reading."]
+    },
+    {
+      "status": "verified",
+      "refs": ["EXCERPT", "SURVEYBOOK", "CAO"],
+      "heading": ["查图 · 图二十一与分册节选", "Find the elevations · figure 21 and the excerpt"],
+      "text": ["公开文章的图二十一是祈年殿正立面，标明引自《北京城中轴线古建筑实测图集》。在同文“节选”下另有祈年殿及祈谷坛正立面。查分册可用曹鹏编著《天坛》，中国建筑工业出版社，2021 年，ISBN 9787112245604。图二十一是该文章的编号，原册页码和各图测绘年代待核。", "In the web article, figure 21 is the hall elevation credited to the survey atlas of Beijing’s central axis. The excerpt separately shows the hall and its altar together. To locate the volume, search for Cao Peng, 天坛, China Architecture & Building Press, 2021, ISBN 9787112245604. The number 21 belongs to the article. The book pages and dates of the individual surveys remain open."]
+    },
+    {
+      "status": "verified",
+      "refs": ["BP10", "EDICT", "C"],
+      "heading": ["1896 年竣工，1899 年派验", "Completion in 1896 and an inspection order in 1899"],
+      "text": ["民国修缮概览追记光绪二十二年竣工。光绪二十五年三月《上谕档》第 262、263 条记派熙敬、孙家鼐验收，后条为交工部传文。曹鹏记此月验收，谕旨本身只能核到派员，验毕日期待查。", "The Beiping report dates completion to 1896. In the third lunar month of 1899 entries 262 and 263 record a single order appointing Xijing and Sun Jianai to inspect the work. The latter transmits it to the Board of Works. Cao dates acceptance to that month. The order gives no result or completion date for the inspection."]
+    },
+    {
+      "status": "conflict",
+      "refs": ["M05", "PRESS05", "J6352", "A02"],
+      "heading": ["重建后直径变了吗？", "Did the diameter change after the fire?"],
+      "text": ["曹鹏在图十八前记平面尺度相同，高度、出檐和举折略有变化。2005 年报道据照片称直径略增，未说明测量部位。J6352 与 A02 视角不同，仅供观察。请区分柱心圈和檐口外缘，原片与光影实验的差异不代表两个历史阶段。", "Before figure 18, Cao reports the same plan dimensions with changes to height, overhang and roof slopes. A 2005 article infers a larger diameter from photographs without identifying the circle. J6352 and A02 have different viewpoints. Distinguish a ring of column axes from the roof edge. The two digital profiles do not represent historical periods."]
+    }
+  ],
+  "plates": ["E125", "F120", "M01", "M02", "A01", "J6352", "A02", "M05"],
+  "motifs": ["R.04", "R.09"],
+  "shots": ["round", "boards", "tile", "thin"],
+  "studio": {
+    "part": "p-660a208b94a22e-01",
+    "groups": ["rafters", "tiles", "mortar", "boards", "purlins"],
+    "kinds": []
+  },
+  "dimensions": {
+    "unit": "m",
+    "radii": [
+      16.36,
+      13.63,
+      10.38
+    ]
+  },
+  "needs": [
+    ["标出柱心、檐端和各椽架标高的三层剖面，附比例尺和修缮年份。", "A scaled section through each tier with column axes, eave tips, rafter levels and restoration date."],
+    ["同一檐口的正、侧或斜向实拍，注明拍摄点、焦距及校正情况。", "Front, side or oblique views of the same eave, with viewpoint, focal length and distortion corrections."],
+    ["火前与重建后同一圈柱心、檐端的有尺图纸，或注明部位、镜头和校正方法的旧影对读。", "Scaled drawings of the same column axes and roof edges before and after the fire, or historic views with landmarks and camera corrections."]
+  ],
+  "history": [
+    {
+      "date": "2026-12-28",
+      "note": ["分开记录原片半径和光影研究版的拟合值。", "Separated the film radii from the profiles fitted for the lighting study."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["标出两幅转载立面的共同来源，补上裁图编号。", "Identified the shared source of the elevations and cited the crop."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["补录公开文章图号、节选题名和分册书号。", "Located the article figure, excerpt caption and volume ISBN."]
+    },
+    {
+      "date": "2026-12-29",
+      "note": ["区分竣工与派验，列出火前火后平面尺度和直径两种表述。", "Separated completion from the inspection order and recorded different descriptions of the plan and diameter."]
+    }
+  ],
+  "issue": 10
+}

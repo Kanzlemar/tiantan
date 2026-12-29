@@ -1,0 +1,10 @@
+{
+  "title": "Camera probe · 检查样例",
+  "width": 96,
+  "height": 54,
+  "fps": 24,
+  "duration": 1,
+  "beats": [1, 6, 7, 11, 24],
+  "samples": 1,
+  "loop": false
+}

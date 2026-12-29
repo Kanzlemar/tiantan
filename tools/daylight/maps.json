@@ -1,0 +1,134 @@
+{
+  "fine_grained_wood": {
+    "id": "fine_grained_wood",
+    "size": "2k",
+    "license": "CC0 1.0",
+    "cc0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "files": {
+      "Color.jpg": {
+        "providerFile": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/fine_grained_wood/fine_grained_wood_col_2k.jpg",
+        "sha256": "d97b1ab2c5206ac43bc0c42f21878da14f4d02497fd21396399406c03f3755a9",
+        "bytes": 1327517
+      },
+      "Roughness.jpg": {
+        "providerFile": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/fine_grained_wood/fine_grained_wood_rough_2k.jpg",
+        "sha256": "7e8f5fc146ae7accd3b9deb2a173c1cf253707ccdee5070ce16cefd4ee68f1b7",
+        "bytes": 871792
+      }
+    },
+    "provider": "Poly Haven",
+    "origin": "https://polyhaven.com/a/fine_grained_wood",
+    "author": "Rob Tuytel",
+    "terms": "https://polyhaven.com/license",
+    "dimensions_mm": [
+      600.0000238418579,
+      600.0000238418579
+    ]
+  },
+  "Marble025": {
+    "id": "Marble025",
+    "size": "2k",
+    "license": "CC0 1.0",
+    "cc0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "files": {
+      "Color.jpg": {
+        "providerFile": "Marble025_2K-JPG_Color.jpg",
+        "sha256": "afa577b9b01d718180b175f007cfafa07c986e8735a47988f4e1e5d148af8254",
+        "bytes": 1266704
+      },
+      "Roughness.jpg": {
+        "providerFile": "Marble025_2K-JPG_Roughness.jpg",
+        "sha256": "bb3ebed62512968df98ace9486eb662df728f024084a501ab98f598346051b39",
+        "bytes": 2132343
+      },
+      "Displacement.jpg": {
+        "providerFile": "Marble025_2K-JPG_Displacement.jpg",
+        "sha256": "eddccdab977d16840548c453297eee42cf993f0a84654a4f5198fa24e230bb6c",
+        "bytes": 2616459
+      }
+    },
+    "provider": "ambientCG",
+    "origin": "https://ambientcg.com/a/Marble025",
+    "author": "ambientCG",
+    "terms": "https://docs.ambientcg.com/license/",
+    "archive": "https://ambientcg.com/get?file=Marble025_2K-JPG.zip",
+    "archiveSHA256": "075450f6efc803ae7a31ca90d6c67d713bd1a422799b776610f99f956b2954ce"
+  },
+  "Metal042A": {
+    "id": "Metal042A",
+    "size": "2k",
+    "license": "CC0 1.0",
+    "cc0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "files": {
+      "Color.jpg": {
+        "providerFile": "Metal042A_2K-JPG_Color.jpg",
+        "sha256": "362e0c9b6ee08c9e951ea8c31447c71cdd4f2e649f4ae109b0bf517b8ee4114b",
+        "bytes": 2759797
+      },
+      "Displacement.jpg": {
+        "providerFile": "Metal042A_2K-JPG_Displacement.jpg",
+        "sha256": "d738d7258cc514aa4e014022ce32a9f75b17270375ad1b7b8f04f843092849c8",
+        "bytes": 1887619
+      }
+    },
+    "provider": "ambientCG",
+    "origin": "https://ambientcg.com/a/Metal042A",
+    "author": "ambientCG",
+    "terms": "https://docs.ambientcg.com/license/",
+    "archive": "https://ambientcg.com/get?file=Metal042A_2K-JPG.zip",
+    "archiveSHA256": "bc0b44566026271d4b162252186d051425f5ec3d5b04e61196788f99f6f90f2d"
+  },
+  "Metal048C": {
+    "id": "Metal048C",
+    "size": "2k",
+    "license": "CC0 1.0",
+    "cc0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "files": {
+      "Color.jpg": {
+        "providerFile": "Metal048C_2K-JPG_Color.jpg",
+        "sha256": "f971774f116ecc682ea33bce8240674294ebcfc4444671b4266b69eeabc15e6d",
+        "bytes": 3417487
+      },
+      "Roughness.jpg": {
+        "providerFile": "Metal048C_2K-JPG_Roughness.jpg",
+        "sha256": "2836dd4d22ef4ed2a502c1b8736231f324200ea6f540c93aa716da6d24e8d623",
+        "bytes": 1907110
+      }
+    },
+    "provider": "ambientCG",
+    "origin": "https://ambientcg.com/a/Metal048C",
+    "author": "ambientCG",
+    "terms": "https://docs.ambientcg.com/license/",
+    "archive": "https://ambientcg.com/get?file=Metal048C_2K-JPG.zip",
+    "archiveSHA256": "87956a079c1ea92f90fc9e32ef8566e9d5115087cf8eb36c61a0b93bf3a45324"
+  },
+  "SurfaceImperfections020": {
+    "id": "SurfaceImperfections020",
+    "size": "2k",
+    "license": "CC0 1.0",
+    "cc0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "files": {
+      "Roughness.jpg": {
+        "providerFile": "SurfaceImperfections020_2K-JPG_Roughness.jpg",
+        "sha256": "180b546a36fed13d850e1eaecb123786df1a82807d5712a47baae78cefb4df64",
+        "bytes": 3073637
+      },
+      "Opacity.jpg": {
+        "providerFile": "SurfaceImperfections020_2K-JPG_Opacity.jpg",
+        "sha256": "ee0374ae3c8092a692d363247bd50057100be9c24a5082380161645b89a3db89",
+        "bytes": 3601106
+      },
+      "Displacement.jpg": {
+        "providerFile": "SurfaceImperfections020_2K-JPG_Displacement.jpg",
+        "sha256": "ef8fc75795a3336f10b577187b0a81cf0ae23af46a56d178459b8b900bd5f49b",
+        "bytes": 3277587
+      }
+    },
+    "provider": "ambientCG",
+    "origin": "https://ambientcg.com/a/SurfaceImperfections020",
+    "author": "ambientCG",
+    "terms": "https://docs.ambientcg.com/license/",
+    "archive": "https://ambientcg.com/get?file=SurfaceImperfections020_2K-JPG.zip",
+    "archiveSHA256": "044a1994f5f4f33ef1db5fb395ec5b82088c52a4cde0f5e2cadb10214fa42409"
+  }
+}
