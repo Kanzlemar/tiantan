@@ -1,6 +1,6 @@
 # Gujian · Chinese architecture in Python
 
-[简体中文](README.zh-CN.md) · [**Explore in 3D**](https://kelaocai.github.io/tiantan/explore/?lang=en) · [**Visual atlas**](https://kelaocai.github.io/tiantan/?lang=en) · [Build a pavilion](#build-a-pavilion) · [Open research](research/README.md) · [Toolkit guide](docs/TOOLKIT.en.md) · [Original film project](README.en.md)
+[简体中文](README.zh-CN.md) · [**Pick a task for your agent**](#build-with-your-agent) · [**Explore in 3D**](https://kelaocai.github.io/tiantan/explore/?lang=en) · [**Visual atlas**](https://kelaocai.github.io/tiantan/?lang=en) · [Build a pavilion](#build-a-pavilion) · [Open research](research/README.md) · [Toolkit guide](docs/TOOLKIT.en.md) · [Original film project](README.en.md)
 
 **What holds up three roofs of blue tile?** Lift the roofs off Beijing’s Hall of Prayer, follow the rafters back to a bracket set, then use the same seven pieces in a building of your own.
 
@@ -13,6 +13,32 @@ In the 3D viewer, choose **Watch 15 s** and pause anywhere. **Explore this frame
 **[Build the Hall of Prayer](https://kelaocai.github.io/tiantan/assemble/?lang=en)** · [Watch the 24-second reconstruction](https://kelaocai.github.io/tiantan/assemble/?lang=en&watch=1)
 
 Fit 184 units in 21 stages, from the first terrace to the gilded finial. Pause the film at the brackets and try fitting a set yourself. At the upper terrace, check why the model adds 52 cm before the first column base. Choose **Play offline** for a single HTML file, or [export your own](docs/SCENE.en.md#offline-hall-of-prayer-assembly-game).
+
+## Build with your agent
+
+Pick one part of the Temple of Heaven. Your coding agent can model it in Python and render previews in Blender on your machine. Review the fit and submit the code and images.
+
+| Level | Component | Claim a task |
+|---|---|---|
+| Beginner | South steps of the Gate of Prayer for Good Harvests | [G01 · #20](https://github.com/kelaocai/tiantan/issues/20) |
+| Beginner | Column base and lower shaft at the same gate | [G02 · #21](https://github.com/kelaocai/tiantan/issues/21) |
+| Beginner | Stone post supports at the Circular Mound’s Lingxing Gate | [L01 · #23](https://github.com/kelaocai/tiantan/issues/23) |
+| Intermediate | Lattice panel for the east end bay of the Gate of Prayer | [G03 · #22](https://github.com/kelaocai/tiantan/issues/22) |
+| Advanced | East arch ring beneath Danbi Bridge | [D01 · #24](https://github.com/kelaocai/tiantan/issues/24) |
+
+**[Browse all open tasks](https://github.com/kelaocai/tiantan/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22)**. Check the comments and assignees first. If nobody has claimed the task, comment “I’ll take G01 and share a first draft by Friday.” Use your own task ID and date. The first claim counts. You can start right away.
+
+**Copy this into your coding agent** and replace the first line with your issue URL. The issue briefs are in Chinese.
+
+```text
+https://github.com/kelaocai/tiantan/issues/20
+Read this issue and the contribution guide. Summarize the brief in English.
+Branch from the specified commit. Build only this component and test its parameters.
+Render locally in Blender. Inspect the wireframe, clay and material views and fix any issues.
+List sources, assumptions, reproduction steps and failed checks. Draft a PR for my review before publishing.
+```
+
+Follow the [contribution guide](CONTRIBUTING.en.md), link the issue in your PR and attach the previews there.
 
 ## The Hall of Prayer in photographs
 

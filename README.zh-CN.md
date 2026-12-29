@@ -1,6 +1,6 @@
 # Gujian 古建 · 用 Python 搭建中国古建筑
 
-[English](README.md) · [**在线拆解**](https://kelaocai.github.io/tiantan/explore/?lang=zh) · [**图像考据**](https://kelaocai.github.io/tiantan/?lang=zh) · [搭一座亭](#搭一座亭) · [开放考据](research/README.zh-CN.md) · [工具包手册](docs/TOOLKIT.md) · [天坛原工程](#film)
+[English](README.md) · [**用 Agent 认领构件**](#用-agent-共建天坛) · [**在线拆解**](https://kelaocai.github.io/tiantan/explore/?lang=zh) · [**图像考据**](https://kelaocai.github.io/tiantan/?lang=zh) · [搭一座亭](#搭一座亭) · [开放考据](research/README.zh-CN.md) · [工具包手册](docs/TOOLKIT.md) · [天坛原工程](#film)
 
 **三重蓝瓦，靠什么托住？** 抬起祈年殿的屋面，沿椽子往下找到一攒斗栱。把它拆成七件，再把同一组构件装进自己的建筑。
 
@@ -13,6 +13,31 @@
 **[动手拼一座祈年殿](https://kelaocai.github.io/tiantan/assemble/?lang=zh)** · [看 24 秒光绪复建短片](https://kelaocai.github.io/tiantan/assemble/?lang=zh&watch=1)
 
 从第一层坛基到鎏金宝顶，分 21 道工序装好 184 个单元。短片放到斗栱时，可以跳过去亲手装一攒。拼到上层坛面时，还能查一查，模型为什么又抬高了 52 厘米才安柱础。点 **下载离线版** 保存单个 HTML，也可以[从源码导出](docs/SCENE.md#离线祈年殿拼装游戏)。
+
+## 用 Agent 共建天坛
+
+挑一个构件，让你的编程 Agent 写 Python 模型、调用本机 Blender 打样。你来检查细节，提交源码和样图。
+
+| 难度 | 构件 | 认领任务 |
+|---|---|---|
+| 入门 | 祈年门南侧石阶 | [G01 · #20](https://github.com/kelaocai/tiantan/issues/20) |
+| 入门 | 祈年门柱础与柱身下段 | [G02 · #21](https://github.com/kelaocai/tiantan/issues/21) |
+| 入门 | 圜丘棂星门柱脚夹杆石 | [L01 · #23](https://github.com/kelaocai/tiantan/issues/23) |
+| 中等 | 祈年门东端边间门窗扇件 | [G03 · #22](https://github.com/kelaocai/tiantan/issues/22) |
+| 进阶 | 丹陛桥东侧券洞拱圈 | [D01 · #24](https://github.com/kelaocai/tiantan/issues/24) |
+
+**[查看全部开放任务](https://github.com/kelaocai/tiantan/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22)**。先看 Issue 的评论和指派情况。无人认领时，留言「我认领 G01，预计周五交首版」，换成自己的编号和时间即可。先留言先认领，无需等待指派。
+
+**复制给你的 Agent**，把第一行换成你认领的 Issue 链接。
+
+```text
+https://github.com/kelaocai/tiantan/issues/20
+读取这条 Issue 和仓库贡献指南，按指定版本新建分支，只做这一件构件。
+编写参数化模型和测试，用本机 Blender 打样，查看线框、白模和材质图并修正。
+列出尺寸依据、推定项、复现命令和未通过的检查。准备 PR 草稿，等我审核后再发布。
+```
+
+按[贡献指南](CONTRIBUTING.md)提交 PR，关联 Issue，并把样图附在 PR 中。
 
 ## 祈年殿图像考据
 
